@@ -1,0 +1,541 @@
+[
+  {
+    "path": "data/cnk/function/cookbook/database/get/main.mcfunction",
+    "base_sha256": "03e376641c73a776a4e5afb1e83c6268f220e0f3ef41abd8dc2b2ec3991b5215",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/database/get/macro.mcfunction",
+    "base_sha256": "9a5115eb66563b2a46ffe29f1f858cb7d4b7eab1cdacac733d6b1aa6d1986c81",
+    "addition": ""
+  },
+  {
+    "path": "data/dcf/function/open.mcfunction",
+    "base_sha256": "713ab84b93e9a64ff88b3f10f5f842706b6a56c4e49c8356d1212b44024d2162",
+    "replacement": "farmstead_feast:cookbook/feedback/open"
+  },
+  {
+    "path": "data/dcf/function/check_open/tick.mcfunction",
+    "base_sha256": "5ccd7e41ae74a8dfec46f98a86c21df2504b98764f73217b9d012d12d26e6b0e",
+    "replacement": "farmstead_feast:cookbook/feedback/check"
+  },
+  {
+    "path": "data/dcf/function/toggle.mcfunction",
+    "base_sha256": "4b5da92af414dda619d121da9f1d5dbf08c65b0deeb99f7148bc1bf826a4247a",
+    "replacement": "farmstead_feast:cookbook/feedback/toggle"
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/close.mcfunction",
+    "base_sha256": "7b03745f7e76b5de5abaee2941e5cc08d0f28fb3664fa8376a1662906bbf7e91",
+    "addition": "tag @s remove dcf.open\ntag @s remove dcf.ready\n"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/hooks/break\n"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/hooks/tick\n"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/cabbage_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/cabbage_hooks/tick"
+  },
+  {
+    "path": "data/cnk/advancement/cookbook/any_vegetable/item.json",
+    "base_sha256": "1449cce5739d6f4a02beb82cd08c99ca620be38a26a65821279ddb65de998720",
+    "replacement": "Append new ingredient criteria to the original OR requirement; preserve the base rewards and discovery flag."
+  },
+  {
+    "path": "data/cnk/advancement/cookbook/any_meat/item.json",
+    "base_sha256": "dd7f57b59a26d4d44f6c2360371cb6369cfa7fd4121002d7ce2145272be3083c",
+    "replacement": "Append new ingredient criteria to the original OR requirement; preserve the base rewards and discovery flag."
+  },
+  {
+    "path": "data/cnk/advancement/cookbook/any_mushroom/item.json",
+    "base_sha256": "6f1670576b02ba99963558e95628cb85953cf8c1f787a8b6d1e4394845ab7403",
+    "replacement": "Append new ingredient criteria to the original OR requirement; preserve the base rewards and discovery flag."
+  },
+  {
+    "path": "data/cnk/advancement/cookbook/any_fruit/item.json",
+    "base_sha256": "3852c4da1e7e61c1588f7ba7a37b080389981ea17aa60297619c8def4d13b06b",
+    "replacement": "Append new ingredient criteria to the original OR requirement; preserve the base rewards and discovery flag."
+  },
+  {
+    "path": "data/cnk/function/recipes/remove_generic/vegetable.mcfunction",
+    "base_sha256": "d461667ee60eb56916274f24397e725828cc7e8ecd3bdf8daf1ccbd1285148d4",
+    "addition": "data remove storage cnk:temp cooking_pot.slot\ndata modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:\"minecraft:shelf_mushroom\"}].Slot\nexecute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot"
+  },
+  {
+    "path": "data/cnk/function/recipes/remove_generic/mushroom.mcfunction",
+    "base_sha256": "76c2ebca23319c3870e8a2f687033ed99f8542bc620900b7d304ad71ea8621a5",
+    "addition": "data remove storage cnk:temp cooking_pot.slot\ndata modify storage cnk:temp cooking_pot.slot set from storage cnk:temp cooking_pot.Items[{id:\"minecraft:shelf_mushroom\"}].Slot\nexecute if data storage cnk:temp cooking_pot.slot run function cnk:recipes/remove with storage cnk:temp cooking_pot"
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/vegetable.mcfunction",
+    "base_sha256": "a9530d6405f12a9942da27791d0dc88b16b71274719fcc2f53054e8f9405ff69",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/meat.mcfunction",
+    "base_sha256": "bb799d489ea80fabb6818def70e9e3948c0a36b5ed04014cfcc202f9d485a226",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/mushroom.mcfunction",
+    "base_sha256": "7da03d5c9c8462ce79ccafc7ec2ed4ddaedd3331bd33a126f33922a0e1558051",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/fruit.mcfunction",
+    "base_sha256": "1497843b7a2abaf2fffe2c380cfb2e46b79ce345f636297dd00b97381fed7939",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/milk.mcfunction",
+    "base_sha256": "0adb61f9f13d07de816cc263a17f921e717904433e7990d1f088b5bc25178a09",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/mix/generic/vegetable.mcfunction",
+    "base_sha256": "eda8e582c27cf63c4e422590ee5168be00bbb851d7ab0b04eb9797eec09a6413",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/mix/generic/fruit.mcfunction",
+    "base_sha256": "6e353061565b3acea36837e71b49e7ffc55ffb5f3a9fc01efada90fe07c8caea",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/mix/generic/milk.mcfunction",
+    "base_sha256": "d81ef0e59e45c36807735a87f963bdc6cad2efc2d0ae06905af40581c7c293dd",
+    "replacement": "Count each new canonical ingredient identity once; retain base membership."
+  },
+  {
+    "path": "data/cnk/function/recipes/remove_generic/milk.mcfunction",
+    "base_sha256": "9018872f98c407ba3b71dd92fd86f5cb5387b5b190c2c046e6bf553be4d63df8",
+    "addition": "execute if data storage cnk:temp cooking_pot.Items[{components:{\"minecraft:custom_data\":{farmstead_feast:{id:\"nut_milk_bottle\"}}}}] run loot spawn ~ ~0.25 ~ loot cnk:other/glass_bottle"
+  },
+  {
+    "path": "data/cnk/function/cookbook/incomplete_recipe/buttons.mcfunction",
+    "base_sha256": "d631930f68d783add5a985a0e8d06e68351d2afb00dc3ec9ef900b573e8333d6",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/next_incomplete_recipe.mcfunction",
+    "base_sha256": "393dd9269871fa19d288336950e4940460e25502fda6d58b986ff0d59c7e5a27",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/previous_incomplete_recipe.mcfunction",
+    "base_sha256": "8c288537357fcf9b36d5883ea2dfed7be03e146db73e42d66873a5240a7a449c",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/open.mcfunction",
+    "base_sha256": "6cef5a9516a96810083714c0aaebba95f24dbb98dcdbe5c5f815e6476db2f6c6",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/resolve_ingredients.mcfunction",
+    "base_sha256": "4054751a771dc286df9353b8486daa1743da9e86c2639984aa069c0c8f18c774",
+    "replacement": "Resolve per-player ingredient alternatives before the original discovery checks. Never grant another plant or ingredient flag."
+  },
+  {
+    "path": "data/cnk/loot_table/zzz_secret/pan.json",
+    "base_sha256": "68e7740f794fcf9be013a080f14ea823d3f105d3fcbe4c742dbb0e232e50cd82",
+    "replacement": "Preserve the canonical Pan and all its properties; add the held-use component."
+  },
+  {
+    "path": "data/cnk/function/recipes/cooking_pot/pan.mcfunction",
+    "base_sha256": "4beea0f0c8ed2d14d7983ff90aedbc759afad098973ff6f0b47e52b5643c8272",
+    "replacement": "Keep the original explosive stove recipe and mark only its pan output for Kitchen Confidential."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/cook.mcfunction",
+    "base_sha256": "ca937831361edc86e527f4d337fed2a6e198a026dad28c1c6915dc77d774ec8e",
+    "replacement": "Prepend attached-skillet-only FD cooking; retain all original CNK cooking as fallback. Pot, panless stove and oven excluded."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/cook.mcfunction",
+    "replacement": "After resetting the lock, try exact FD alternatives for shared dishes before the existing skillet and native recipe checks. Preserve every original fallback command."
+  },
+  {
+    "path": "data/cnk/recipe/fried_egg/smelt.json",
+    "base_sha256": "19aad8e5c697e421b08242da556a1f571687833fb6d043c28c654cc936ac26ab",
+    "replacement": "Preserve canonical CNK output, native recipe ID and existing egg variants. Use actual FD duration and XP; account for the target smoker speed multiplier."
+  },
+  {
+    "path": "data/cnk/recipe/fried_egg/smoke.json",
+    "base_sha256": "2287fe72a24e034d3e748989915fb60be8132924505b23af0dcf568257f16eed",
+    "replacement": "Preserve canonical CNK output, native recipe ID and existing egg variants. Use actual FD duration and XP; account for the target smoker speed multiplier."
+  },
+  {
+    "path": "data/cnk/recipe/fried_egg/campfire.json",
+    "base_sha256": "ba093a03557a8f1cdee058a74dd2d7b1ac0dbe180b6b70cf078ae0cd63522927",
+    "replacement": "Preserve canonical CNK output, native recipe ID and existing egg variants. Use actual FD duration and XP; account for the target smoker speed multiplier."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/hit/on_display.mcfunction",
+    "base_sha256": "1164b122051fe0992217a999858c1608ea6da87e855d214a8713b179cea3f35e",
+    "replacement": "Reconcile reserved item count and ordering before using the bowl; recover legacy slots 5..9 without dropping or rewriting their items."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/interact/on_display.mcfunction",
+    "base_sha256": "d344c601efde1027ef000c03b1f770f58a5451616b6ee94428ac542f8a383f69",
+    "replacement": "Reconcile reserved item count and ordering before using the bowl; recover legacy slots 5..9 without dropping or rewriting their items."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/hit/remove_last.mcfunction",
+    "base_sha256": "3659245472d4f49bd6cf3fc019c4d188d2d5a4a032922d94b19ac360bc184e71",
+    "replacement": "Remove the actual last indexed passenger, including legacy overfull bowls, using the original lossless item-return function."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/item/main.mcfunction",
+    "base_sha256": "f3f6550c8ac622aabeedcd524cbb0a80b50948d29868aa6dc7319699b201eaac",
+    "replacement": "Allow nine ingredient units; stir with an empty hand or when full."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/item/place.mcfunction",
+    "base_sha256": "e6cd179cc8e313cf68ad43a4408cd19b768858b7d3ef7e6e147b7ae9eef8ab66",
+    "replacement": "Keep original four ingredient positions and add five positions inside the same bowl; normalize the reserved unit count."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/repeat/compress/main.mcfunction",
+    "base_sha256": "bd0d5bd8473b1031c1e8fbc770fceafd6bc572b127336332f4f80754f2732a24",
+    "replacement": "Extend recipe repeat compression, inventory checks and removal to nine units."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/repeat/check/main.mcfunction",
+    "base_sha256": "4cfb5a5625648b83bcecacee45f25b3b728a506969785f7d3a2daa01287462db",
+    "replacement": "Extend recipe repeat compression, inventory checks and removal to nine units."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/repeat/remove/main.mcfunction",
+    "base_sha256": "c4afe2204fa0e6589da383add738fb08bf2d7f1ecac3ce931fac668bbd2c973e",
+    "replacement": "Extend recipe repeat compression, inventory checks and removal to nine units."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/repeat/main.mcfunction",
+    "base_sha256": "0a44c4b9eca919d35128459bd5b7c9c54d64716f20fa9d58e56ba7001090e3a9",
+    "replacement": "Reinsert all reserved recipe units before repeating a larger recipe."
+  },
+  {
+    "path": "data/cnk/function/cookbook/builder/resolve_ingredient.mcfunction",
+    "base_sha256": "d36c25119b5c5f368bc722008ff2cac28fe35c56b9547a0d6721aa8799926291",
+    "replacement": "Keep original ingredient rendering; add a source quantity to hover text only for compressed repeated ingredients."
+  },
+  {
+    "path": "data/minecraft/loot_table/blocks/short_grass.json",
+    "base_sha256": "2f661e92e31229f85a2b50927d6c01a756cf75a1122d1fb414b85d6b3e9efba5",
+    "source": "Official Minecraft 26.3 server JAR; config/vanilla-straw-loot.json",
+    "replacement": "Keep every vanilla pool/modifier and append one FD Straw bonus pool. Reuse canonical CNK knives and include CNK scythes for consistent harvesting."
+  },
+  {
+    "path": "data/minecraft/loot_table/blocks/tall_grass.json",
+    "base_sha256": "6f1ddb310a2de154feb3e302f16bf3f7d6379375cded7492e1b94c5fa9e741fc",
+    "source": "Official Minecraft 26.3 server JAR; config/vanilla-straw-loot.json",
+    "replacement": "Keep every vanilla pool/modifier and append one FD Straw bonus pool. Reuse canonical CNK knives and include CNK scythes for consistent harvesting."
+  },
+  {
+    "path": "data/minecraft/loot_table/blocks/wheat.json",
+    "base_sha256": "e69b4df882b9b6bf4ecebe0b26c8e500f455c2a4ad4aa7f7ea35156025b8dab8",
+    "source": "Official Minecraft 26.3 server JAR; config/vanilla-straw-loot.json",
+    "replacement": "Keep every vanilla pool/modifier and append one FD Straw bonus pool. Reuse canonical CNK knives and include CNK scythes for consistent harvesting."
+  },
+  {
+    "path": "data/cnk/function/crops/rice/break.mcfunction",
+    "base_sha256": "ba80c7d18a25a7c24472cb2b1d155a7d78e44f6de131d5c34eb15e29f789e7bc",
+    "addition": "",
+    "replacement": "Add one Straw only for a mature canonical rice crop harvested by an active CNK knife/scythe user; keep original rice drops, cleanup and replanting."
+  },
+  {
+    "path": "data/cnk/function/cutting_board/interact/on_interaction.mcfunction",
+    "base_sha256": "e4afd00a1ed43ec8f81b72d87a8071fe6ff587a55433bce8f6237055dbcc4b85",
+    "addition": "",
+    "replacement": "Dispatch axes, shovels, hoes, pickaxes and shears to tool-restricted material routes before the original knife interaction; preserve all food routes, offhand insertion, actor validation and existing durability handling."
+  },
+  {
+    "path": "data/cnk/function/cutting_board/cut/main.mcfunction",
+    "base_sha256": "8f886f0743a1d8c578a5831e02ebb47740553914e05dbe58d674cbccba647d09",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/cut/finish.mcfunction",
+    "base_sha256": "b88deec7c63b027747f52911a9cd5e9a45b4a5809b583e561fd05aa192f1d674",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/hit/on_display.mcfunction",
+    "base_sha256": "0b64fd4f98b4aa29f8dc75023712b9111be5d7c869d794818ea8273e409045d6",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/item/place.mcfunction",
+    "base_sha256": "cb0787db4dbb888c8b5c1715153ae75cfa3cf534f00f9d5fd70a6539b2f461ed",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/item/remove.mcfunction",
+    "base_sha256": "06cafe61aa991166244469734f1a7fbdd92f3885025bfb0a9f67f7358ab3f66e",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/break/break.mcfunction",
+    "base_sha256": "b31cdb4e2ce403a82eaf98479c215f744b2bd794fa7cdcac0c295892f041b37a",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/item/item_macro.mcfunction",
+    "base_sha256": "d193d5192c6a38cbdb7770e3252964332467bf5acbf5e12afa9ffda6d9f4963c",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cutting_board/item/item_macro_components.mcfunction",
+    "base_sha256": "7a8d5a024f32656d6520b80491e82eb8eaef52c6db7fe8949f8c8dd31e663fff",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/cucumber_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/cucumber_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/ghost_pepper_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/ghost_pepper_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/peanut_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/peanut_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/oat_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/oat_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/bellpepper_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/bellpepper_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/broccoli_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/broccoli_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/cauliflower_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/cauliflower_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/garlic_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/garlic_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/sweet_potato_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/sweet_potato_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/turnip_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/turnip_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/zucchini_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/zucchini_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/chinese_cabbage_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/chinese_cabbage_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/greenonion_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/greenonion_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/eggplant_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/eggplant_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/garlic_chive_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/garlic_chive_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cleanup/crop/base_pumpkin.mcfunction",
+    "base_sha256": "8a213134c96ba8ba6400e414ca7652533652937906efefff9739cc5140fa8d5c",
+    "addition": "function farmstead_feast:crops/fennel_hooks/break"
+  },
+  {
+    "path": "data/cnk/function/bone_meal_crop/switch.mcfunction",
+    "base_sha256": "20df7c6b8df3126bf6f77aab386d015d9fb3ec48393d5e763e5647a812a9f4e2",
+    "addition": "function farmstead_feast:crops/fennel_hooks/tick"
+  },
+  {
+    "path": "data/cnk/function/cookbook/pages/crop_seeds/register.mcfunction",
+    "base_sha256": "33208649da0a3c04b999aaf1e097783359d6edd437f6978b44841a127f4d7327",
+    "addition": "function farmstead_feast:cookbook/pages/seed_grid/register"
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/bastion_hoglin_stable.json",
+    "base_sha256": "4296433659481f19ac182678159fe69791580e2fce2bb2302dfc3d7908daeba0",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/bastion_treasure.json",
+    "base_sha256": "6a6901cd318913dab5bf9d07853a9bb654b99f4223dc42907d20469883e60149",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/end_city_treasure.json",
+    "base_sha256": "a783fd1ae488c9a21f049969543fbe4e56d26e79c0dcb6562a956a9142bf92e6",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/ruined_portal.json",
+    "base_sha256": "3c4f5b7f457b075817c62ec727077a6834e4ee73eaef599027e78570c355087d",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_butcher.json",
+    "base_sha256": "7cadef7eab938cb2409c58a8d07e939f1d0c9201b689f96058be6e505972982f",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_desert_house.json",
+    "base_sha256": "04ed5a2de04cd407eb903bfd9dbc57021bf2e3a226c785548e0215a77751b97f",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_plains_house.json",
+    "base_sha256": "f6927ecd87057b99dd3fe592ffb0869f20c366ddd097cf3cece211336f8999e7",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_savanna_house.json",
+    "base_sha256": "72bb58aa981aacd15a69c77fc885d738fa07e5528f3aae317cc1410706411f79",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_snowy_house.json",
+    "base_sha256": "2417767d17381128123c1f8c267a64e87b8926b71b0bb7b66a644a5d8366b973",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/minecraft/loot_table/chests/village/village_taiga_house.json",
+    "base_sha256": "308ae5b9ff6fb3ae9a7b7644adc20b66214d12a4448a2e53d9f51579eb39cbdf",
+    "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
+  },
+  {
+    "path": "data/cnk/function/cookbook/reset.mcfunction",
+    "base_sha256": "6fde503be56fad10ca53bc45ebd9536e2e671bd3cb7600a8afbcef8d13f26b45",
+    "addition": "advancement revoke @s from farmstead_feast:discovery/root\nadvancement revoke @s from farmstead_feast:discovery/toasts"
+  },
+  {
+    "path": "data/cnk/function/cookbook/unlock.mcfunction",
+    "base_sha256": "38347d907a8d750e51a0f89be322525d5452cdae3c54dc740ec2e9d1c8ab0dc4",
+    "replacement": "Unlock extension book flags alongside the original book without moving public advancements into CNK."
+  },
+  {
+    "path": "data/cnk/function/seeds/rice/place.mcfunction",
+    "base_sha256": "627154a42e8f7ddc12b63c543b2143fd14cc10b4893f5b092c6803722c74e5c1",
+    "addition": "execute if entity @s[type=minecraft:player] run advancement grant @s only farmstead_feast:main/plant_all_crops rice\nexecute if entity @s[type=minecraft:player] run advancement grant @s only farmstead_feast:main/plant_rice"
+  },
+  {
+    "path": "data/cnk/function/seeds/tomato/place.mcfunction",
+    "base_sha256": "5ec7492930428ebc06e891ae9a787be9ca73e60e1262d6c09ecbcf5dff9193f5",
+    "addition": "execute if entity @s[type=minecraft:player] run advancement grant @s only farmstead_feast:main/plant_all_crops tomato"
+  }
+]

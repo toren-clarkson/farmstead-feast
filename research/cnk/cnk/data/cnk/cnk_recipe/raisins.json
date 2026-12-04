@@ -1,0 +1,11 @@
+{
+    "id": "raisins",
+    "name": "Raisins",
+    "ingredients": [
+        "cnk:grapes"
+    ],
+    "nutrition": 4,
+    "saturation": 5,
+    "category": "snacks",
+    "tool": "cooking_pot"
+}

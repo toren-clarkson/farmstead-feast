@@ -1,0 +1,16 @@
+{
+    "id": "carrot_cake",
+    "name": "Carrot Cake",
+    "ingredients": [
+        "minecraft:wheat",
+        "minecraft:sugar",
+        "minecraft:egg",
+        "minecraft:carrot",
+        "cnk:milk_bottle"
+    ],
+    "nutrition": 9,
+    "saturation": 5.4,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

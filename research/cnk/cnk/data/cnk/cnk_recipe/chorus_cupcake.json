@@ -1,0 +1,15 @@
+{
+    "id": "chorus_cupcake",
+    "name": "Chorus Cupcake",
+    "ingredients": [
+        "minecraft:chorus_fruit",
+        "minecraft:egg",
+        "cnk:milk_bottle",
+        "minecraft:sugar",
+        "minecraft:wheat"
+    ],
+    "nutrition": 9,
+    "saturation": 5.4,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

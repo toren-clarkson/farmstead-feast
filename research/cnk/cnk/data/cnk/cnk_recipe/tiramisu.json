@@ -1,0 +1,16 @@
+{
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "ingredients": [
+        "cnk:dough",
+        "cnk:milk_bottle",
+        "cnk:coffee",
+        "minecraft:cocoa_beans",
+        "minecraft:sugar"
+    ],
+    "nutrition": 11,
+    "saturation": 8.8,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/tiramisu"
+}

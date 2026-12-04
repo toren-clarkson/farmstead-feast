@@ -1,0 +1,15 @@
+{
+    "id": "hamburger",
+    "name": "Hamburger",
+    "ingredients": [
+        "minecraft:bread",
+        "cnk:beef_cutlets",
+        "cnk:lettuce",
+        "cnk:tomato"
+    ],
+    "nutrition": 10,
+    "saturation": 12.0,
+    "category": "hearty",
+    "tool": "cooking_pot",
+    "plateable": true
+}

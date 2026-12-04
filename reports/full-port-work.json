@@ -1,0 +1,101 @@
+{
+  "objective": "Complete the FD core port on the authorized Paper/datapack/resource-pack architecture; retain explicit applicability for optional third-party mod integrations.",
+  "active_checkpoint": "0.50.0-dev",
+  "next_bundle": null,
+  "next_bundle_source": [],
+  "prepared_unwired_modules": [],
+  "remaining_systems": [],
+  "implementation_notes": [
+    "Do not mark complete from recipe counts alone. Source recipes under integration/create, integration/immersiveengineering and integration/silentgear are conditional third-party loader recipes; preserve their identity/applicability instead of inventing industrial machines in vanilla.",
+    "Soils assets are copied through source_assets with recursive FD model/texture dependencies and original names; not wired into the build until runtime is ready.",
+    "Random ticking should sample owned positions per 16x16x16 section at the world random_tick_speed, only in entity-ticking chunks; no fixed seconds-per-growth timers.",
+    "Organic compost source chance counts 27 cells including itself: +0.02 each activator, sky component >12 adds0.1 else0.05, any water fluid adds0.1. Stages0..7 then rich soil; comparator8-stage.",
+    "Rich farmland retains moisture at zero, never tramples, permits pumpkin/melon above, boosts only at moisture7 while hydrated/raining. Native vanilla farmland moisture must not run a second independent decay/growth schedule.",
+    "CNK crop boosts must use its age/particle/tick functions without the player bonemeal-consumption callback; skip ripe plants and never grow hidden backing stems/propagules.",
+    "Rich Soil turns red/brown mushrooms into source age0 colonies, then source 1/4 growth chance on tagged ground, stages0..3, bonemeal+1..2; full colonies sheared as a block, shears/knives harvesting live colonies remove one/all added mushrooms respectively.",
+    "Carrier differences (collision, mining, comparator, piston and native side effects) must be addressed or explicitly kept as unresolved parity, never silently claimed complete.",
+    "All future updates must install matching tested artifacts through tools/install_test_server.py; preserve visual-world and player data and do not restart an active user server.",
+    "0.26 passed 5832 Paper, 1386 headless and 113 source/asset tests; source assets/soil/colony modules are wired. Ordinary mushroom placement on bright Rich Soil passed native item use. Native farmland dirt drops are canonicalized in shared Crates drops.",
+    "0.27 build now succeeds: source assets/loot for 8 wild plants, 7 cutting routes, six native suspicious-stew variants, native bee and brown-mooshroom flower feeding; build 5c38de23... data / 71f0a3cb... resources. First runtime passed wild placement/harvesting, 1432 headless and 115 unit checks; re-running Paper with added mooshroom tests before installation. WildGeneration compiles but is NOT wired or validated yet.",
+    "0.27 stable installed bundle: data5c38de23cccf2eada1f2a71b03a119e13121a9a0b04c50e03b2494c0a3c23bbd; resource71f0a3cbeab12e3e06f8fdcf31ae64f70f96bfbc07ebd650215de100a05452ea; JAR08449e4e606931e788af97bf09f78e7f2fdab00454aa34ab814848694b66930c. Passed6429Paper/1432headless/115unit. Gen class compiled but not yet wired.",
+    "0.28 WildGeneration is now wired: bounded Paper BlockPopulator using all original configs, rarity filters, native biome tags/base temperatures, original attempts/offset geometry, floor/primary/secondary order, randomized colony ages and waterlogged rice. Native bounded-region tests passed (pre-async-case); now testing actual new-world asynchronous ProtoChunk population/save/load. Source minecraft:terrain tag is emitted under FSF. Common biome tags include NeoForge attribution/license. Current0.28DP282a1f9e325c0e3f79ea48d172d638dc90f041a91eba1d256b6eb9a95bb73d15, RP64c6abf5dc4390a2659783ad39f3e4b32b641d18e84908ac320a9eb945719d78. Do not install until actual async test passes. Paper test source now also requires generationDone before success.",
+    "0.28 passed and was installed. 0.29 original village structures/processors passed9099Paper/1432headless/118unit, data7eb7ee4bd3a57cf9bf77c9411f9d8b2b08199d2f29ad06e5434ee0d6a88bf3bf, resources13587adc0823e81d1cf48ffde67c6e600d748129e2f00a34ac73de2a900bf7af, JAR1a1f183643b2e859adea3f85eaeff3e190178adc289db6b65ccde2baae2f20de. Village markers preserve custom properties and initialize canonical blocks/crops on entity load; STARTUP registers before initial generation.",
+    "0.30 mat/rug bundle passed9268Paper/119unit, data05619f89b29075316a32b2e0942b9a43e46db041ee7ad04b02f8c731afeff6ad, resources64110daf64986d1e3fd88df0e47f4dd76b49a27177f3ee89a784ccb7000980d8, JARc19729dd5f4fc9f0855da90c96b725f33b631fa2fa09f6c76aeec13aa8412d15. Six source crafting/reclaiming recipes. Mat source artwork2/16 withnativecarpetcollision1/16 is documented adaptation, alongside native mining/piston response.",
+    "0.31 baskets passed9430Paper/1447headless/120unit, data3a4bf9a520b26c81dfdceedf92405a69e6a67abf97a1ff9234b51ca8bd334f47, resources9bbf7a95d4760c776a28e9b33cdb6c14d6154b80228a3c9454a6750b01f97011, JARa5e016d90f02ffe87ab5767d47ead4c9ed66da6212ed89fee2afb0849e909edf. Native chest backing, source collection bounds, persistence/returns, real hopper/comparator/waterlogging verified. Added2crafting+2cutting routes. Remaining core recipe IDs should now be signs and rope family; optional third-party loader recipes stay separate.",
+    "0.32 canvas signs passed14289Paper/1553headless/122unit. All34 source signs/dyes/recipes, five placement variants, native edit/dye/glow/wax, named drops and control-copy replacement verified. 26.3 sign text/wax use native SIGN_TEXT_FRONT/BACK/WAXED components, not just block_entity_data; copy retains them, ordinary drops reset prototype defaults. Matching bundle installed through test-server installer. Shared piston root fix now in source for next bundle, not in0.32JAR.",
+    "0.33 passed14833Paper/1553headless/122unit; installed. Backstabbing actual native table selection256seeds, knives/books/sword filtering, lapis3/levels3, native anvil mixed-book filtering and exact costs/take/conservation, source cone/three damage multipliers verified. Shared piston BREAK-carrier anchor/drop root fix passed actual piston movement +late HIGHEST cancellation +wild potatoes/age3colony5drops. Remaining core recipes5 rope family; signs all34 covered. Native registry broad carrier ID still relevant to automatic equipment enchantments outside player table/anvil; audit acquisition before final complete.",
+    "0.34 passed15267Paper/1557headless/122unit and installed. Five rope-family recipes now make304core recipes implemented;29conditional loader integrations inapplicable. Native all48family place/6face/fluid/protection cases; source connection rules, real breaks/named returns, spooling/reeling/bells, gates/redstone/adventure, native living/nonliving bounce+normal/sneak fall rules passed. Net native bottom-slab carrier rejects piston motion rather than leaking cached slab; wetRope ladder hasthinwallcollision and clientVINEwaterappearance adaptation. Alladaptations inplayerledger/MERGELOG; do not call full client parity complete.",
+    "0.35 installed,15416Paper/1557headless/122unit, zero plugin errors. Canonical FD tomato upgrade replaces original2highCNKcrop artwork with FD1high+sourcehanging, scoresmax7same, allitems/seedsidentitiespreserved. SourceFDheightcounts threehanging+distinctbase. Native dispenser onebonemeal/protection/invalidtarget, scytheimmature/replant/Fortune, actualrotten projectileRaider+Blaze0damage verified. All21 FDmain advancement nodes nowimported. NeoForge21.1.219 sources anduserdev downloaded .cache, defaultcanSustainPlant DEFAULT andFarmBlocknotOverride, isFertileMoisture>0 confirmedspeed10/rowhalf5. NeedsourceauditremainingCuttingBoardDispenserMixinconfirmednotCnkautomation; VillagerFarming checknative26/NeoForgepatch beforeassumingmissing. BackstabautoLoot carrierfilterguard pendingaudit. CUAcomputer-use skillnotyetread, noopenactivity.",
+    "0.36 installed,15466 Paper /1557 headless /122 source-asset tests, all matching hashes and zero companion errors. Cutting board native selected-slot dispensers, source tool Fortune/wear, true stack storage/manual merge/creative/carved tools, full named removal and legacy one-unit break, actual native hopper insert/extract/protection all passed. Shared return macro uses storage with explicit default count1. Generated Backstabbing loot/equipment/trade filter passed helper conservation; source table/anvil/combat tests remain passing. 0.37 source now replaces manual Camp Oven hopper loop with ContainerEndpoint native WorldlyContainer, shared with BoardContainer. Pending real-Paper tests. Do not compile into installed0.36 file.",
+    "0.37 installed,15799 Paper /1557 headless /123 source-asset tests, matching hashes and no companion runtime errors. Shared ContainerEndpoint native WorldlyContainer replaces Camp Oven direct eight-tick loop; all6faces x27slots insert/extract rules, real top/side/bottom transfers, cancellation and native cooldown8 passed. Board native transport regressions passed after common delegate extraction. Recipe coverage now304 applicable core implemented +29 explicit optional mod-loaded integrations; source-conditions unit test verifies no real missing core route is hidden. 0.38 source ComparatorSources implemented and wired to BoardContainer commits/sync, Camp Oven saves/endpoint changes, Feasts render/destroy/unload. Native class reflection signatures checked with javap. Current0.38 build exec84482 running; comparator checks include strengths0..15, side/subtract, native carrier erasure guard, protection, one-solid conductor and actual scheduled2tick delay gating final harness success. Need run Paper/check/headless after build, fix issues, install. Native villager farming still confirmed missing; do not mark full goal complete.",
+    "0.38 installed:15906 Paper/1557 headless/123 unit, all matching and zero plugin errors. ComparatorSources shared bridge for Board/Camp Oven/Feasts/Pies passed native strength0..15, compare/subtract/side suppression, carrier erasure guard, protection, one-solid conductor, actual two-tick scheduler sentinel, actual providers: full board15, input-onlypot1/internalmeal2, everywholefeast/pie remaining count. Sources removed ondestroy/unload/close, ordinaryNativecomparators restored. 0.39 farmer implementation not yet written. Plan is native HarvestFarmland subclass overriding checkExtraStartConditions and tick with scoped temporary canonical-seed WHEAT_SEEDS adapters and mature-crop WHEATage7 masks, restoring in finally; source behavior navigation/timing/weights preserved. MONITOR accepted EntityChangeBlockEvent harvest is cancelled only to replace vanilla wheat drops with canonical break callback after restoringoriginalsensor; suppress nearby-playerFortune via shared scoreguard. Plant event stays accepted, Nativeplaceswheat/consumesproxy1, then finally converts accepted consumed customseed to canonical crop. Need distinguish vanilla seed slots vs proxies through ordered event cursor, preserve proxy original metadata/counts. NativeNearestItemSensor subclass merges nearest component-matched seed using original32x16x32search/32distance/LOS, no globalpoison tag; custompickupfor seeds NativewantsToPickUpfalse usesEntityPickupItemEvent andoriginalnative inventory. NativeBrainavailableBehaviorsByPriority containsHarvestFarmland nestedinsideGateBehavior/ShufflingList weightedentries. Replace entry withnew WeightedEntry(wrapper,sameweight) constructor reflection, preserving originalentry forrestore; do not mutate final datafields. Replace actualNearestItemSensor inBrain.sensors map; rebuild bindings whenbrain refreshed, cleanupnative controls ondisable/unload. Bytecodefiles .cache harvested source signatures confirmed. See remaining-source-audit.md.",
+    "0.41 final applicable-core audit: 304/304 core FD recipes, 29 conditional loader integrations inapplicable; all 101 source behavior classes mapped. Passed 17,297 Paper, 1,557 headless and 126 source/asset checks. Native villager farming, knife carving/slicing/knockback, soup stacks, rich-soil tree retention, pot handle/portable preview/per-recipe XP and generalized source pick complete. Actual connected-client checks caught and fixed BoardContainer section reentrancy and Paper skipping Interaction pick events. Matching final artifacts installed; original worlds/player data retained. Exact client-mod parity remains explicitly false.",
+    "0.44: cooking-focused Nether Delight complete: 33 source items accounted for, 17 new items, 12 source preparation routes, eight canonical merges and eight optional exclusions. Fizz atlas, ingredient glyph collisions, cookbook sections, repeated save/craftability work and internal chat feedback fixed. Diagnostic native runs are isolated from release evidence; exact artifact checks retained.",
+    "0.45: More Delight cooking port complete: 31 new foods, 36 source preparations, two canonical knife merges and optional compatibility exclusions. Shared cookbook classification now covers Camp Oven replacements; actual tea/coffee membership is tested.",
+    "0.46: End\u2019s Delight cooking scope implemented: 57 ingredients/dishes, 68 source preparations, five canonical station/tool merges and one decorative crate exclusion. Source hunting and succulent acquisition, source whole-dish stages, explicit cookbook sections and canonical custom serving containers are validated. Optional teleport/combat/Comfort/duplicate advancement tree omitted.",
+    "0.47: Reported cookbook/model, brewery/Spirited wine and Hoglin hint fixes; source Propelplant generation/harvesting; generated all-results Culinary Extravaganza; Barbeque\u2019s Delight cooking scope. Twenty-four foods, 23 source preparations plus one existing-station burnt-food route. User omitted optional seasonings.",
+    "0.48: Vintage Delight cooking scope, 69 new items, 82 preparation records, eleven timed fermentation recipes, four field crops, Gearo berries, two pizzas, canonical cheese/dough, correct tabs, seven-seed discovery grid and automatic Culinary Extravaganza update. Discovery navigation always visible, freshly scanned and safely empty.",
+    "0.49: Veggies Delight cooking scope, 87 items, 99 source recipes, seven crops, seven served foods, fifteen trades, 38 compostables, correct cookbook tabs and automatic Culinary Extravaganza update. Repairs Vintage atlas paths and the combined seed page.",
+    "0.50: Dumplings Delight cooking scope, 33 new items and 24 recipes, five source crops, original structure seed loot, Calamari squid drops and seven-serving Dumpling Medley. Inset nineteen-seed page, corrected Fermenting Jar arrow/ingredient models/active and persistent completion particles, positive elapsed wine age after spiriting, and normal Egg representatives for interchangeable egg groups."
+  ],
+  "status": "applicable_core_complete_with_documented_adaptations",
+  "validation_limits": [
+    "No live rendered-client acceptance session for this checkpoint",
+    "Matching plugin and datapack must be installed together; Java-only upgrade does not contain the hit-function hook"
+  ],
+  "source_recipes": {
+    "implemented_recipe": 304,
+    "not_applicable_optional_integration": 29
+  },
+  "feature_report": "reports/feature-coverage.json",
+  "final_plugin_sha256": "c42c65443605afebb5ac1a38949776c2dc7d5d821be407bed2cd8ac3566de116",
+  "regression_report": "reports/regressions-0.42.3.md",
+  "trails_tales": {
+    "status": "cooking_scope_implemented",
+    "registered_items": 34,
+    "new_items": 24,
+    "recipes": 24,
+    "source_recipes": 6,
+    "authored_recipes": 18,
+    "scope": "TRAILS-AND-TALES.md"
+  },
+  "ends_delight": {
+    "status": "cooking_scope_implemented",
+    "registered_items": 63,
+    "new_items": 57,
+    "source_recipes": 75,
+    "implemented_recipes": 68,
+    "scope": "ENDS-DELIGHT.md"
+  },
+  "barbeques_delight": {
+    "status": "cooking_scope_implemented",
+    "registered_items": 33,
+    "new_foods": 24,
+    "source_food_recipes": 23,
+    "authored_preparations": 1,
+    "scope": "BARBEQUES-DELIGHT.md",
+    "seasonings": "omitted_at_user_request"
+  },
+  "vintage_delight": {
+    "status": "cooking_scope_implemented",
+    "new_items": 69,
+    "preparations": 82,
+    "fermentation_recipes": 11,
+    "source_recipe_files": 219,
+    "scope": "VINTAGE-DELIGHT.md"
+  },
+  "veggies_delight": {
+    "status": "cooking_scope_implemented",
+    "new_items": 87,
+    "preparations": 99,
+    "source_recipe_files": 113,
+    "scope": "VEGGIES-DELIGHT.md"
+  },
+  "dumplings_delight": {
+    "status": "cooking_scope_implemented",
+    "new_items": 33,
+    "preparations": 24,
+    "source_recipe_files": 43,
+    "scope": "DUMPLINGS-DELIGHT.md"
+  }
+}

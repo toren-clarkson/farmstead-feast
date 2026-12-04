@@ -1,0 +1,13 @@
+{
+    "id": "ice_cream",
+    "name": "Ice Cream",
+    "ingredients": [
+        "minecraft:ice",
+        "cnk:milk_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 6,
+    "saturation": 1.2,
+    "category": "desserts",
+    "tool": "mixing_bowl"
+}

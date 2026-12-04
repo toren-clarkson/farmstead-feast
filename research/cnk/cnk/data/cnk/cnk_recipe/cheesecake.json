@@ -1,0 +1,16 @@
+{
+    "id": "cheesecake",
+    "name": "Cheesecake",
+    "ingredients": [
+        "cnk:cheese",
+        "cnk:milk_bottle",
+        "minecraft:sugar",
+        "minecraft:wheat",
+        "cnk:butter"
+    ],
+    "nutrition": 8,
+    "saturation": 6.4,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

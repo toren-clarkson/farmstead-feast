@@ -1,0 +1,26 @@
+{
+  "source": "User-supplied deployment startup log; private player/network details omitted.",
+  "confirmed_failure": {
+    "plugin": "FarmsteadFeast 0.12.0-dev",
+    "server": "Paper 26.3 build 265 stable",
+    "phase": "onEnable item manifest decoding",
+    "error": "Expected literal . after consume_seconds=2147483648 in interpolated command SNBT",
+    "affected_definition": "cnk:coffee_cherries",
+    "effect": "Companion disabled before Camp Oven, crop visuals and other listeners started."
+  },
+  "fixes": [
+    "Decode definitions through ItemStack.CODEC with JSON registry operations.",
+    "Handle all CNK crop-sensor families and preserve rice water.",
+    "Use block.* localization keys for placeable vanilla items.",
+    "Bridge native book clicks to the original CNK renderer.",
+    "Restore held-skillet sizzle and stop-use pose at completion."
+  ],
+  "limits": [
+    "New companion startup and player interactions still require a full Paper/client run.",
+    "The source FD orange item progress bar and optional attack-key flip are still pending; no claim of exact visual parity."
+  ],
+  "environment": {
+    "paper": "Previous startup attempt blocked before plugin enable by loopback selector socket denial.",
+    "desktop": "Current inventory attempt failed: native pipe unavailable; no Minecraft window could be inspected."
+  }
+}

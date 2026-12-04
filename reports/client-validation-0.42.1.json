@@ -1,0 +1,23 @@
+{
+  "status": "passed_selected_client_checks",
+  "checked_at": "2026-12-01T07:51:30.344006+00:00",
+  "environment": "Separate FFClientProbe client and loopback Paper 26.3 build 265 server; normal user server/world/inventory preserved.",
+  "plugin_sha256": "f03794c0d6c370d3518d602bd7a80a2cbd59ac8eecec47b47f47d194a7b2d362",
+  "data_pack_content_sha256": "977ad76a861f467fe3a7ea2aae390f7cc3d9e1904a891b31e0b03799b79bffe7",
+  "resource_pack_content_sha256": "c1ab10644fa678067c441185ce8817940f5c74e0e899e98eaf073f751f3a220a",
+  "checks": [
+    "Actual mouse placement of rope fence, then Survival edge attack at x=0.05 through the lower target removes the root block",
+    "Both root and upper source positions are air after removal; connected Survival player falls from y67 through the former collider and settles at y64",
+    "Actual empty-hand mouse clicks open gate at the lower outer edge and close it through the upper target area; native block states confirm each toggle",
+    "Basket placed while looking at pitch30 remains upright; saved basket_face is UP",
+    "Final resource reload has no Farmstead Feast missing-texture/duplicate-sprite warnings",
+    "Selected checks run on the same JAR tested on both Paper builds 140 and 265"
+  ],
+  "runtime_plugin_errors": [],
+  "latest_resource_reload_fsf_asset_warnings": [],
+  "limitations": [
+    "Conservative broad client collision envelope retained by explicit user choice; exact thin fence collision is not claimed",
+    "No exhaustive multiplayer soak or controlled post-change CPU comparison",
+    "The earlier first-start shutdown remains separate and unreproduced; shutdown-only diagnostics remain included"
+  ]
+}

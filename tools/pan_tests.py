@@ -1,0 +1,145 @@
+"""Command assertions for actual skillet state transitions and cabbage farming."""
+
+from catalog import NS
+
+
+def pan_commands():
+    checks, commands = [], []
+    send = commands.append
+    def check(condition, label):
+        checks.append(label)
+        send(f'execute unless {condition} run say FF_TEST_FAIL {label}')
+    def absent(condition, label):
+        checks.append(label)
+        send(f'execute if {condition} run say FF_TEST_FAIL {label}')
+    def item(name, count=None):
+        return 'entity @e[type=minecraft:item,nbt={Item:{' + (f'count:{count},' if count else '') + f'components:{{"minecraft:custom_data":{{{NS}:{{id:"{name}"}}}}}}' + '}}]'
+
+    send('setblock 6 64 0 minecraft:farmland')
+    send(f'execute positioned 6 65 0 run function {NS}:crops/cabbage/place')
+    crop = f'@e[type=minecraft:item_display,tag={NS}.cabbage_crop,limit=1]'
+    check(f'entity {crop}', 'cabbage_has_distinct_crop_entity')
+    check(f'score {crop} cnk.max_age matches 7', 'cabbage_preserves_eight_source_stages')
+    send(f'tag {crop} add ff.cabbage_original')
+    send(f'execute as {crop} at @s run function cnk:scythe/cnk_crop/check')
+    check('entity @e[tag=ff.cabbage_original]', 'cabbage_immature_scythe_preserves_crop')
+    send(f'scoreboard players set {crop} cnk.age 7')
+    send('kill @e[type=minecraft:item]')
+    send(f'execute as {crop} at @s run function cnk:scythe/cnk_crop/check')
+    check(item('cabbage'), 'cabbage_harvest_drops_cabbage_not_lettuce')
+    check(item('cabbage_seeds'), 'cabbage_harvest_drops_distinct_seeds')
+    check(f'score {crop} cnk.age matches 0', 'cabbage_scythe_automatically_replants')
+    absent('entity @e[tag=ff.cabbage_original]', 'cabbage_harvest_removes_old_display')
+    send(f'execute as {crop} at @s run function cnk:bone_meal_crop/switch')
+    check(f'score {crop} cnk.age matches 2..5', 'cabbage_bonemeal_uses_cnk_hook')
+    send('setblock 6 65 0 minecraft:air')
+    send(f'execute as {crop} at @s run function cnk:cleanup/crop/base_pumpkin')
+    absent(f'entity {crop}', 'cabbage_cleanup_coexists_with_onion_bridge')
+
+    from vintage_delight import CROPS as vintage_crops
+    from veggies_delight import CROPS as veggie_crops
+    from dumplings_delight import CROPS as dumpling_crops
+    for name,(seed,maximum) in (vintage_crops|veggie_crops|dumpling_crops).items():
+        send('kill @e[type=minecraft:item]')
+        send('setblock 6 64 0 minecraft:farmland')
+        send(f'execute positioned 6 65 0 run function {NS}:crops/{name}/place')
+        plant=f'@e[type=minecraft:item_display,tag={NS}.{name}_crop,limit=1]'
+        check(f'entity {plant}',name+'_planting_creates_distinct_crop')
+        check(f'score {plant} cnk.max_age matches {maximum}',name+'_preserves_source_growth_stages')
+        send(f'tag {plant} add ff.vintage_original')
+        send(f'execute as {plant} at @s run function cnk:scythe/cnk_crop/check')
+        check('entity @e[tag=ff.vintage_original]',name+'_immature_scythe_protection')
+        send(f'scoreboard players set {plant} cnk.age {maximum}')
+        send(f'execute as {plant} at @s run function cnk:scythe/cnk_crop/check')
+        check(item(name),name+'_harvest_keeps_source_identity')
+        if name in vintage_crops or name not in ['garlic','cauliflower']:check(item(seed),name+'_harvest_retains_planting_material')
+        check(f'score {plant} cnk.age matches 0',name+'_scythe_replants')
+        absent('entity @e[tag=ff.vintage_original]',name+'_old_display_removed')
+        send(f'execute as {plant} at @s run function cnk:bone_meal_crop/switch')
+        check(f'score {plant} cnk.age matches 2..5',name+'_bonemeal_hook')
+        send('setblock 6 65 0 minecraft:air')
+        send(f'execute as {plant} at @s run function cnk:cleanup/crop/base_pumpkin')
+        absent(f'entity {plant}',name+'_cleanup')
+
+    send('kill @e[type=minecraft:item]')
+    send('summon minecraft:item_display 6.5 66 0.5 {Tags:["ff.cabbage_cut"]}')
+    cut = '@e[type=minecraft:item_display,tag=ff.cabbage_cut,limit=1]'
+    send(f'loot replace entity {cut} contents loot {NS}:food/cabbage')
+    send(f'execute as {cut} at @s run function cnk:cutting_board/cut/main')
+    check(item('cabbage_leaf', 2), 'cabbage_cutting_produces_two_distinct_leaves')
+    absent(f'entity {cut}', 'cabbage_cutting_consumes_one_head')
+
+    send('summon minecraft:item_display 7.5 65.5 7.5 {Tags:["ff.pan_test","farmstead_feast.pan","cnk.block"]}')
+    pan = '@e[type=minecraft:item_display,tag=ff.pan_test,limit=1]'
+    send(f'loot replace entity {pan} contents loot cnk:zzz_secret/pan')
+    send(f'data modify entity {pan} data.ff.pan set from entity {pan} item')
+    send(f'loot replace entity {pan} contents loot cnk:food/beef_cutlets')
+    send(f'data modify storage {NS}:temp pan.input set from entity {pan} item')
+    send(f'function {NS}:pan/read_recipe')
+    check(f'data storage {NS}:temp pan.recipe{{output:"{NS}:beef_patty"}}', 'skillet_uses_canonical_raw_beef_cutlet')
+    check(f'data storage {NS}:temp pan.recipe{{times:[120,80,60]}}', 'skillet_source_duration_and_fire_aspect_table')
+    send(f'data modify storage {NS}:temp pan.item set from entity {pan} data.ff.pan')
+    send(f'data modify storage {NS}:temp pan.item.components."minecraft:enchantments" set value {{"minecraft:fire_aspect":1}}')
+    send(f'function {NS}:pan/time')
+    check(f'data storage {NS}:temp pan{{duration:80}}', 'skillet_reads_fire_aspect_one_from_actual_item_components')
+    send(f'data modify storage {NS}:temp pan.item.components."minecraft:enchantments" set value {{"minecraft:fire_aspect":2}}')
+    send(f'function {NS}:pan/time')
+    check(f'data storage {NS}:temp pan{{duration:60}}', 'skillet_reads_fire_aspect_two_from_actual_item_components')
+    send(f'data modify entity {pan} data.ff.raw set from storage {NS}:temp pan.input')
+    send(f'data modify entity {pan} data.ff.raw.count set value 2')
+    send(f'data modify entity {pan} data.ff.recipe set from storage {NS}:temp pan.recipe')
+    send(f'scoreboard players set {pan} ff.pan_total 120')
+    send(f'scoreboard players set {pan} ff.pan_time 118')
+    send('kill @e[type=minecraft:item]')
+    send('setblock 7 64 7 minecraft:magma_block')
+    send(f'execute as {pan} at @s run function cnk:blocks')
+    check(item('beef_patty'), 'skillet_finishes_over_direct_heat')
+    check(f'data entity {pan} data.ff.raw{{count:1}}', 'skillet_cooks_one_unit_from_stack')
+    check(f'score {pan} ff.pan_time matches 0', 'skillet_resets_time_for_next_unit')
+    send('kill @e[type=minecraft:item]')
+    send('setblock 7 64 7 minecraft:air')
+    send(f'scoreboard players set {pan} ff.pan_time 118')
+    send(f'execute as {pan} at @s run function cnk:blocks')
+    check(f'score {pan} ff.pan_time matches 114', 'skillet_progress_cools_without_heat')
+    absent(item('beef_patty'), 'skillet_does_not_cook_without_heat')
+    send('setblock 7 64 7 minecraft:campfire[lit=false]')
+    send(f'execute as {pan} at @s run function cnk:blocks')
+    absent(item('beef_patty'), 'unlit_campfire_does_not_heat_placed_skillet')
+    send('setblock 7 64 7 minecraft:campfire[lit=true]')
+    send(f'scoreboard players set {pan} ff.pan_time 118')
+    send(f'execute as {pan} at @s run function cnk:blocks')
+    check(item('beef_patty'), 'lit_campfire_heats_placed_skillet')
+    absent(f'data entity {pan} data.ff.raw', 'skillet_clears_empty_input_stack')
+    send('setblock 7 64 7 minecraft:hopper')
+    send('setblock 7 63 7 minecraft:magma_block')
+    send(f'execute as {pan} at @s store success score $heated ff.test run function {NS}:pan/placed/is_heated')
+    check('score $heated ff.test matches 1', 'hopper_conducts_heat_from_below')
+    send('setblock 7 63 7 minecraft:air')
+    send(f'execute as {pan} at @s store success score $heated ff.test run function {NS}:pan/placed/is_heated')
+    check('score $heated ff.test matches 0', 'hopper_does_not_generate_heat')
+    send(f'data modify entity {pan} data.ff.raw set from storage {NS}:temp pan.input')
+    send(f'data modify entity {pan} data.ff.raw.count set value 2')
+    send('kill @e[type=minecraft:item]')
+    send('setblock 7 65 7 minecraft:water')
+    send(f'execute as {pan} at @s run function cnk:blocks')
+    check('entity @e[type=minecraft:item,nbt={Item:{count:2,components:{"minecraft:custom_data":{cnk:{ingredient:{type:"beef_cutlets"}}}}}}]', 'water_returns_uncooked_stack_with_components')
+    absent(f'data entity {pan} data.ff.raw', 'water_clears_skillet_contents')
+    send(f'execute as {pan} at @s run function {NS}:pan/placed/break')
+    check('entity @e[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{cnk:{pan:true}}}}}]', 'breaking_returns_the_same_canonical_pan')
+    absent(f'entity {pan}', 'breaking_removes_skillet_display')
+
+    send('summon minecraft:marker 8 65 8 {Tags:["ff.pan_cancel_test"]}')
+    session = '@e[type=minecraft:marker,tag=ff.pan_cancel_test,limit=1]'
+    send(f'data modify entity {session} data.ff.raw set from storage {NS}:temp pan.input')
+    send(f'scoreboard players set {session} ff.pan_id 777')
+    send(f'data remove storage {NS}:pan returned."777"')
+    send('kill @e[type=minecraft:item]')
+    send(f'execute as {session} at @s run function {NS}:pan/held/cancel')
+    check(f'data storage {NS}:pan returned."777"[{{count:1,components:{{"minecraft:custom_data":{{cnk:{{ingredient:{{type:"beef_cutlets"}}}}}}}}}}]', 'held_cancellation_preserves_exact_item_for_owner_return')
+    absent(f'entity {session}', 'held_cancellation_removes_session')
+    send('summon minecraft:item_display 8.5 65.5 8.5 {Tags:["ff.pan_last_unit"],data:{ff:{raw:{id:"minecraft:beef",count:1},recipe:{source_path:"minecraft/cooked_beef_from_campfire_cooking",output:"minecraft:cooked_beef",count:1}}},Passengers:[{id:"minecraft:item_display",Tags:["ff.pan_food"],item:{id:"minecraft:beef",count:1}}]}')
+    last='@e[type=minecraft:item_display,tag=ff.pan_last_unit,limit=1]'
+    send(f'execute as {last} at @s run function {NS}:pan/placed/finish')
+    absent(f'data entity {last} data.ff.raw','pan_last_unit_clears_raw_before_display_serialization')
+    absent('entity @e[type=minecraft:item_display,tag=ff.pan_food,distance=..16]','pan_last_unit_removes_food_display_without_zero_stack')
+    return checks, commands

@@ -1,0 +1,13 @@
+{
+    "id": "chocolate_bar",
+    "name": "Chocolate Bar",
+    "ingredients": [
+        "minecraft:cocoa_beans",
+        "cnk:milk_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 9,
+    "saturation": 1.8,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

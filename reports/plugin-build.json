@@ -1,0 +1,7 @@
+{
+  "status": "compiled",
+  "target": "Paper 26.3 / Java 25",
+  "version": "0.50.0-dev",
+  "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+  "runtime_validation": "Not implied by compilation. See paper-runtime-tests.json for the isolated full-server checks and rendered-client limitations."
+}

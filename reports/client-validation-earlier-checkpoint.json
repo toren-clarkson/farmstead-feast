@@ -1,0 +1,22 @@
+{
+  "status": "passed_selected_client_checks",
+  "minecraft": "26.3",
+  "environment": "Isolated loopback Paper world, real Theplatecrafter client; remote server/world unmodified",
+  "checks": [
+    "Original FD Camp Oven pot-shaped meal display and scoop render on native chest grid",
+    "Unused filler tooltips suppressed; native hover highlight remains",
+    "Seven-input feast ingredient grid is inside page margins with centered station and only the bottom result",
+    "Camp Oven diagram is inside page margins with arrow/pot/scoop shapes and only the bottom result",
+    "Reproduced empty-owner head name after native survival break/pickup before fix",
+    "Affected carried oven repaired on join; repeated native survival place/break/pickup keeps Camp Oven name after fix",
+    "Skillet hisses and Skillet sizzles captions appear from real source sound events; authoritative sound function exercised in client"
+  ],
+  "limitations": [
+    "Physical audio output is not captured; playback was confirmed through the real client sound subtitles",
+    "Continuous mouse-held Pan use and attack-key flip are separately covered by native probes, not fully exercised by desktop automation",
+    "Selective removal of unused-slot hover highlights requires a client mod",
+    "Final removal of two unused seven-input recipe frames is asset-only and covered by source/layout tests"
+  ],
+  "plugin_sha256": "26ed121582e6fb86dba69fcacbb8026c1271daa82d1e54629dbb6f128eeaf012",
+  "data_pack_content_sha256": "9e3801cdafad237ec4f8f945c9088fb56d76b2b695c04ca1e594504b162e137d"
+}

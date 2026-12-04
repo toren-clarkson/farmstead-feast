@@ -1,0 +1,38 @@
+[
+  {
+    "name": "pink_petals",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD12u+UryWBmh/2odTuaKrlY6Pzls35qdn8y+f3udzpqsf5AAAAAXRSTlMAQObYZgAAAFhJREFUeNoFwYkBwDAIBCDM0+jtP3ABADgAgHMOKAAHVBU6YQNFd05mFrDp9DcTIAlmBkjmpYoNl0y+qmHh3ouqggUXbAA2WCQBCyyvXwIAXjcAYAMALIAfDpIB3miJqmMAAAAASUVORK5CYII=",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pink_petals.png",
+    "sha256": "e4439d9b72f24640e2b3186c0595fe74b1c4bdbf1280949ddd8d18beaad20598"
+  },
+  {
+    "name": "pitcher_plant",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAACM9ct71Me+nP97rseVheZwhrVvbMxNVJl/Q2xXLkovWpQaAAAAAXRSTlMAQObYZgAAAFtJREFUeNoFwcEBAjEAArBAH+r+4+pREwAAAW/XvuDA+1riwoFjm+Mi4MWmewjwYZuHA16l+V4UkLigwBhwoGVuhgPpL3sYinTwCIp47nYjKNqEaFFQrYKilAJ/+XElNPPEnfwAAAAASUVORK5CYII=",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_plant.png",
+    "sha256": "0a69b2e2d7cd5ab41c8eefd317aafb6ff8f24d5aebfa9acc184d0c7930e90669"
+  },
+  {
+    "name": "torchflower",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAKlBMVEUAAABlLXD84lf2uSfeiyXQMRTocnKhJhBlh26jin8TRTIcWzonhF1GWGax2zjLAAAAAXRSTlMAQObYZgAAAGFJREFUeNoFwYkBgkAQBLDMISj79N+uCYADADgHALjOBThAOMAHkAAA1+d5ABDP/dwAEPcXuwlg3cwESbJ6XjMLZGf0O9MA3T31m2YTErqnunoDklU91QWgqqurAKCqC/gD7p8CzHp0JmAAAAAASUVORK5CYII=",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/block/torchflower.png",
+    "sha256": "e39269a8720a75751ff5f2c1478389c970c1a82da9c4dde83e5aca4319ddd2fa"
+  },
+  {
+    "name": "sniffer_egg",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAAfNzgmTUV4JTUva1aWMDqzQkBPgHFPnnHEWFFXGS6WBGZaAAAAAXRSTlMAQObYZgAAAGBJREFUeNpNzEkOwDAIBEEwq/n/g6MxccjcuoQgomJmpllZhOpQiUfmj8rM88jiD9whCwLokwxpKXll2yeHdqZdWKpqHunawgvi7jsuXAkFQDB8OjAiIkU0gga0gLqHOh/UrAMwV4TQygAAAABJRU5ErkJggg==",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/sniffer_egg.png",
+    "sha256": "b78f568bc8f0bf3dd96fddd1c8f9d7e104e30ffe76aa357089cc2b9cf07de9ec"
+  },
+  {
+    "name": "pitcher_pod",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAADbtXLRmWKtZT9+VU17QyRlPzNNMCY2JRsySJE7AAAAAXRSTlMAQObYZgAAAFpJREFUeNp1zzEOBDEIQ1ESzDf3P/EWSzSKRuPOT1A4PiIR+Opb4gjKvTKXBizByto50MIpPT+NS1Ii9x9cFiJxxwggygeisaG644DtuT/Snn7R28Bxx/3e/QNjHAKRVlwYHwAAAABJRU5ErkJggg==",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_pod.png",
+    "sha256": "a60543ab8cdf6357b8e1ca3d3f684630f6527140d7e9935651350ccca274dc14"
+  },
+  {
+    "name": "torchflower_seeds",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAADTulStpFKFi053bUYog1wjb0sibkodWjkcWTgURjMXxLZDAAAAAXRSTlMAQObYZgAAAFRJREFUeNoFwYEBAyEIBLAIaO/Zf+AmAAAANg8A2AcA7Hd/ALDsFwB3sSyA8IJ94C1U3AD20qeQC4KuQkAqTDUqkNPMoE+Bqga6GnQNMAOYAQAAwB/aCwF91gLzjwAAAABJRU5ErkJggg==",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/torchflower_seeds.png",
+    "sha256": "0ab6b4f87745b7e186dec735435b2c29f39ee97ad46737fb54ddc413587ef7fc"
+  }
+]

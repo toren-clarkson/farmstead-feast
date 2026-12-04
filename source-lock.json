@@ -1,0 +1,157 @@
+{
+  "status": "source_snapshots_recorded",
+  "sources": [
+    {
+      "project": "cnk",
+      "repository": "maybejake/crop-and-kettle",
+      "ref": "4d0bf2899b8eac8d0c6767826decc02f0d516b3e"
+    },
+    {
+      "project": "fd",
+      "repository": "vectorwing/FarmersDelight",
+      "ref": "dd8b9b0bfec916a2da88a6d64e3a37f4a02c3259"
+    },
+    {
+      "project": "trails_tales",
+      "path": "full repos/Trail-And-Tales-Delight",
+      "snapshot_sha256": "20f747dcc74c55f2479b6e1e28d8307c631bcbdfa2adce9e693af99ea88b458e",
+      "file_manifest": "reports/trails-tales-source.json"
+    },
+    {
+      "project": "nethers_delight",
+      "path": "full repos/NethersDelight_Forge",
+      "snapshot_sha256": "9eb3cb4e26a82224c74b4165eda895dc3fb7cf0b6601e64c412dbf39b250141c",
+      "file_manifest": "reports/nethers-delight-source.json"
+    },
+    {
+      "project": "moredelight",
+      "path": "full repos/moredelight",
+      "snapshot_sha256": "e706351be81c6d0da0bb8db0f097fd5d22281a699ec447f815b3e516ae84db0f",
+      "file_manifest": "reports/moredelight-source.json"
+    },
+    {
+      "project": "ends_delight",
+      "path": "full repos/End-s-Delight",
+      "snapshot_sha256": "76952ea60a7a5d3528f4407f2e61cdb534089732e5915b5421d64b5c8e64f191",
+      "file_manifest": "reports/ends-delight-source.json"
+    },
+    {
+      "project": "barbeques_delight",
+      "path": "full repos/BarbequesDelight",
+      "snapshot_sha256": "c8dd8a423ec2362cf25b0a1817fe8f5281055ea0ed70615d8532191af84f54b6",
+      "file_manifest": "reports/barbeques-delight-source.json"
+    }
+  ],
+  "files": [
+    {
+      "project": "cnk",
+      "path": "cnk/plugins/recipes.py",
+      "blob_sha": "b637a65fa38c5afc0d83ce1edf1eaf2873364667"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/assets/cnk/lang/en_us.json",
+      "blob_sha": "6effb63f8d622e1aea1db6566f23da1aeedc18c5"
+    },
+    {
+      "project": "cnk",
+      "path": "addon_dev/CnK-AddonExample-DP/data/cnkea/function/cookbook/pages/pumpkin_pie.mcfunction",
+      "blob_sha": "15b8a781721cb31a356cd22ae1ad0014f6599c1b"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cookbook/pages/crop_seeds/register.mcfunction",
+      "blob_sha": "b3d45ec8df91cde48d39fe86cc81feeec571ed03"
+    },
+    {
+      "project": "fd",
+      "path": "src/main/resources/assets/farmersdelight/lang/en_us.json",
+      "blob_sha": "fe81214ba947417daddca6879209fccd2aca4fff"
+    },
+    {
+      "project": "fd",
+      "path": "src/main/java/vectorwing/farmersdelight/common/registry/ModItems.java",
+      "blob_sha": "2c7bf9305f25d9d85ae9d183486ad28edba66f6b"
+    },
+    {
+      "project": "fd",
+      "path": "src/main/java/vectorwing/farmersdelight/common/registry/ModBlocks.java",
+      "blob_sha": "a2f643277ba3aae2736f796a5ae4344e6f0c78b8"
+    },
+    {
+      "project": "fd",
+      "path": "src/generated/resources/.cache/e5c5eb35b4ba40351ecb7d9f04c3527f2f5779b0",
+      "blob_sha": "ae0eff601f62676eba88c7b036d9653533a36e73"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/egg_fried_rice.json",
+      "blob_sha": "318adacd4f123e1e63647a82948d20013c5b0306"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/noodles.json",
+      "blob_sha": "97f6fcb608bdb8eddb4528512e19035d358f9b12"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/hamburger.json",
+      "blob_sha": "8d9444c52fddef741d85642ea7b971ff48030d73"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/apple_pie.json",
+      "blob_sha": "bd89bc7afc5d981c8391aa7c208b2c379cac3e8a"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/honey-glazed_ham.json",
+      "blob_sha": "c413509f0a3625be0376799db8819ab55eeb2b4f"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/cnk_recipe/hot_chocolate.json",
+      "blob_sha": "377a0e035eee8b63571d8480b6670565f6dcbfd3"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cooking_pot/crafting/generic/beef.mcfunction",
+      "blob_sha": "ebf7f35cc9c1a21218d0a5328b3a68ed3e5f3ea1"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cookbook/pages/crop_seeds/page.mcfunction",
+      "blob_sha": "10de759b032463e286c8e60b62c4add4422d96b4"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cookbook/grant/rice.mcfunction",
+      "blob_sha": "cc192aeca9b1ae6d75b956dad6f5d252e2eb2105"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/advancement/cookbook/rice/item.json",
+      "blob_sha": "278bfcb49f327e8cb135cf62d7f999110f5f6068"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/loot_table/zzz_secret/pan.json",
+      "blob_sha": "283ba3ce6bd688d9a24a25b766b5352540959b66"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/mystery/pan_hit.mcfunction",
+      "blob_sha": "13a84ba03b94ba78ac5b074e880010110bda842e"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cookbook/get_page_data.mcfunction",
+      "blob_sha": "118e5334f8202348cb9827e81665134fd84d5bf7"
+    },
+    {
+      "project": "cnk",
+      "path": "cnk/data/cnk/function/cookbook/pages/register.mcfunction",
+      "blob_sha": "162e5475880d51db3ff8aae38d45b4c23bc857a2"
+    }
+  ]
+}

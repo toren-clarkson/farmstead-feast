@@ -1,0 +1,15 @@
+{
+    "id": "infernal_cupcake",
+    "name": "Infernal Cupcake",
+    "ingredients": [
+        "minecraft:egg",
+        "cnk:milk_bottle",
+        "cnk:chili_pepper",
+        "minecraft:wheat",
+        "minecraft:blaze_rod"
+    ],
+    "nutrition": 9,
+    "saturation": 5.4,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

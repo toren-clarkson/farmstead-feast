@@ -1,0 +1,15 @@
+{
+    "id": "cinnamon_roll",
+    "name": "Cinnamon Roll",
+    "ingredients": [
+        "cnk:dough",
+        "minecraft:sugar",
+        "cnk:milk_bottle",
+        "cnk:cinnamon",
+        "cnk:butter"
+    ],
+    "nutrition": 8,
+    "saturation": 8,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

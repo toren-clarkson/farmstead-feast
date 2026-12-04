@@ -1,0 +1,23 @@
+{
+  "profile_sha256": "7379f960a522a61f53ab06cb1a59fcda686822c8f0b7a03105629d0143168cd7",
+  "confirmed_hotspots": [
+    "CampOvens.save serializes unchanged inventory and updates its block every tick",
+    "BoardContainer.sync repeatedly copies unchanged display items",
+    "RecipeBookVisuals.canCraft converts the same inventory for each recipe"
+  ],
+  "idle_oven_save_100_ns_before": 38848500,
+  "idle_oven_save_100_ns_after": {
+    "140": 10232200,
+    "265": 6193700
+  },
+  "unchanged_saves_dirty_chunk_before": true,
+  "unchanged_saves_dirty_chunk_after": false,
+  "changes": [
+    "Skip unchanged oven persistence and reuse encoded item state for progress-only changes",
+    "Read native board display state and skip unchanged synchronization",
+    "Convert inventory once per recipe-book refresh"
+  ],
+  "limits": [
+    "Operation-level native timings; not an overall CPU or client FPS measurement. No fresh multiplayer Spark/soak comparison was collected. No mechanic was removed solely on inclusive profiler totals."
+  ]
+}

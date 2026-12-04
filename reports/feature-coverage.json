@@ -1,0 +1,730 @@
+{
+  "scope": "All upstream block/item/effect/event/mixin behavior classes, plus recipe/registry/data coverage in the linked reports. Validation is tied to the matching Paper JAR/datapack by status.py. Rendered client acceptance remains separate.",
+  "source_classes": [
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/AbstractStoveBlock.java",
+      "sha256": "71954489ec388b4a5894ab2cb3b346528b94963d058a0628c2395cd297949c90",
+      "feature": "canonical_stove"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/BasketBlock.java",
+      "sha256": "c4f56a5beb4ec474366bb966594cb638cbd0327920d02daf77373b7d6191a5b3",
+      "feature": "baskets"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/BuddingBushBlock.java",
+      "sha256": "297b7ea42b6da66975dfe767288c61097f84688d95c84c8b92b6742bdcc2e1fe",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/BuddingTomatoBlock.java",
+      "sha256": "f8b1048f950725731c1c2c11d86eae1551e711d9ba5a430f000cc9679554bf22",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CabbageBlock.java",
+      "sha256": "185b1f5c68b9350fc88125f7b753f4b5eb380f7eb8effd702c6e95436c719764",
+      "feature": "crops"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CabinetBlock.java",
+      "sha256": "1644133a7100bb8cb8f2fc10e47304b42475b6d056b4dc11765a6ab823853142",
+      "feature": "cabinet"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CanvasRugBlock.java",
+      "sha256": "758fbcd1e53d0db3704856d79a9c92d83dad143bcb36f84e22ece76ed4e9f8e8",
+      "feature": "mats"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CeilingHangingCanvasSignBlock.java",
+      "sha256": "e776310515e7801ec74bbb4b17f26f41bc6bfe2b124634424d68c45d2cefae99",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CookingPotBlock.java",
+      "sha256": "108c83bc3c440a250ebb9963e8517c17abf4fd6cda475717ccab14ae3db4d193",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/CuttingBoardBlock.java",
+      "sha256": "6ed2c5602ed8bba6e06e6db8c1e1d9ef16fd45d25033de0a36bd937209d3ce22",
+      "feature": "cutting_board"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/AbstractStoveBlockEntity.java",
+      "sha256": "4f0e2d3ccca670156414d228a46f51ea31f919db6f6ebc4b4f65c3ae4e93aa3b",
+      "feature": "canonical_stove"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/Basket.java",
+      "sha256": "1ed4f3164f7e9a4e5e094ef0b78db8ebd118fde6b5ee56fa56ae4173913fedbe",
+      "feature": "baskets"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/BasketBlockEntity.java",
+      "sha256": "b113a5641a7e559614e843d43b3db319c73fc57bc953c4dffa7cd65bd6366af0",
+      "feature": "baskets"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/CabinetBlockEntity.java",
+      "sha256": "e239663822c88245361bd4426f5fab42f4331bf00efc697f816225a470f07252",
+      "feature": "cabinet"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/CanvasSignBlockEntity.java",
+      "sha256": "5f084067d4d9e01591fe941a51edf3996fc1109260daf50fd5668e5c37366b6e",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/container/CookingPotMealSlot.java",
+      "sha256": "146b780f64d9e45611335f586fe4d75370e2c5d543c1f3f3a75614a06befea9b",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/container/CookingPotMenu.java",
+      "sha256": "e8fe74a8aa974771aaa84519051bf2099ca2b308494f560f5bea1efbbcb573e4",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/container/CookingPotResultSlot.java",
+      "sha256": "f2ae0433b77e6f81453b680bdabd8be35bf53b2ae9f8f808e7843b02b07ca68f",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/CookingPotBlockEntity.java",
+      "sha256": "763f5de2daf50ee19d282c4fa3c33e129b0568ca8734ee9a47ebddb8056ac481",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/CuttingBoardBlockEntity.java",
+      "sha256": "bd43cac17fa596b4cd5c3b5e6b5e778cd4665f037b4b0ebc6ca500141eab70e6",
+      "feature": "cutting_board"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/dispenser/CuttingBoardDispenseBehavior.java",
+      "sha256": "97b75456bd9c5fd79fd09a5cc99327466f9e87192ef495baa6e91434dab14a8b",
+      "feature": "cutting_board"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/HangingCanvasSignBlockEntity.java",
+      "sha256": "a217cb5d215ae74a80df86f2949ae71aef958a55f2453a18aece85fdf1de242d",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/HeatableBlockEntity.java",
+      "sha256": "92529c46c719a57c3c6196e9cc38e9ec1bced6978c4944c6f115186ded1f5557",
+      "feature": "native_components"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/inventory/BasketInvWrapper.java",
+      "sha256": "b2d9ce305206b1f2b8ba94ea6c03227898d990803c5c2f2102b54301ce2fec82",
+      "feature": "baskets"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/inventory/CookingPotItemHandler.java",
+      "sha256": "ef81c80dc1d12e008336153775eefae0887e05cfb8ee9b278b6d25a1f4ef38a4",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/SkilletBlockEntity.java",
+      "sha256": "3fc48af500c7ccdf1db2c22d2ce322fff5c2130cbdfe2c4893b693c09e5a17bf",
+      "feature": "pan"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/StoveBlockEntity.java",
+      "sha256": "0d8695b1d0f28519c15e3a3fd7bd13ae5bb9187a31420d48b6abb8ddf74b487f",
+      "feature": "canonical_stove"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/entity/SyncedBlockEntity.java",
+      "sha256": "798c4ddd1c048a3dcaffbae8e3c45a7482544bb5ad62ef2e794c62f278424ee2",
+      "feature": "native_components"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/FeastBlock.java",
+      "sha256": "3205c945b82da17eebb777f7eec550146ed375bc22311176e3f200837632f9a5",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/GleamingSaladBlock.java",
+      "sha256": "5b76cd7353628a7c792e6850e5ca026e13ed54f76ba1adde379e347581d13137",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/HangingTomatoBlock.java",
+      "sha256": "aba20249932a229c43c32c06a046ecf4e14ce1639b1bde3eebdda1d6f4772986",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/MushroomColonyBlock.java",
+      "sha256": "bdac6b5c7c2ed7b6d2d22dd3f118574a0b1cc5b59fdb7bad3402b5f94d8bae76",
+      "feature": "colonies"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/OnionBlock.java",
+      "sha256": "eb46da1ecbab45578897079bd1767a15d3619d1c5ec1c3c137f721d4572f6fb2",
+      "feature": "crops"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/OrganicCompostBlock.java",
+      "sha256": "5950522feef65bff51d3e1e84bf881a45f43a0c69cba697dddbf42a7b7f65dc4",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/PieBlock.java",
+      "sha256": "37efcc4f85f61555374634abd963d312096506e11917adc61e379ff7eaa997c0",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RiceBaleBlock.java",
+      "sha256": "42e6a07a113752e563a6f253c9b662cdcc11a9ff1e0fd1a873f955837a142a98",
+      "feature": "bales"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RiceBlock.java",
+      "sha256": "24eaa3c29b82e690aa536ffedd14bd78e5d4b1d8b78a864da23509f0ea57b19a",
+      "feature": "crops"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RicePaniclesBlock.java",
+      "sha256": "1be93349ba7f6dc0f8aa44b133a8d322f39308ae35ee5a706e7ecd3aa0a4e15a",
+      "feature": "crops"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RiceRollMedleyBlock.java",
+      "sha256": "9094ab1c4f87f235bd1c3cd7a93b79848b8b0eb0821e0a4d41a8068ef6ee0698",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RichSoilBlock.java",
+      "sha256": "5134b1bb53577c47142249a74053e142ed197110b5c7a68be601f0471806f281",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RichSoilFarmlandBlock.java",
+      "sha256": "bb45e645e0bcaf59feee0c2635a7ba78dafb5c07f3a63e7857f6484320193d91",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RopeBlock.java",
+      "sha256": "f77d7dbad3b1f1cca60c4fc2722a9515b904ccc5b0fe41031e35de1ef48a6874",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RopeFenceBlock.java",
+      "sha256": "a4be057e27eff16986a77c2a0a25956df29c8f3b96793cc94570f2a9ff8c0240",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RopeFenceGateBlock.java",
+      "sha256": "d064d4dfb5ace2a1846f8c314a0cfe1b4f8ce530f3cf6f32f228dc7b52fcdace",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/RotatedFeastBlock.java",
+      "sha256": "d3e19d6c44ff2c5338a24ada9a4c525f1b54f7820788cef459a11ec61b31c493",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/SafetyNetBlock.java",
+      "sha256": "3740f0c4e0b73b4c43c3c8e1e26ef8c0b862c3ef6915e99dcbaca1fdc87be40a",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/SandyShrubBlock.java",
+      "sha256": "23c61378b3eb173749313682ad083ce180136dc4b345487e81fc37bb4aaa665b",
+      "feature": "wild_plants"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/SkilletBlock.java",
+      "sha256": "27a0e87d26b7d73076c544e4e1a91cc2966167c5524def3370dca71c7371c8df",
+      "feature": "pan"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/StandingCanvasSignBlock.java",
+      "sha256": "df9fc0872d6fbc2ea8355c738a7799250790288eda3f30355121e1f58f499c20",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/state/CanvasSign.java",
+      "sha256": "084bf466e6f6f7c7dd1b3595103a74790b66b46b9e32ef4fdc307d128f8dd2c8",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/state/CookingPotSupport.java",
+      "sha256": "2817ade74f65306bd639934931654f4871b9629cf6558e9ff2c3450d01499e8a",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/StoveBlock.java",
+      "sha256": "63eeda2b646618c3e619bd5cd03bd133094e2e0684db2046ff505984732e1e34",
+      "feature": "canonical_stove"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/StrawBaleBlock.java",
+      "sha256": "aadd1825a163e0d76a710ef97c3184e75154356fa1135855789c388714f5fa69",
+      "feature": "bales"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/TatamiBlock.java",
+      "sha256": "17311e140709e6e0efcd86531d79e09d0fda6d58b77c763f05a3ea9dd2849898",
+      "feature": "mats"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/TatamiHalfMatBlock.java",
+      "sha256": "de7bc348781d232f026f1922aabe943d8c28685f3ad46acf70fc0b03c74d78f9",
+      "feature": "mats"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/TatamiMatBlock.java",
+      "sha256": "13fb5e2f760d23bbdc28a4eec9298f2b6db58f00d5f7b69dc938c70696c4a972",
+      "feature": "mats"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/TomatoBlock.java",
+      "sha256": "8b63c0e6274c72bc3376789e1e74b88c7ac53aae40e6694903c8aec09db19a2f",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/TomatoVineBlock.java",
+      "sha256": "d0caac08ff21aa589905fe2466d78fbe9782fa8e389058590a6e02c4673dabf8",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/WallCanvasSignBlock.java",
+      "sha256": "bae6ccaa588551c70181271b6bd2aeae35512d3bccddc64ae81fac7d25ab778a",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/WallHangingCanvasSignBlock.java",
+      "sha256": "9b40922a1b35e614ec29a78afed168fc1ed3bbe4ffb74beda82e1f5ac41eb125",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/WildCropBlock.java",
+      "sha256": "f841e9acba2c33b9fa211c4d4f9e18b35f57e6e6b8692681a1536af9644b8699",
+      "feature": "wild_plants"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/block/WildRiceBlock.java",
+      "sha256": "fd168e56aa63b9a020eb4c9bf0875c740fecfc59510272730f47b6030c56dc5e",
+      "feature": "wild_plants"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/component/ItemStackWrapper.java",
+      "sha256": "7853e469f3ee255d4a48116cfb7031a9a51dde65557659dbdb0d78c8fe24666f",
+      "feature": "native_components"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/ConsumableItem.java",
+      "sha256": "bbcccc40715de8c86933abafc020a947b5623707dff13282c91a3279b828a032",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/CookingPotItem.java",
+      "sha256": "263a4095376a68199051ec2aea3797768fd2a295d0f59ec9cf2a10615101b43d",
+      "feature": "camp_oven"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/DogFoodItem.java",
+      "sha256": "fb622a5185cc132cca2061486e01b75e6b402fe1d965cbe7a0694d7da696a71e",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/DrinkableItem.java",
+      "sha256": "4968728cb18898fa35de7da6ddb1ef8fe45f6e346a3aed209dffcb775a04b60a",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/enchantment/BackstabbingEnchantment.java",
+      "sha256": "a7508817ff5b2407b5eda25834ac2929f8939760f2923b8785cc9d96cdce586d",
+      "feature": "knife"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/FuelBlockItem.java",
+      "sha256": "1a64fd080b6233ca0e72b2f96359e697e810061710afc7aa4b4c650c806e5a2b",
+      "feature": "native_components"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/FuelItem.java",
+      "sha256": "588d80994975089989942e0e22a61c9dbd3b28ef2c213627377c82fefcc62f1d",
+      "feature": "native_components"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/HorseFeedItem.java",
+      "sha256": "da2ba311604b58d8646431063b0a243fa2ac288bb8c08cb8786374ebd9142785",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/HotCocoaItem.java",
+      "sha256": "465b60822ec2a1e21bda51c74310caeabddf007ae914e06aa412b86c675d9432",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/KnifeItem.java",
+      "sha256": "461b92d1edba16426328c413d9d8d5d756a9d737f76a3e84f7b1c684cd8940e9",
+      "feature": "knife"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/MelonJuiceItem.java",
+      "sha256": "c41a65d162db10adac1ac6eb9c5149572ff866509fd6945b24612c4b56977b36",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/MilkBottleItem.java",
+      "sha256": "7da9185d313ec63bccacc88ea379599d4c69a2ce4b3cd3c99be23f2e806e57b2",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/MushroomColonyItem.java",
+      "sha256": "e8717c58abc5e013ab4116ef138e1c02a57476f76e028f8800f72982a847416d",
+      "feature": "colonies"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/PlaceableItem.java",
+      "sha256": "56c1279e135565ccc6f280b3910329a32e2969c112a160c8019fc940b5532cfb",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/PopsicleItem.java",
+      "sha256": "ff3137ac384b0142509a4b5c527bd05d764828ef1983455e257f024a0bd220ab",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/RiceItem.java",
+      "sha256": "51ec35fcbceeced523732cb55102617b09fab1ec9d98f2e598cb0e40ba3d5cfc",
+      "feature": "crops"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/RopeItem.java",
+      "sha256": "61bc4d672f9a580615c494a19617e326da06bdf78a280fc283baf18c545ec8df",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/RottenTomatoItem.java",
+      "sha256": "f34322ed527792fe4c3af6ce9813d86f2c3985592ecf6862eebb1f79b63621a4",
+      "feature": "tomatoes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/item/SkilletItem.java",
+      "sha256": "dd529d41bd320d7be3c8c05fdd2840f101f264e511a88bb1946d8572ade4b40c",
+      "feature": "pan"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/effect/ComfortEffect.java",
+      "sha256": "cd1bf0c222f51b563c9a36e1d8ec05d08ec28b2571d41e954d4536815c9f66eb",
+      "feature": "deprecated_comfort"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/effect/NourishmentEffect.java",
+      "sha256": "a5dcdb4b50977c73066d0372bc498d4135ce60922cd17c5842dfbab30f7a81fe",
+      "feature": "nourishment"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/event/CommonEvents.java",
+      "sha256": "d40625a7e65e81541d4fd3600365f775062929be35bfd84005f8b17d69be554d",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/event/CommonModBusEvents.java",
+      "sha256": "d3fe17f9362cd5147f5995639a6e28f762be4c8a12cc68d07f45b7f4c2666dd3",
+      "feature": "consumption"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/event/VillagerEvents.java",
+      "sha256": "98f117d6ed3ac6972b9687d0d972d585367b8fcaddb628a52c818f1cb3b6fc37",
+      "feature": "villagers"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/CampfireBaleMixin.java",
+      "sha256": "f63aaa89b18b604f21974d5781fcc1a564ef2b45c852bc80a583cf5cb542af7c",
+      "feature": "bales"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/CanvasSignEditScreenMixin.java",
+      "sha256": "96f0c0714ce3dca3614dfd32a625c23c8203c534e078b850c6a45fc6b33bf30b",
+      "feature": "signs"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/CuttingBoardDispenserMixin.java",
+      "sha256": "52d507a54554777495fe4ab8e5c03684481084aa2b9cf71cde46c6d7872a12b1",
+      "feature": "cutting_board"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/datafix/ItemStackComponentizationFixMixin.java",
+      "sha256": "827303b947adfb9df8e66db2304a075d37d8f12c7691324e76f7c8b15791ba68",
+      "feature": "old_mod_save_data"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/datafix/V1460Mixin.java",
+      "sha256": "0b0ec7721e924e6d4f369277e721d896af75d9c97c6b2c5a42276e5a59317fa2",
+      "feature": "old_mod_save_data"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/datafix/V3818_3Mixin.java",
+      "sha256": "37f15785140a7ae521b4c92df82b27fed0c5f2d69e7501517a652074c5391c43",
+      "feature": "old_mod_save_data"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/HideBlockBreakProgressMixin.java",
+      "sha256": "fdbf59905811acaa2e978179bc49dab9aa951fce8e148a9e02efb16bda77ece2",
+      "feature": "mats"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/KeepRichSoilGiantTreeMixin.java",
+      "sha256": "f802f14c0c1aba7e68528737f6e96e9c6a28633af9f86ae15f21aca7ba480672",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/KeepRichSoilTreeMixin.java",
+      "sha256": "5acf74ab712f4884b7b1ea715e07d60ba021bc5d30d90d07eb8b48d9d709b06d",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/KeepRichSoilUntrampledMixin.java",
+      "sha256": "7e275cb4dcf62c1e65e95601c05c6358dd9f5c2d7d08f74445b7dabd73e7b7a3",
+      "feature": "soils"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/NourishmentAlwaysEatMixin.java",
+      "sha256": "76f220b835f1e9aa86466931a36e476ffa2e501bd02550351fa32bc3e58612b8",
+      "feature": "nourishment"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/PlacePumpkinPieMixin.java",
+      "sha256": "b4413683f5428d7ba0c9aaf97ee88420a9c11663efe56965406e09ad5046a6e7",
+      "feature": "feasts"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/RopeFenceConnectionMixin.java",
+      "sha256": "168fad06d8d80f30da11097384d1cf812ec93c9013fa73e70a389d8bb26cf350",
+      "feature": "ropes"
+    },
+    {
+      "source": "src/main/java/vectorwing/farmersdelight/common/mixin/VillagersTargetRichSoilMixin.java",
+      "sha256": "8919c861accad86766babc549fff07bc01ab7fa4e63bd0d3739b662982e28577",
+      "feature": "villagers"
+    }
+  ],
+  "features": [
+    {
+      "feature": "crops",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "tools/build.py",
+        "tools/cabbage.py",
+        "tools/rice.py"
+      ],
+      "behavior": "Canonical crop lifecycle, source yields/Fortune, placement, bonemeal, scythes and replanting."
+    },
+    {
+      "feature": "tomatoes",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Tomatoes.java",
+        "plugin/src/main/java/io/farmsteadfeast/TomatoProjectiles.java"
+      ],
+      "behavior": "Source base/budding/fruiting stages, rope climbing/restoration, maximum height, harvesting and rotten-tomato projectile."
+    },
+    {
+      "feature": "wild_plants",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/WildPlants.java",
+        "plugin/src/main/java/io/farmsteadfeast/WildGeneration.java"
+      ],
+      "behavior": "Original wild patches, ground/biome/rarity rules, paired waterlogged rice, source drops, native flowers/stew/bee/mooshroom behavior."
+    },
+    {
+      "feature": "soils",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Soils.java"
+      ],
+      "behavior": "Source compost stages/environment chances/comparator, rich-soil boosts, moisture, hoe/trample/spread restrictions and tree preservation."
+    },
+    {
+      "feature": "colonies",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Colonies.java"
+      ],
+      "behavior": "Native mushroom planting, colony conversion/ages/bonemeal/harvesting and source drops."
+    },
+    {
+      "feature": "camp_oven",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/CampOvens.java",
+        "tools/camp_oven.py"
+      ],
+      "behavior": "Six inputs, meal/container/output, source cook times/capacity/remainders, held/portable serving, native sided hoppers, comparator, saved meals, handle/tray and per-recipe XP orbs."
+    },
+    {
+      "feature": "canonical_stove",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "tools/skillet.py"
+      ],
+      "behavior": "Source frying recipes extend the canonical CNK stove with its attached pan; original CNK station layout, fuel/interaction and automation remain canonical."
+    },
+    {
+      "feature": "pan",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/PanFeedback.java",
+        "tools/skillet.py"
+      ],
+      "behavior": "Canonical Pan retains source held/placed cooking routes, heat/Fire Aspect timing, sizzling/hissing, progress, optional flipping, cancellation recovery and source tray."
+    },
+    {
+      "feature": "cutting_board",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/CuttingBoards.java",
+        "plugin/src/main/java/io/farmsteadfeast/BoardContainer.java"
+      ],
+      "behavior": "Canonical board supports all source food/material/salvaging routes, Fortune, one-slot stack storage, native selected-slot dispensers/tool wear/hoppers and comparator."
+    },
+    {
+      "feature": "knife",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/KnifeInteractions.java",
+        "plugin/src/main/java/io/farmsteadfeast/Backstabbing.java",
+        "plugin/src/main/java/io/farmsteadfeast/KnifeSmithing.java"
+      ],
+      "behavior": "Canonical knife crafting/smithing, source harvest/carving/cake slicing, reduced knockback, Backstabbing table/anvil/loot/combat and Sweeping exclusion."
+    },
+    {
+      "feature": "feasts",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Feasts.java"
+      ],
+      "behavior": "Source whole feasts and pies, serving order/containers, hungry eating/knife slicing, stage assets, leftovers, partial drops, source comparator, saved portions and pumpkin-pie placement."
+    },
+    {
+      "feature": "cabinet",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Cabinets.java"
+      ],
+      "behavior": "Eleven source cabinet variants with native storage/hoppers/comparator, facing/open states, persistence and named drops."
+    },
+    {
+      "feature": "baskets",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Baskets.java"
+      ],
+      "behavior": "Both source baskets, item-collection bounds, native protected storage, hoppers/comparator, waterlogging and persisted contents."
+    },
+    {
+      "feature": "bales",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Crates.java",
+        "tools/crates.py"
+      ],
+      "behavior": "Lossless packing/unpacking, source faces/axes, native hay fall reduction/fire and campfire signal smoke; source fuel values."
+    },
+    {
+      "feature": "mats",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Mats.java",
+        "plugin/src/main/java/io/farmsteadfeast/Crates.java"
+      ],
+      "behavior": "Source tatami pairing, separate placement, all rug/mat geometry/patterns/support, reclaiming and source fuel."
+    },
+    {
+      "feature": "ropes",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Ropes.java"
+      ],
+      "behavior": "Source spooling/reeling/connections/climbing/water, bell support, fences/gates/redstone and safety-net bounce/fall rules."
+    },
+    {
+      "feature": "signs",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/CanvasSigns.java"
+      ],
+      "behavior": "All source colors/forms/recipes, source models, native front/back edit/dye/glow/wax, default text contrast and control-copy."
+    },
+    {
+      "feature": "consumption",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/ConsumerEffects.java",
+        "plugin/src/main/java/io/farmsteadfeast/VanillaFoods.java"
+      ],
+      "behavior": "Source food/drink containers and effects, animal feed targets/buffs/creative behavior, single-effect cures, juice healing, fire clearing, vanilla soup stacks and Rabbit Stew buff."
+    },
+    {
+      "feature": "nourishment",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Nourishment.java"
+      ],
+      "behavior": "Exhaustion protection with source saturation-healing exception, always-eat, source durations, longer effects and milk/death clearing."
+    },
+    {
+      "feature": "villagers",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Farmers.java",
+        "plugin/src/main/java/io/farmsteadfeast/TradeIngredients.java",
+        "plugin/src/main/java/io/farmsteadfeast/AnimalFoods.java"
+      ],
+      "behavior": "Native farmer/trader pools, canonical costs, native pickup/plant/harvest/bonemeal behaviors, rich-soil POIs, mob griefing and protection."
+    },
+    {
+      "feature": "native_components",
+      "status": "native_validated_with_documented_adaptations",
+      "implementation": [
+        "tools/materials.py",
+        "plugin/src/main/java/io/farmsteadfeast/ContainerEndpoint.java",
+        "plugin/src/main/java/io/farmsteadfeast/EntityPicks.java"
+      ],
+      "behavior": "Source fuel and heat tags, native component persistence and shared container/event infrastructure; native-range pick bridge for owned display-backed stations."
+    },
+    {
+      "feature": "deprecated_comfort",
+      "status": "not_applicable_deprecated_or_mod_save",
+      "implementation": [
+        "plugin/src/main/java/io/farmsteadfeast/Nourishment.java"
+      ],
+      "behavior": "Upstream explicitly deprecated and unused: no normal FD item grants Comfort. Do not invent an acquisition route."
+    },
+    {
+      "feature": "old_mod_save_data",
+      "status": "not_applicable_deprecated_or_mod_save",
+      "implementation": [
+        "tools/catalog.py"
+      ],
+      "behavior": "Old loader-mod NBT migration is inapplicable to a new Paper datapack port. Existing canonical CNK/FSF items and saved blocks retain explicit migrations."
+    }
+  ],
+  "source_behavior_classes": 101,
+  "adaptations": [
+    "User-requested basket adaptation: both basket types always place and collect facing up, including migration of saved sideways/downward visuals; stored inventory, names and native automation remain intact.",
+    "Owned baskets and closed rope fences/gates use conservative invisible client collision envelopes to prevent air-versus-solid movement corrections. Exact hollow/thin collision shapes require client block support. Nets use matching half-slab collision; the technical Petrified Oak Slab is invisible, and opaque supporting floor geometry is restored by a passive display. Ordinary oak slabs and attached natural vines remain unchanged.",
+    "Canonical CNK identities, food/combat stats and existing station mechanics remain where integration was explicitly requested. The stove keeps its CNK attached-pan design rather than adding a duplicate six-position FD grill.",
+    "Custom client registries, FD HUD overlays/creative tab/particle types, custom held-arm pose and rotating held ingredient require a client mod; the port uses native feedback and the existing cookbook instead. Deprecated Comfort has no survival acquisition upstream.",
+    "Native carriers retain some collision/mining/fire/blast/break-particle/prediction behavior. Pot/Pan/head-backed feasts cannot reproduce custom waterlogged voxel shapes; mats retain native carpet collision, wet rope a thin wall strip, and the safety net refuses piston movement to avoid a cached-slab ghost.",
+    "Gleaming Salad uses its source particles and display brightness; it does not emit source world light. Native canvas-sign editing retains the vanilla editor background/text offsets. Selective unused chest-slot hover highlighting cannot be removed by a resource pack.",
+    "Generated Backstabbing on an unsupported ordinary sword is removed while preserving other enchantments rather than rerolling the complete loader RNG list. World generation uses original filters/weights/geometry with target-version RNG/order differences.",
+    "Soup default components are applied to acquired/observed stacks at native event boundaries and player refresh, rather than changing a client registry. Other packs custom soup models are preserved."
+  ],
+  "additional_coverage": [
+    "reports/recipe-coverage.json",
+    "reports/world-generation.json",
+    "reports/food-integrations.json",
+    "reports/player-facing-changes.json",
+    "reports/source-inventory.json"
+  ]
+}

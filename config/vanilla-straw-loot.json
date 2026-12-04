@@ -1,0 +1,240 @@
+{
+  "minecraft": "26.3",
+  "source_jar_sha256": "a362163eec5d1612d520772bc16e5b39c09e3b234fdc045f56bf544284ee8ae6",
+  "tables": {
+    "short_grass": {
+      "sha256": "2f661e92e31229f85a2b50927d6c01a756cf75a1122d1fb414b85d6b3e9efba5",
+      "table": {
+        "type": "minecraft:block",
+        "pools": [
+          {
+            "entries": [
+              {
+                "type": "minecraft:alternatives",
+                "children": [
+                  {
+                    "type": "minecraft:item",
+                    "condition": "minecraft:tool/can_shear",
+                    "name": "minecraft:short_grass"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "condition": {
+                      "type": "minecraft:random_chance",
+                      "chance": 0.125
+                    },
+                    "modifier": [
+                      {
+                        "type": "minecraft:apply_bonus",
+                        "enchantment": "minecraft:fortune",
+                        "formula": "minecraft:uniform_bonus_count",
+                        "parameters": {
+                          "bonusMultiplier": 2
+                        }
+                      },
+                      {
+                        "type": "minecraft:explosion_decay"
+                      }
+                    ],
+                    "name": "minecraft:wheat_seeds"
+                  }
+                ]
+              }
+            ],
+            "rolls": 1
+          }
+        ],
+        "random_sequence": "minecraft:blocks/short_grass"
+      }
+    },
+    "tall_grass": {
+      "sha256": "6f1ddb310a2de154feb3e302f16bf3f7d6379375cded7492e1b94c5fa9e741fc",
+      "table": {
+        "type": "minecraft:block",
+        "pools": [
+          {
+            "condition": {
+              "type": "minecraft:all_of",
+              "terms": [
+                {
+                  "type": "minecraft:match_block",
+                  "blocks": "minecraft:tall_grass",
+                  "state": {
+                    "half": "lower"
+                  }
+                },
+                {
+                  "type": "minecraft:location_check",
+                  "offsetY": 1,
+                  "predicate": {
+                    "block": {
+                      "blocks": "minecraft:tall_grass",
+                      "state": {
+                        "half": "upper"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "entries": [
+              {
+                "type": "minecraft:alternatives",
+                "children": [
+                  {
+                    "type": "minecraft:item",
+                    "condition": "minecraft:tool/can_shear",
+                    "modifier": {
+                      "type": "minecraft:set_count",
+                      "count": 2
+                    },
+                    "name": "minecraft:short_grass"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "condition": {
+                      "type": "minecraft:all_of",
+                      "terms": [
+                        {
+                          "type": "minecraft:survives_explosion"
+                        },
+                        {
+                          "type": "minecraft:random_chance",
+                          "chance": 0.125
+                        }
+                      ]
+                    },
+                    "name": "minecraft:wheat_seeds"
+                  }
+                ]
+              }
+            ],
+            "rolls": 1
+          },
+          {
+            "condition": {
+              "type": "minecraft:all_of",
+              "terms": [
+                {
+                  "type": "minecraft:match_block",
+                  "blocks": "minecraft:tall_grass",
+                  "state": {
+                    "half": "upper"
+                  }
+                },
+                {
+                  "type": "minecraft:location_check",
+                  "offsetY": -1,
+                  "predicate": {
+                    "block": {
+                      "blocks": "minecraft:tall_grass",
+                      "state": {
+                        "half": "lower"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "entries": [
+              {
+                "type": "minecraft:alternatives",
+                "children": [
+                  {
+                    "type": "minecraft:item",
+                    "condition": "minecraft:tool/can_shear",
+                    "modifier": {
+                      "type": "minecraft:set_count",
+                      "count": 2
+                    },
+                    "name": "minecraft:short_grass"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "condition": {
+                      "type": "minecraft:all_of",
+                      "terms": [
+                        {
+                          "type": "minecraft:survives_explosion"
+                        },
+                        {
+                          "type": "minecraft:random_chance",
+                          "chance": 0.125
+                        }
+                      ]
+                    },
+                    "name": "minecraft:wheat_seeds"
+                  }
+                ]
+              }
+            ],
+            "rolls": 1
+          }
+        ],
+        "random_sequence": "minecraft:blocks/tall_grass"
+      }
+    },
+    "wheat": {
+      "sha256": "e69b4df882b9b6bf4ecebe0b26c8e500f455c2a4ad4aa7f7ea35156025b8dab8",
+      "table": {
+        "type": "minecraft:block",
+        "modifier": {
+          "type": "minecraft:explosion_decay"
+        },
+        "pools": [
+          {
+            "entries": [
+              {
+                "type": "minecraft:alternatives",
+                "children": [
+                  {
+                    "type": "minecraft:item",
+                    "condition": {
+                      "type": "minecraft:match_block",
+                      "blocks": "minecraft:wheat",
+                      "state": {
+                        "age": "7"
+                      }
+                    },
+                    "name": "minecraft:wheat"
+                  },
+                  {
+                    "type": "minecraft:item",
+                    "name": "minecraft:wheat_seeds"
+                  }
+                ]
+              }
+            ],
+            "rolls": 1
+          },
+          {
+            "condition": {
+              "type": "minecraft:match_block",
+              "blocks": "minecraft:wheat",
+              "state": {
+                "age": "7"
+              }
+            },
+            "entries": [
+              {
+                "type": "minecraft:item",
+                "modifier": {
+                  "type": "minecraft:apply_bonus",
+                  "enchantment": "minecraft:fortune",
+                  "formula": "minecraft:binomial_with_bonus_count",
+                  "parameters": {
+                    "extra": 3,
+                    "probability": 0.5714286
+                  }
+                },
+                "name": "minecraft:wheat_seeds"
+              }
+            ],
+            "rolls": 1
+          }
+        ],
+        "random_sequence": "minecraft:blocks/wheat"
+      }
+    }
+  }
+}

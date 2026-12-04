@@ -1,0 +1,12 @@
+{
+    "id": "quesadilla",
+    "name": "Quesadilla",
+    "ingredients": [
+        "cnk:tortilla",
+        "cnk:cheese"
+    ],
+    "nutrition": 7,
+    "saturation": 5.6,
+    "category": "light",
+    "tool": "cooking_pot"
+}

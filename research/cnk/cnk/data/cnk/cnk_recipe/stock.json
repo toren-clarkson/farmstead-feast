@@ -1,0 +1,12 @@
+{
+    "id": "stock",
+    "name": "Stock",
+    "ingredients": [
+        "cnk:any_meat",
+        "minecraft:water"
+    ],
+    "nutrition": 6,
+    "saturation": 1.2,
+    "category": "light",
+    "tool": "cooking_pot"
+}

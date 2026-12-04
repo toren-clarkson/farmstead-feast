@@ -1,0 +1,13 @@
+{
+    "id": "hot_chocolate",
+    "name": "Hot Chocolate",
+    "ingredients": [
+        "cnk:chocolate_bar",
+        "cnk:milk_bottle",
+        "cnk:cinnamon"
+    ],
+    "nutrition": 11,
+    "saturation": 9.9,
+    "category": "snacks",
+    "tool": "cooking_pot"
+}

@@ -1,0 +1,151 @@
+{
+  "source": "NeoForge21.1.219 vanilla common dye tags, original complete membership.",
+  "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.219/neoforge-21.1.219-universal.jar",
+  "sha256": "a062142f38543701e3d4da385f19e8dd9d76d19625c204e9c0aca22ad491b4fd",
+  "tags": {
+    "c:dyes/black": {
+      "values": [
+        "minecraft:black_dye",
+        {
+          "id": "#forge:dyes/black",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/blue": {
+      "values": [
+        "minecraft:blue_dye",
+        {
+          "id": "#forge:dyes/blue",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/brown": {
+      "values": [
+        "minecraft:brown_dye",
+        {
+          "id": "#forge:dyes/brown",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/cyan": {
+      "values": [
+        "minecraft:cyan_dye",
+        {
+          "id": "#forge:dyes/cyan",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/gray": {
+      "values": [
+        "minecraft:gray_dye",
+        {
+          "id": "#forge:dyes/gray",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/green": {
+      "values": [
+        "minecraft:green_dye",
+        {
+          "id": "#forge:dyes/green",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/light_blue": {
+      "values": [
+        "minecraft:light_blue_dye",
+        {
+          "id": "#forge:dyes/light_blue",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/light_gray": {
+      "values": [
+        "minecraft:light_gray_dye",
+        {
+          "id": "#forge:dyes/light_gray",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/lime": {
+      "values": [
+        "minecraft:lime_dye",
+        {
+          "id": "#forge:dyes/lime",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/magenta": {
+      "values": [
+        "minecraft:magenta_dye",
+        {
+          "id": "#forge:dyes/magenta",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/orange": {
+      "values": [
+        "minecraft:orange_dye",
+        {
+          "id": "#forge:dyes/orange",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/pink": {
+      "values": [
+        "minecraft:pink_dye",
+        {
+          "id": "#forge:dyes/pink",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/purple": {
+      "values": [
+        "minecraft:purple_dye",
+        {
+          "id": "#forge:dyes/purple",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/red": {
+      "values": [
+        "minecraft:red_dye",
+        {
+          "id": "#forge:dyes/red",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/white": {
+      "values": [
+        "minecraft:white_dye",
+        {
+          "id": "#forge:dyes/white",
+          "required": false
+        }
+      ]
+    },
+    "c:dyes/yellow": {
+      "values": [
+        "minecraft:yellow_dye",
+        {
+          "id": "#forge:dyes/yellow",
+          "required": false
+        }
+      ]
+    }
+  }
+}

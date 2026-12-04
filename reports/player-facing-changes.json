@@ -1,0 +1,2096 @@
+[
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/BookInteractions.java",
+    "kind": "native_book_interaction_bridge",
+    "source": "Original CNK cookbook/check and per-book dialog/discovery functions.",
+    "detail": "Route native right-clicks to the existing renderer, including repeat opens. No new book text, layout or textures."
+  },
+  {
+    "path": "assets/minecraft/blockstates/petrified_oak_slab.json",
+    "kind": "owned_collision_prediction",
+    "source": "Native 26.3 barrier/slab collision and original vine multipart rules; user-reported basket/fence/net jitter and rope overlay.",
+    "detail": "Owned baskets use an invisible full-cube client collision envelope. Closed fences/gates use that envelope plus a hidden half-slab above when the space is empty; open gates clear both. Nets retain matching native half-slab collision. Petrified Oak Slab is reserved as a client-only invisible technical collider; ordinary oak slabs are unchanged. Remove only the unattached all-false vine fallback, preserving every attached vanilla vine rule. Exact hollow basket/thin fence voxel shapes still require client block support."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/onion.png",
+    "kind": "alignment_background",
+    "source": "Farmer's Delight onion texture",
+    "detail": "Add alpha=1 only to fully transparent pixels, following the Crop & Kettle icon convention; preserve visible source pixels."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "key": "book.farmstead_feast.crop_seeds",
+    "kind": "page_layout",
+    "source": "Crop & Kettle crop-seed glyph template",
+    "detail": "Reuse the frame, grass illustration, title, tabs and navigation; omit the six unused icons and unrelated seed-source illustrations. No new prose or drawn pixels."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/onion_soup.png",
+    "kind": "alignment_background",
+    "source": "Farmer's Delight onion soup texture",
+    "detail": "Add alpha=1 only to fully transparent background pixels; preserve the source item image."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/apple_pie_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\apple_pie_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/baked_cod_stew.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\baked_cod_stew.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/beef_patty.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\beef_patty.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cabbage.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cabbage.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cabbage_leaf.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cabbage_leaf.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cabbage_rolls.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cabbage_rolls.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cake_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cake_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/chicken_soup.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\chicken_soup.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/chocolate_pie_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\chocolate_pie_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_bacon.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_bacon.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_chicken_cuts.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_chicken_cuts.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_cod_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_cod_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_mutton_chops.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_mutton_chops.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_rice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_rice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cooked_salmon_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooked_salmon_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/dog_food.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\dog_food.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/dumplings.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\dumplings.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/egg_sandwich.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\egg_sandwich.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/fish_stew.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\fish_stew.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/fruit_salad.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\fruit_salad.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/gleaming_salad.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\gleaming_salad.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/glow_berry_custard.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\glow_berry_custard.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/grilled_salmon.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\grilled_salmon.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/ham.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\ham.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/honey_cookie.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\honey_cookie.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/kelp_roll.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\kelp_roll.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/kelp_roll_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\kelp_roll_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/melon_juice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\melon_juice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/melon_popsicle.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\melon_popsicle.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/nether_salad.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\nether_salad.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/noodle_soup.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\noodle_soup.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pasta_with_meatballs.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pasta_with_meatballs.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pasta_with_mutton_chop.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pasta_with_mutton_chop.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pie_crust.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pie_crust.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pumpkin_pie_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pumpkin_pie_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pumpkin_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pumpkin_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/pumpkin_soup.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\pumpkin_soup.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/roasted_mutton_chops.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\roasted_mutton_chops.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/smoked_ham.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\smoked_ham.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/squid_ink_pasta.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\squid_ink_pasta.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/steak_and_potatoes.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\steak_and_potatoes.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/stuffed_potato.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\stuffed_potato.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/sweet_berry_cheesecake_slice.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\sweet_berry_cheesecake_slice.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/sweet_berry_cookie.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\sweet_berry_cookie.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/tomato_sauce.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\tomato_sauce.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/vegetable_noodles.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\vegetable_noodles.png",
+    "detail": "Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/cabbage_seeds.png",
+    "kind": "alignment_background",
+    "source": "Farmer's Delight cabbage seed icon",
+    "detail": "Original visible pixels with the CNK alpha=1 alignment background; the seed page reuses the repaired CNK seed template."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/VanillaFoods.java",
+    "kind": "source_vanilla_soup_defaults",
+    "source": "FD CommonModBusEvents default-component overrides, Configuration default soupItemList and FoodValues.RABBIT_STEW_BUFF.",
+    "detail": "Vanilla mushroom, beetroot and rabbit soups stack to sixteen; Rabbit Stew supplies fourteen nutrition and twenty-one saturation (.75 modifier). Apply per-stack components at crafting, item spawn/pickup/load, inventory open/transfer and player inventory refresh because Paper cannot add client item registrations. Retain names, counts, bowls and other packs custom item models. Source Nourishment remains in the existing consumption bridge. No new assets or wording."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/hay_block.png",
+    "kind": "derived_vanilla_ingredient_icon",
+    "source": "Installed Minecraft Java 26.3 hay_block_top/side textures; hashes and transformation in artwork/source/hay-block/provenance.json.",
+    "detail": "16x16 orthographic cube, nearest-neighbor native textures and standard face shading 1/.8/.6; one-alpha transparent background follows CNK book icon advance. Ordinary ingredient icon, not station artwork."
+  },
+  {
+    "path": "data/farmstead_feast/loot_table/food/dog_food.json",
+    "kind": "source_feeding_tooltip",
+    "source": "FD DogFoodItem.appendHoverText and original tooltip.farmersdelight.dog_food.when_feeding translations; vanilla effect names",
+    "detail": "Reuse the source feeding heading, three effect names and 6000-tick (5:00) duration format below the existing brand lore. No authored prose or textures."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/ConsumerEffects.java",
+    "kind": "native_particle_adaptation",
+    "source": "FD DogFoodItem five STAR particles and source sound/effect constants",
+    "detail": "Use five native happy-villager particles for feeding feedback because a resource pack cannot register the FD client-only STAR particle type. Full healing, three 6000-tick amplifier-zero buffs, target/taming rules, sound and survival/creative consumption are preserved. Overflow bowls drop safely instead of disappearing."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Nourishment.java",
+    "kind": "source_food_mechanics",
+    "source": "FD NourishmentEffect, NourishmentAlwaysEatMixin, MilkBottleItem, HotCocoaItem, MelonJuiceItem, HorseFeedItem and FoodValues.",
+    "detail": "Replace the old Saturation substitution with exhaustion protection that pauses during saturation healing, plus always-eat eligibility. Timers persist offline, clear on death/milk, and never shorten a longer active duration. Vanilla clients cannot register FD effect/HUD types; source effect name/description are reused in food tooltips. Canonical CNK nutrition, alcohol and existing feast effects remain intact."
+  },
+  {
+    "path": "data/farmstead_feast/loot_table/food/horse_feed.json",
+    "kind": "source_feeding_tooltip",
+    "source": "FD HorseFeedItem.appendHoverText and original feeding/effect translations.",
+    "detail": "Source Speed II and Jump Boost I durations, feeding heading, original texture and stack limit 16; existing FARMSTEAD FEAST brand style. The hay-bale recipe preserves source count and golden-carrot unlock; Rice Bale alternative remains pending."
+  },
+  {
+    "path": "assets/farmstead_feast/models/block/*feast*",
+    "kind": "source_feast_states",
+    "source": "FD FeastBlock, PieBlock, RiceRollMedleyBlock, original blockstates/models/textures and blocks loot tables.",
+    "detail": "Reuse original FD model stages, portion order, whole-item textures and break drops. Whole feasts are marked preparation states of their canonical dish family; an ordinary single portion never matches a whole feast. Native invisible head carrier/display geometry follows the existing Camp Oven pattern; head collision differs from FD, custom comparator output and world light emission remain pending."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Feasts.java",
+    "kind": "native_particle_adaptation",
+    "source": "FD FeastBlock/PieBlock serving crumbs and GleamingSaladBlock sparkle probability.",
+    "detail": "Use the original whole-item texture for vanilla item crumb particles and native end-rod sparkles in place of unregistered FD block/custom particle types. Serving sounds reuse FD event aliases. Gleaming Salad display brightness follows servings x3; actual world light and comparator output remain pending. Head collision and interaction bounding box are native-client adaptations."
+  },
+  {
+    "path": "data/farmstead_feast/advancement/cookbook/*/item.json",
+    "kind": "whole_feast_discovery_carrier",
+    "source": "Whole feast item prototypes and original CNK inventory discovery/reward functions.",
+    "detail": "Match the actual whole-feast carrier in discovery and toast icons, preserving exact custom identity and separate whole/portion flags. No reset of existing discoveries."
+  },
+  {
+    "path": "assets/farmstead_feast/items/fried_egg.json",
+    "kind": "canonical_identity_correction",
+    "source": "Actual CNK native fried_egg/smelt.json, smoke.json, campfire.json and cnk:item/fried_egg model",
+    "detail": "Remove the duplicate FF Fried Egg definition. All routes use canonical CNK identity, name, model and baked-potato food properties. Keep an old-model alias and inventory migration without replacing custom names. Native CNK egg variants remain accepted; source FD station durations are restored."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\bowl.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "826be5a46631d81f42af277967a4f19c38fe9b34",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\ink_sac.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "dcabb0ab7b12ce7a7958e2576730df4d28ac8275",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cake.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7b552a695ac7830624ecfdd5492a3164c439998b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_chicken.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "95c9845f0ad521726dbb86938227101c6a720372",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_cod.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "32ee7666c5ce3d1be2401de441c3cdc1a623eb31",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_mutton.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "254ac96f582416090f007ae762a514e0b670cf83",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_salmon.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "456f3e99a28ab90b076379135e70c817e8db57e3",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\pumpkin_pie.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "fb051534c0da91187fb0d368007706a577469a4a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_beef.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "6e226944cbfa89d7fb7ed0ee20bd8ebf49f94a28",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_porkchop.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3c91eea58ee9f2920a729e417d35868dc05c6104",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\brick.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "5e8d2b9ccf285259142854934c215dc5e3e8d9d8",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\baked_potato.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7a786e5c868f3709a9af5c7963b0409c72f52e07",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cooked_rabbit.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e042d345218e2397edd5e4639fb6e6ff98d8b3ff",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\blue_egg.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "47a93c0311ac4ba03318b725f4e7fbafe8a112c9",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\bone.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c9b379315d78c73454c508d6effd3b51c2de05a0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\brown_egg.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "24d06cb32ed46dcced65897e7e5b977f9bdb7851",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\glow_lichen.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "2eb9ec0b3d1f4cc47582dd4be3f21200f0265135",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\milk_bucket.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c0dcc4f5d3c12044cb27c2856925d3c46948a071",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\rotten_flesh.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "98a16df1cc865f1b287674e0343ab43285d5e4c6",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\red_mushroom.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "4a6809cbd906f54658fc066095ef6b9bfba3ee32",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\brown_mushroom.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c2baf352454a29c7090da0fbacbcce7c86eec46d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\kelp.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "fa33241cd84861b12252d26a24cd5bb8c113f642",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\crimson_fungus.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9c683279dba5a36316db921c438d74f27dc9d194",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\warped_fungus.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "fe9ffb40d26a08a6d2ccbcd920684ef19283600a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\diamond.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "83ac14dfcc6b7efa8e476f1d89f47137879c3444",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\gold_ingot.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "d623b0ca51808dfd81bf96cf109e2970088e7e61",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\wooden_shovel.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "044205968dac884be148b3bcd805d0e1ceaef319",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\water_bucket.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3ee09fd51381080a62fc052e366adbe3e9726f3f",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\beetroot_soup.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/beetroot_soup.png",
+    "blob_sha": "e26fe6e7a92b5f9e2969cac7125ca89852b25d5b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\mushroom_stew.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/mushroom_stew.png",
+    "blob_sha": "d38b0e0b2e30d58b9b9ba59a0a5938d448360d5c",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\rabbit_stew.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/rabbit_stew.png",
+    "blob_sha": "bc1ac1229b42a51ee6a228017fdbb9934994dbb0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\sugar_cane.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "Minecraft 26.3 installed client assets/minecraft/textures/block/sugar_cane.png",
+    "blob_sha": "2ae5f67fddbe9484960aa1335757e1234c3ba6b41ea0ef5b0a2ec818008b4d88",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\acacia_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "0439f5ab4b2866d681d11376273f9b2d87ffa268",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\allium.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "b5678ec5cacdd597dcb3887c75006361be5477b7",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\azure_bluet.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "067494099f56cbbdd96c81fd9193950de37ce025",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\birch_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3f615adf311fc6173dc5f7e0976e099581aa71cf",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\birch_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3f615adf311fc6173dc5f7e0976e099581aa71cf",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\black_dye.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "031060e6eabdde591995137d1f5454d496700cbd",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\blue_orchid.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "25ece91855ed8ef40029c1b9cf118ff4ec5beae7",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cherry_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e4fcc958d57a2d56d7fa6d53ac1f5f8e432b60f0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cherry_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e4fcc958d57a2d56d7fa6d53ac1f5f8e432b60f0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\clay.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "5488b0e6cf0b5cb9fb2f4ca8c10043e3adbdc8c9",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\clay_ball.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "226b59e5f2fa795d1e51633bba9cd72dabf7d06d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cornflower.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "8bf44c83735b4e11e62eb40689cd1def8cef3a97",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\crimson_hyphae.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "859b80add09cf8c74c3bf536f5ce2cd6049fce19",
+    "detail": "Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\crimson_stem.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "859b80add09cf8c74c3bf536f5ce2cd6049fce19",
+    "detail": "Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\dandelion.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "118914d283235c93a5623f929ea88834aa34c2f1",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\dark_oak_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9992db20f8993c07a05ede329d3afb1c3e49b6db",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\dark_oak_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9992db20f8993c07a05ede329d3afb1c3e49b6db",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\gravel.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9551021225bb0ab0848b01f8bc5bf3aaa85d9426",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\jungle_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a9ca8c6e41b667d4aa1f13d8de90ce5e6939937a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\jungle_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a9ca8c6e41b667d4aa1f13d8de90ce5e6939937a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\light_gray_dye.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "0832f5c9451ba5c4c20e1664a080de935db1ea1b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\lily_of_the_valley.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "90606f2097eeffeb92e62f0b819faefcf5ec731c",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\magenta_dye.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "8273c6753124531e9d304e4c958d10b426f6eb80",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\mangrove_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a7f14934e5c7484dc890d0c22f3eb8c81840eae9",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\mangrove_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a7f14934e5c7484dc890d0c22f3eb8c81840eae9",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\oak_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "ddc88abc3d7f70963715f50c63701b2fb40fc992",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\oak_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "ddc88abc3d7f70963715f50c63701b2fb40fc992",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\orange_dye.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "4f746d2b8c7b331469d26906bc171874a54ef67e",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\orange_tulip.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3657204d96dfc6279cb24ed4d09d5600e0e7e053",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\oxeye_daisy.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "1ca1cf1d50bdcc7838f93a79e35c851c2d57421b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\pink_tulip.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "06ceef545a672814f3fc6ef9b20e13afe454d46a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\poppy.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "51975dba840433d76ce5ea4373b027d76d7361de",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\red_tulip.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a692e6236d026c7fc49f2d82a6735cf0b6b15c4b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\spruce_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7b3a11b8dd0a540e628407d86a3fe52c332b313c",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\spruce_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7b3a11b8dd0a540e628407d86a3fe52c332b313c",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_acacia_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "29cca3ad04c155e1c0a45ac4ae5a17b2ab2d34ea",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_acacia_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "29cca3ad04c155e1c0a45ac4ae5a17b2ab2d34ea",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_birch_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7e081cef60d63ee7e5cc6f24c9369975a33aae7d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_birch_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7e081cef60d63ee7e5cc6f24c9369975a33aae7d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_cherry_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c60455bef3429a58171601682619234c0eee7425",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_cherry_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c60455bef3429a58171601682619234c0eee7425",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_crimson_hyphae.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e4ca2c6022bcacb5916ede309498c6be4be6a992",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_crimson_stem.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e4ca2c6022bcacb5916ede309498c6be4be6a992",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_dark_oak_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c9bdfcce674b21b67e9d34e07ca6ce0ba4962a5b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_dark_oak_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c9bdfcce674b21b67e9d34e07ca6ce0ba4962a5b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_jungle_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e2360156151ee38e1df3d7b68557c329c53294ca",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_jungle_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e2360156151ee38e1df3d7b68557c329c53294ca",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_mangrove_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e7c3ce46a09f7018028b6fa1c8e6ea0bcb762318",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_mangrove_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e7c3ce46a09f7018028b6fa1c8e6ea0bcb762318",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_oak_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "dcd8427ed7b8fc5f857b21c40686ef31baad35ea",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_oak_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "dcd8427ed7b8fc5f857b21c40686ef31baad35ea",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_spruce_log.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "1c7f276b0d88b69ccf23626cd4e6aa6147427390",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_spruce_wood.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "1c7f276b0d88b69ccf23626cd4e6aa6147427390",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_warped_hyphae.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "d8a2c54fe283855fbd1f377a8238c21ed3ff4715",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\stripped_warped_stem.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "d8a2c54fe283855fbd1f377a8238c21ed3ff4715",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\torchflower.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e068536b67db3f7726821eadb222739b03a04586",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\warped_hyphae.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9604ee25df788ef12d51e9aab69a532f7904b63d",
+    "detail": "Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\warped_stem.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "9604ee25df788ef12d51e9aab69a532f7904b63d",
+    "detail": "Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\white_tulip.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "41de7ac6fe1b1a75b8c0727e7f61d5f714e1b212",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\wither_rose.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "4477bf6558bee2f0ba6b91904eae29f1bfcd9436",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\flint.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "b0e6b45db89b7ca26fa793c9108265ed4a58963f",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\melon.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "abbd927a2e9e23579b77fad169108fa61342788e",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\beetroot_seeds.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "Minecraft 26.3 client assets/minecraft/textures/item/beetroot_seeds.png; client SHA-256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+    "blob_sha": "150d3a378cc13c18317152aaba483c87f32244ee",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\acacia_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "6d0474f30c6cc9ce32f094bda372277a8d34dd70",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\acacia_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "126d00938330c6deb3b284aaa5b3c1df6f30d7e9",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\amethyst_block.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "4a0e0534e91486f6d8ca1225c1e9585ee934d3b6",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\bamboo_chest_raft.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "525b982ced154450bdf7e6147be3a94995f236ad",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\bamboo_raft.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "83c2cd6356a95ce1342bb89427e23cdcf5e4caeb",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\birch_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "abceea3421dfc852fef71ed120571d89bfc9035a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\birch_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "bef1c4ff0887d46487a00ac86ca1520459f5fe0d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\bricks.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e1b2323c44aea2f7228f5f6f8f40674fc8087fe0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cherry_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "2d1bfaea5a57da47caa773c64da5819a329eaa1e",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cherry_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "746504e2290b3729ed127626f86b0c1c292156a8",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\chest_minecart.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "54a1f744688bff20d6043c9f0da26c1cd92bebd5",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cobbled_deepslate.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "0f4035050b95c61d5e490dcc282b452e69742fac",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\cobblestone.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "435a7afce8e98f7113ac1b491363b552ed342a48",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\dark_oak_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "b1c4c31951986ec6c7256e4dd0a746e2d6280c2b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\dark_oak_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7d7ca83812b61ad7dec0e30379d090a1e592688a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\deepslate.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "bb7dc9ced1943d1dc86ab0cded598e8541fd280a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\furnace.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "db854a715a9ab076946d274b30c2fb70a561c2da",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\furnace_minecart.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "1cc00869a9e9bb5106003bd00987d08680195590",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\hopper.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "88a1dc48a93c815f91f9cc47268a2aee8fe8eac6",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\hopper_minecart.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "e9bd2c64ebb9f1e1c93886638e7de4acb8dabda0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\iron_nugget.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "d8eb0cd197b22c5fdf7a91aeb2d059e9d6e7758f",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\jungle_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "c44ee1a399db4768b8f9467e78394d1294fcfd14",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\jungle_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "3acf8ec5b22f1d163a10e2f3a3a88a4d7bc77854",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "8cecc3e10b5f2d4eadd0d82567d3c0535fdad290",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather_boots.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "fb847ebde4b4e3ff69a848e69439abb0a818cc39",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather_chestplate.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "8a1edc532411668292bcfef8e6bda682ae5d3a3d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather_helmet.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7e66cc1a4084fa1daf68fb64410b8d9e18d65068",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather_horse_armor.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "35492ebb868b801332ad45ba6b8365dfe8f959af",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\leather_leggings.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "a0b8d7121d5c6cd34ea01a6b6d4a1534a996f86a",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\mangrove_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "095e88aa62edf3e528177dc62b30b29ada02a5d6",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\mangrove_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "abc11957bca7880eff4a7da27ef31e077202322d",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\minecart.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "445d4d4259610998f534daa5094bb0db5e6c835b",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\nether_brick.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "5034da6e08bc8f4da44a5fa1b9292e3def490e81",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\nether_bricks.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "13afd1a5d15f47dd5b0f2874399ea43f00821640",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\oak_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "72f005bfe12ecc930aa1ae36634d300e56c23f83",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\oak_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "15c4e55bf05ce42900ac64d5ee9edcbb7bc228b0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\quartz.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "45854571c5b7a103f3e926dfcfd3d3d691aeb067",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\quartz_block.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "912aac2a8920f004e065e45d7d6c329e1b3c3024",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\saddle.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "422dafe46f0b05b24006aca6349bf8558ae09e3f",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\spruce_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "aca83422e9cd72d832422d6bbad9f6930ba33fd0",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\spruce_chest_boat.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7879a5221dd84b81273ff371666dc0163eacb441",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\tnt.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "7cff0efee82057f1a81ef4dc8efde9bc54443141",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\tnt_minecart.png",
+    "kind": "unchanged_vanilla_icon",
+    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+    "blob_sha": "601335fe26b45890e2e3582d1a28eefb8d130077",
+    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
+  },
+  {
+    "path": "data/cnk/function/cooking_pot/crafting/generic/mushroom.mcfunction",
+    "kind": "vanilla_26_3_shelf_mushroom",
+    "source": "Minecraft Java Edition 26.3 official release notes; native minecraft:shelf_mushroom item; CNK mushroom/vegetable generic counters and discovery criteria.",
+    "detail": "Accept Shelf Mushroom in Any Mushroom and the existing mushroom-as-vegetable convention across FD ingredient tags, CNK pot/mixing categories and Camp Oven compatibility recipes. Preserve original category rewards, distinct-identity counting, exact-color mushroom requirements and multiset consumption. No new textures or player-facing prose."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "key": "book.cnk.7_recipe",
+    "kind": "page_layout",
+    "source": "Original CNK ingredient frames, result arrows, station illustrations and navigation glyphs.",
+    "detail": "Three-column grid for six to nine ingredient groups; original tabs at x162, original discovery and quantity hovers; no new pixels or prose."
+  },
+  {
+    "path": "data/cnk/function/cookbook/incomplete_recipe",
+    "kind": "user_requested_persistent_discovery_buttons",
+    "source": "Original CNK navigation links and directional discovery loops.",
+    "detail": "Always retain previous/next undiscovered-recipe trigger links. Scan the requested direction on every click so completed-book caches cannot hide newly added recipes. No result returns zero without changing the page, opening a dialog or issuing feedback; avoid the mutually recursive cached main functions."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "kind": "vanilla_localization_key_fix",
+    "source": "Target Minecraft block/item localization keys and original CNK icon glyphs.",
+    "detail": "Use actual block.* keys for placeable vanilla food/item names; reuse original icon pixels/font and built-in translations."
+  },
+  {
+    "path": "assets/farmstead_feast/font/book_source.json",
+    "kind": "cookbook_source_marker",
+    "source": "Existing generated CNK-style Pan station drawing, original CNK 9px source-marker advance and user-provided Farmstead Feast name.",
+    "detail": "Show a small Pan marker and Farmstead Feast hover on every extension recipe page. Scale the existing drawing through its font provider; preserve navigation width and original CNK page attribution. Use default text font for the source hover."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/rice_panicle.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\rice_panicle.png",
+    "detail": "Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets."
+  },
+  {
+    "path": "data/cnk/loot_table/drops/crop/rice/break.json",
+    "kind": "source_rice_panicles",
+    "source": "FD rice_panicles block loot, rice and cutting/rice_panicle recipes, original panicle texture/name; canonical CNK rice harvest/replant callbacks.",
+    "detail": "Mature bare-hand harvests produce unthreshed Rice Panicles; knife/scythe harvests still produce canonical rice plus Straw. Panicles craft into rice or cut into rice plus Straw. Preserve CNK seed drops, mature 3..5 harvest quantity, scythe bulk replanting and water lifecycle rather than creating a duplicate rice crop. Panicle processing is a distinct state; no self-conversion or multiplication. Rice Bales pack nine panicles, retain six face directions and native hay fall/fire behavior. All source pixels/names are reused."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/canonical_fried_egg.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK fried_egg.png, existing CNK item name and discovery templates",
+    "detail": "Use the existing canonical item sprite as a small book result icon with alpha=1 padding. Preserve per-player discovery and page geometry; no new prose or item artwork."
+  },
+  {
+    "path": "data/cnk/advancement/visible/pan.json",
+    "kind": "explosive_pan_challenge_provenance",
+    "source": "Original CNK visible/pan inventory criterion, challenge text and recipes/cooking_pot/pan explosion route; user request.",
+    "detail": "Preserve upstream challenge wording/appearance and ordinary Pan crafting. Require explosive-recipe provenance on the obtained Pan; normal crafting and place/break cannot earn the challenge. Existing completed progress is preserved."
+  },
+  {
+    "path": "assets/farmstead_feast/items/pan_feedback.json",
+    "kind": "held_pan_feedback",
+    "source": "CNK original Pan item/block artwork; FD SkilletItem.getBarWidth/getBarColor, FLIP_TIME=12, SkilletItemRenderer pan wobble equations.",
+    "detail": "Orange #FF8B4F bar rendered onto client-only Pan GUI models, preserving real durability. Twelve-tick model frames apply FD first-person pan wobble on attack. Vanilla clients cannot reproduce FD custom arm pose or render a freely rotating ingredient inside the held model; those remain pending. No persistent item/model changes."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/PanFeedback.java",
+    "kind": "source_skillet_feedback",
+    "source": "FD SkilletItem.onUseTick and finishUsingItem; existing block.skillet.sizzle sound.",
+    "detail": "Send FD sizzle from the authoritative held session, independently of the native use-pose state, with source 1/50 chance, .4 volume and .9..1.1 pitch. Nearby players hear the original OGG events. Native pose end, orange bar and optional attack-key wobble remain separate feedback."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\pan.png",
+    "kind": "generated_station_art",
+    "source": "Image generation using the original CNK cooking pot, cutting board and mixing bowl illustrations for style. Pan: artwork/source/station-atlas.png. Crafting-table cube: artwork/source/crafting-table-cube.png, with the actual Minecraft cube as the object reference.",
+    "detail": "Dedicated illustrated station, not an item sprite/model. Nearest-neighbor import to transparent 64x64, fit within 56x56, quantize to the original book palette, preserve empty margins and the standard station advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\crafting_table.png",
+    "kind": "generated_station_art",
+    "source": "Image generation using the original CNK cooking pot, cutting board and mixing bowl illustrations for style. Pan: artwork/source/station-atlas.png. Crafting-table cube: artwork/source/crafting-table-cube.png, with the actual Minecraft cube as the object reference.",
+    "detail": "Dedicated illustrated station, not an item sprite/model. Nearest-neighbor import to transparent 64x64, fit within 56x56, quantize to the original book palette, preserve empty margins and the standard station advance."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/stone_knife.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK knife texture, name, recipe-page template and generated crafting-table illustration",
+    "detail": "Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/iron_knife.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK knife texture, name, recipe-page template and generated crafting-table illustration",
+    "detail": "Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/golden_knife.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK knife texture, name, recipe-page template and generated crafting-table illustration",
+    "detail": "Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/diamond_knife.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK knife texture, name, recipe-page template and generated crafting-table illustration",
+    "detail": "Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose."
+  },
+  {
+    "path": "data/cnk/recipe/*_knife.json",
+    "kind": "canonical_tool_recipe_grouping",
+    "source": "Original CNK knife recipes, FD alternative patterns and equipment category.",
+    "detail": "Group each of the four duplicated knife outputs with its matching alternative in the equipment tab. Preserve canonical item components, source ingredient patterns and all unlocks."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/KnifeSmithing.java",
+    "kind": "canonical_knife_smithing",
+    "source": "FD netherite_knife_smithing recipe; CNK Netherite Knife loot, upgrade modifier and inventory-change advancement; native 26.3 sword smithing recipe.",
+    "detail": "Use the existing native upgrade template + canonical Diamond Knife + Netherite Ingot route. Complete CNK tier conversion in the preview/result slot instead of waiting for inventory discovery. Retain canonical 3660 durability, enchantability, repair material, model and combat stats. Preserve damage, enchantments, custom names, repair cost and unrelated custom data; clear only the obsolete diamond tier flag. Ordinary swords and all other smithing routes retain native behavior. No duplicate knife, recipe or nonfood cookbook page."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/apple_cider.png",
+    "kind": "canonical_item_book_icon",
+    "source": "Original CNK apple_cider.png and existing item.cnk.apple_cider translation",
+    "detail": "Small ingredient/result icon with alpha=1 outside original visible pixels. Add the existing canonical drink to per-player cookbook discovery; no new prose or station drawing."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\furnace.png",
+    "kind": "generated_station_art",
+    "source": "Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.",
+    "detail": "New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\smoker.png",
+    "kind": "generated_station_art",
+    "source": "Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.",
+    "detail": "New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\campfire.png",
+    "kind": "generated_station_art",
+    "source": "Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.",
+    "detail": "New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/campfire_ingredient.png",
+    "kind": "derived_small_book_icon",
+    "source": "Existing generated campfire station illustration, artwork/stations/campfire.png",
+    "detail": "Nearest-neighbor sampling to a small 16x16 ingredient icon with alpha=1 outside the illustration. No redraw or new prose; retain source Vanilla Campfire name and discovery state."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/station_item_cooking_pot.png",
+    "kind": "canonical_station_item_icon",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\cooking_pot.png",
+    "detail": "Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/station_item_cutting_board.png",
+    "kind": "canonical_station_item_icon",
+    "source": "cnk\\assets\\cnk\\textures\\item\\cutting_board.png",
+    "detail": "Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/station_item_stove.png",
+    "kind": "canonical_station_item_icon",
+    "source": "cnk\\assets\\cnk\\textures\\item\\stove.png",
+    "detail": "Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art."
+  },
+  {
+    "path": "data/cnk/recipe/cutting_board.json",
+    "kind": "canonical_station_recipe_grouping",
+    "source": "Original CNK and FD station recipes; user request to condense alternatives.",
+    "detail": "Put canonical Cutting Board and Stove acquisition alternatives in their shared native recipe-book groups. Keep CNK Cooking Pot separate from the user-requested Camp Oven; preserve every pattern, output and unlock."
+  },
+  {
+    "path": "data/cnk/function/mixing_bowl/hit/remove_last.mcfunction",
+    "kind": "shared_nine_slot_bowl_recovery",
+    "source": "CNK mixing-bowl item insertion/removal and observed saved bowl with slots 5/6 and a negative count.",
+    "detail": "Extend removal to slots 5..9 and reconcile actual passenger order/count before interaction. Recover existing stuck bowls while preserving every reserved item and its components, including tools. No new player-facing prose or art."
+  },
+  {
+    "path": "data/farmstead_feast/function/assembly/recount_bowl.mcfunction",
+    "kind": "legacy_untagged_bowl_recovery",
+    "source": "Original CNK bowl passengers and insertion pose, observed oversized ingredient report and reproduced overfull/untagged passengers.",
+    "detail": "Reclaim filled ingredient displays missing their tags, restore source 0.4 scale and place unposed items inside the bowl. Exclude the spoon. Index all actual passengers for lossless last-item removal even beyond nine legacy entries; normal insertion still caps at nine."
+  },
+  {
+    "path": "data/farmstead_feast/function/cookbook/quantity_ingredient.mcfunction",
+    "kind": "derived_quantity_tooltip",
+    "source": "Crop & Kettle original ingredient hover component and Farmer's Delight ingredient counts",
+    "detail": "Repeated identical inputs share one existing icon, with xN in its hover text. Preserve the original page layout, discovery flags and hyperlink."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Cabinets.java",
+    "kind": "source_cabinet_storage",
+    "source": "FD CabinetBlock, CabinetBlockEntity, eleven generated cabinet recipes, block loot, original open/closed models and textures.",
+    "detail": "Use a native barrel for identical 27-slot storage, full-cube collision, mining strength, hopper/comparator integration, piglin anger and persistent contents. Enforce source horizontal facing and Cabinet title; return the correct cabinet/custom name on break and scatter contents independently. Original opaque FD cube models cover the carrier at scale 1.002 to avoid z-fighting. Native barrel particles, wood-specific block sounds and open/close subtitles remain cosmetic adaptations; opening audio is the same barrel event used by FD. No cookbook pages for furniture."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Crates.java",
+    "kind": "source_crop_crates",
+    "source": "FD ModBlocks six crate registrations, original cube models/textures, source packing/unpacking recipes and survives_explosion block loot.",
+    "detail": "Six distinct crop crates pack nine exact canonical crops and unpack into nine. Original models/names; native oak-plank backing retains full collision, mining/blast strength and piston movement. Persistent item-display anchors retain identity/custom names across chunk reload. A chiseled-bookshelf item carrier avoids vanilla plank crafting and village-workstation registration; placed blocks have no inventory. Fire cannot consume a crate; native backing can still influence nearby fire spread. Native plank break particles and a 0.2% display shell are client adaptations. No redundant cookbook pages."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Crates.java",
+    "kind": "source_rice_bag_and_straw_bale",
+    "source": "FD Rice Bag and Straw Bale registrations, StrawBaleBlock/HayBlock, original vertical/horizontal models and blockstates, generated packing recipes and 1000-tick furnace fuel data.",
+    "detail": "Reuse persistent storage-block placement and drops. Rice Bags pack nine canonical CNK rice with native wool strength/collision. Straw Bales pack nine Straw, retain all three placement axes, native hay fall reduction/fire behavior, original horizontal model and 1000-tick fuel. Restore canonical item model on break/pick regardless of placed axis. Preserve old crate keys and metadata. Native backing particles, Rice Bag neighboring fire influence and display-shell expansion remain client/environment adaptations; no redundant cookbook pages."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Crates.java",
+    "kind": "source_tatami_blocks",
+    "source": "FD TatamiBlock placement/pairing/updateShape, original twelve blockstate variants, three cube models/textures, tatami recipe and 400-tick fuel map.",
+    "detail": "Two Canvas and two Straw produce two Tatami blocks. Preserve six clicked-face directions, automatic two-block pairing, sneak-separated placement, partner break cleanup, saved state, piston movement and named canonical drops/picks. Use native wool collision/base mining strength and source 400-tick fuel; preserve old crate keys. Original pixels/models remain intact; qualify the vanilla block/block parent explicitly. Native wool shears/vibration behavior, particles, backing influence on nearby fire and a 0.2% display shell remain adaptations; client rendering is separate. Mat/slab variants remain pending. No redundant nonfood cookbook pages."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Mats.java",
+    "kind": "source_rugs_and_mats",
+    "source": "FD CanvasRugBlock, TatamiMatBlock, TatamiHalfMatBlock; original blockstates/models/textures, loot, recipes and fuel map.",
+    "detail": "Keep floating Canvas Rugs, opposite-facing half mats, paired full mats, both support checks, protected two-block placement, canonical named single drops and original source model rotations. Native carpet backing gives 1/16 collision; FD mats are 2/16. Native carpet mining, sounds/particles and piston response remain explicit carrier adaptations. No redundant nonfood cookbook pages or new artwork."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Baskets.java",
+    "kind": "source_baskets",
+    "source": "FD BasketBlock, BasketBlockEntity, Basket collection areas, BasketInvWrapper; original models, names, crafting/cutting recipes and 300-tick fuel.",
+    "detail": "Two distinct baskets retain 27 real native container slots, the source upward collection box, eight loaded-tick cooldown, redstone lock, partial-stack conservation, hopper/comparator integration, waterlogging and named canonical drops. User-requested upward-only placement and collection also migrate saved orientations without replacing storage. Persistent owned displays retain identity. Hide only the owned chest backing; use existing entity interaction/native block protection bridges. Native chest collision, mining/sounds and entity-hit instant breaking are explicit client/platform adaptations; no duplicate storage, artwork or cookbook pages."
+  },
+  {
+    "path": "tools/canvas_signs.py",
+    "kind": "source_canvas_sign_models",
+    "source": "Minecraft1.21.1 SignRenderer.createSignLayer and HangingSignRenderer.createHangingSignLayer, baked ModelPart.Cube polygon positions/UVs, as used by FD CanvasSignRenderer and HangingCanvasSignRenderer. https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar; FD ModAtlases original canvas textures, CanvasSignRenderer/HangingCanvasSignRenderer, ModItems basicItem(), sign tags and default dark-background list.",
+    "detail": "Convert the original baked cube polygons to JSON elements, preserving every source UV and visible part for standing/wall/ceiling/attached/wall-hanging variants. Original textures and item sprites are byte-identical. A minimally expanded owned display covers native spruce geometry while native text, editing, dye/glow/wax/waterlogging remain functional. Source max stack64, sign-tag fuel200/800 and dark-front defaults (both sides for hanging) are retained. Native editing-screen background, text vertical offset/darkening and break particles are documented client adaptations; no new painting, prose or nonfood cookbook pages."
+  },
+  {
+    "path": "data/farmstead_feast/enchantment/backstabbing.json",
+    "kind": "source_enchantment",
+    "source": "FD generated Backstabbing definition and BackstabbingEnchantment.java",
+    "detail": "Retain source levels, weight, enchantment costs, anvil cost, translations and non-treasure acquisition. Paper filters table candidates by canonical CNK knife components and applies the original normalized-position cone and 1.4/1.6/1.8 multipliers; native vanilla carrier IDs alone cannot distinguish a knife from a sword."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Ropes.java",
+    "kind": "native_rope_carriers",
+    "source": "Original FD rope, rope fence/gate, safety net models and mechanics.",
+    "detail": "Retain original visible models and source connection/spool/reel/bell/gate/bounce rules. Dry rope uses a noncolliding climbable vine; submerged rope uses a waterlogged ladder with a thin native collision strip. Native wooden carriers retain server fence/gate collision; conservative invisible client envelopes prevent movement corrections. Full-height interaction targets precede those envelopes, and removal publishes cleared masks before restoring upper air. Safety Net uses a bottom slab collision at 8/16 rather than the source thin 7..9/16 sheet and rejects piston movement to prevent a cached slab becoming a ghost block. Native carrier particles/mining/sounds and client prediction are platform adaptations."
+  },
+  {
+    "path": "assets/cnk/items/tomato_crop.json",
+    "kind": "canonical_fd_tomato_upgrade",
+    "source": "FD BuddingTomatoBlock/BuddingBushBlock/TomatoBlock/HangingTomatoBlock and their original blockstates/model/texture assets; canonical CNK tomato seed/crop score, harvest, scythe and bonemeal interfaces.",
+    "detail": "Upgrade the existing tomato plant to original FD budding/fruiting artwork and growth/harvest semantics, keeping the same tomatoes/seeds and existing 0..7 progress. Ground wrappers translate original block geometry by8pixels; existing crop pixels are replaced by exact FD source pixels, not newly painted artwork. Rope-grown segments retain canonical crop interfaces and stored original rope. Source ripe harvest1..2 tomatoes and5%rotten, one root seed and uniform Fortune break bonus; no seed from hanging segments. CNK scythe convenience remains available."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Soils.java",
+    "kind": "source_compost_and_rich_soil",
+    "source": "FD OrganicCompostBlock, RichSoilBlock, RichSoilFarmlandBlock, source compost activator/exclusion/hanging plant tags and default richSoilBoostChance 0.2; original models, textures and translations.",
+    "detail": "Preserve compost stages 0..7, 8..1 comparator output, source 3x3x3 activators/water/skylight formula, random-tick rate, Rich Soil conversion, hoe tilling, moisture retention, trample resistance and 20% bonemeal boosts for native and canonical crops. Player crop inventories are never touched by automatic boosts. Rich Soil Farmland drops Rich Soil. Preserve saved world state and names. Block-carrier visual, mining and piston differences are tracked separately; no new artwork or cookbook prose."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/brown_mushroom_colony.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/brown_mushroom_colony_stage3.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/red_mushroom_colony.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/red_mushroom_colony_stage3.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Colonies.java",
+    "kind": "source_mushroom_colonies",
+    "source": "FD MushroomColonyBlock and original colony stages/items, soil tag, loot tables and cutting recipes.",
+    "detail": "Rich Soil converts planted red/brown mushrooms into their distinct colony. Preserve ages0..3, one-in-four random growth only on tagged Rich Soil, bonemeal +1..2, source 2..5 ordinary mushroom drops, mature shears block harvest, and live shears/knife harvesting with native tool durability. Keep source light/ground rules and suppress native backing mushroom spread. Original textures/names are reused; native plant carriers and interaction hitboxes preserve no-collision behavior. Rendered/client edge cases remain separately validated."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/sandy_shrub.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/sandy_shrub.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_beetroots.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_beetroots.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_cabbages.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_cabbages.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_carrots.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_carrots.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_onions.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_onions.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_potatoes.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_potatoes.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_rice.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_rice_top.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/wild_tomatoes.png",
+    "kind": "source_block_book_icon",
+    "source": "src/main/resources/assets/farmersdelight/textures/block/wild_tomatoes.png",
+    "detail": "Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract."
+  },
+  {
+    "path": "data/farmstead_feast/loot_table/wild_plants/",
+    "kind": "source_wild_plants",
+    "source": "Original WildCropBlock, WildRiceBlock, SandyShrubBlock, eight block loot tables and NeoForge 21.1.219 common biome tags pinned by SHA-256.",
+    "detail": "Reuse original plant assets and names, native shears predicate and Fortune/explosion loot modifiers. Keep source random pools, rare produce and wild-rice paired-half requirement. FD plantable rice becomes canonical CNK rice seeds in wild-harvest loot, preserving planting acquisition alongside distinct culinary rice. Copy only referenced common biome tags, including optional compatibility entries. Gameplay and world-generation placement require separate runtime validation."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/tree_bark.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\tree_bark.png",
+    "detail": "Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/canvas.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\canvas.png",
+    "detail": "Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/straw.png",
+    "kind": "alignment_background",
+    "source": "src\\main\\resources\\assets\\farmersdelight\\textures\\item\\straw.png",
+    "detail": "Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets."
+  },
+  {
+    "path": "data/farmstead_feast/function/materials/book/template.mcfunction",
+    "kind": "derived_material_recipe_tooltips",
+    "source": "Original CNK page layout, vanilla tool translations and FD material recipe outputs/chances",
+    "detail": "Keep the cutting-board illustration, page geometry, tabs and discovery. Station hover names the required tool; result hover lists source output quantities and chance percentages, hiding undiscovered output names with the original unknown translation."
+  },
+  {
+    "path": "data/farmstead_feast/function/materials/cutting/bamboo_block/finish.mcfunction",
+    "kind": "source_bamboo_stripping",
+    "source": "FD generated cutting/bamboo_block recipe.",
+    "detail": "An axe on the canonical Cutting Board converts one bamboo block into one stripped bamboo block and one Straw, using the original axe-strip sound. Wrong tools leave the input intact. Non-food processing adds no cookbook page."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/CuttingBoards.java",
+    "kind": "canonical_board_automation",
+    "source": "FD CuttingBoardBlock/BlockEntity, CuttingBoardDispenseBehavior and CuttingBoardRenderer; original CNK cutting-board functions and item display.",
+    "detail": "Keep the canonical board and all existing recipes. Store one physical item as requested; reject further insertion while occupied, preserve names, process knife cuts on left-click and axe stripping on right-click. Return surplus from old physical stacks as world drops without deleting items. Normalize old visual-only copied counts to the single item originally charged. A transient invisible native container entity supplies vanilla hopper transfers and protection events; its inventory is saved in the original item display rather than duplicated in a second persistent store. Dispensers retain the selected tool, use its Fortune, wear it once on success and honor cancellation. Sneaking can embed a tool using the source carved position/angle. The canonical single-display presentation remains instead of FD multiple scattered stack copies; no new wording/artwork."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/CraftingRemainders.java",
+    "kind": "source_special_dough_recipe",
+    "source": "FD DoughRecipe.matches, assemble, getRemainingItems and canCraftInDimensions.",
+    "detail": "One wheat slot and 1..8 water bucket slots produce one canonical CNK dough, returning all water stacks intact including names/components. Supports native player/table/crafter matrices; reject extra wheat slots, other buckets and unrelated items. Adapt the hidden always-known special recipe into one grouped native recipe-book entry with eight alternatives."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java",
+    "kind": "source_recycling_and_milk_recombination",
+    "source": "FD generated gold_nugget_from_blasting_knife, iron_nugget_from_blasting_knife and milk_bucket_from_bottles recipes.",
+    "detail": "Recycle canonical CNK iron/golden knives in a real blast furnace for one nugget, 100 actual ticks and 0.1 XP. Four canonical milk bottles and one bucket produce one milk bucket, returning the four glass bottles. Native recipe book only; cookbook icon availability no longer blocks omitted native-station recipes."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java",
+    "kind": "source_wild_flower_interactions",
+    "source": "FD WildCropBlock FlowerBlock effects and durations; native 26.3 static suspicious-stew recipes, any two #minecraft:mushrooms and flower discovery; native Bee/MushroomCow interactions.",
+    "detail": "Six distinct wild flowers retain FD suspicious-stew effects/durations in native crafting and brown-mooshroom feeding; source flowers also feed and tempt bees. Reuse native feeding/consumption/feedback/protection with canonical hand restoration, changing only the saved source stew effect after successful fresh feeding. Native recipe variants join the existing suspicious_stew book group and unlock from obtaining the matching flower. Shelf Mushroom is a valid mushroom; no extra cookbook crafting pages or fabricated visible items."
+  },
+  {
+    "path": "data/farmstead_feast/function/cookbook/recipe_template.mcfunction",
+    "kind": "derived_quantity_tooltip",
+    "source": "Existing Crop & Kettle recipe template and upstream recipe result counts",
+    "detail": "Keep page geometry, fonts, navigation and ingredient discovery; add only a multiplication mark and the source result count to the result hover text."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/gui/camp_oven",
+    "kind": "station_gui",
+    "source": "Original FD textures/gui/cooking_pot.png and CookingPotScreen heat/progress regions.",
+    "detail": "Original pixels rearranged to vanilla three-row chest slot coordinates: six inputs, read-only meal, bowl and served result. Original heat icon and 24px arrow animate through title-font frames. No new prose or artwork. Vanilla client fixes slot positions; exact mod screen coordinates require a client mod."
+  },
+  {
+    "path": "assets/farmstead_feast/models/block/camp_oven_handle.json",
+    "kind": "source_cooking_pot_handle",
+    "source": "Original FD cooking_pot_handle model/texture and CookingPotBlock.useItemOn support toggle.",
+    "detail": "Reuse original pixels and geometry with namespace changes. Empty-hand sneak-use toggles the raised handle and retains it through chunk/server reload; raised handle overrides the tray until toggled back. No authored artwork or wording."
+  },
+  {
+    "path": "assets/farmstead_feast/items/camp_oven.json",
+    "kind": "source_portable_pot_feedback",
+    "source": "FD CookingPotItem getBarWidth/getBarColor and original Cooking Pot item pixels; CookingPotTooltip meal/count image.",
+    "detail": "Retain the source blue #6666FF fill bar with exact 1+12*servings/64 width in the inventory icon. Native container tooltip shows the stored meal name and count instead of the FD custom client tooltip image. Shared preview refreshes after breaking, joining, placing and portable serving; PDC remains authoritative and names/lore remain intact. No new wording; source icon pixels remain unchanged outside the bar."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/stations/camp_oven.png",
+    "kind": "generated_station_art",
+    "source": "Original CNK pot/board/bowl artwork, actual FD Cooking Pot item and GUI, actual Minecraft campfire texture references; artwork/source/camp-oven-references.png and heating-generation-references.png.",
+    "detail": "Image-generated dedicated Camp Oven over a lit campfire. Transparent 64x64, fit56x56, nearest-neighbor import and exact original CNK palette; display48px below the six-slot diagram. Does not replace original CNK station art."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "kind": "user_requested_station_name",
+    "source": "User-authorized rename of FD Cooking Pot to Camp Oven",
+    "detail": "New player-facing name Camp Oven; original FD model and texture pixels remain intact. FARMSTEAD FEAST brand."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/diagram",
+    "kind": "source_diagram_recolour",
+    "source": "FD cooking_pot.png arrow, pot and serving scoop; original CNK brown ink, tan and parchment highlights.",
+    "detail": "Retain original diagram pixel geometry; recolour neutral GUI glyphs for the cookbook. Move ingredients inside page margins, use one result at the original bottom stamp, and keep the seven original tab advances."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "key": "book.cnk.camp_oven_recipe",
+    "kind": "page_layout",
+    "source": "FD CookingPotMenu six inputs, meal buffer, container and output; original CNK frame/icon/discovery/navigation glyphs.",
+    "detail": "Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original tabs remain at measured x162. No new drawn UI pixels or prose."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\pink_petals.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pink_petals.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\pitcher_plant.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_plant.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\torchflower.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/block/torchflower.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\sniffer_egg.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/sniffer_egg.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\pitcher_pod.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_pod.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\torchflower_seeds.png",
+    "kind": "original_vanilla_ingredient_icon",
+    "source": "Minecraft Java 26.3 assets/minecraft/textures/item/torchflower_seeds.png",
+    "detail": "Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance."
+  },
+  {
+    "path": "assets\\farmstead_feast\\lang\\en_us.json",
+    "kind": "distinct_retained_dish_names",
+    "source": "User request to distinguish legitimate FD/CNK duplicate dish names.",
+    "detail": "English FD variants become Rustic Shepherd's Pie and Harvest Stuffed Pumpkin (whole and portions). CNK names, all IDs, recipes, discoveries and saved items remain unchanged."
+  },
+  {
+    "path": "tools/trails_tales.py",
+    "kind": "trails_tales_cooking_port",
+    "source": "full repos\\Trail-And-Tales-Delight",
+    "detail": "Original source item/block textures, models, English labels and food properties. Reuse existing stations, feasts, tomato crop lifecycle and discovery. Missing recipes authored with explicit user approval; see trails_tales recipe provenance. Icons receive only the existing one-alpha alignment background. Canonical mappings and excluded decoration are enumerated in the report."
+  },
+  {
+    "path": "tools/nethers_delight.py",
+    "kind": "nethers_delight_cooking_port",
+    "source": "full repos\\NethersDelight_Forge",
+    "detail": "Original NDRecipes/NDFoods/NDItems, source bartering and hunting loot, original model/texture pixels and NDLang generated English names. Existing station/discovery/feast engines; exact authored adaptations and excluded optional content are enumerated in nethers_delight report. Whole hoglin model halves combined and scaled 0.5 around one carrier; no new furniture or combat engine."
+  },
+  {
+    "path": "tools/more_delight.py",
+    "kind": "moredelight_cooking_port",
+    "source": "full repos\\moredelight",
+    "detail": "Original MoreDelight food registrations, supplied main/generated recipe data, language files and item model/texture pixels. Reuse existing native crafting/heating, skillet/stove, cutting board, mixing bowl, pots, Nourishment and discovery. Declare per-item sections; retain 1.21 source properties verified against declared DelightLib artifact. Optional compatibility excluded; FD bacon override is a canonical alternative."
+  },
+  {
+    "path": "assets\\farmstead_feast\\textures\\book\\stations\\nether_star_board.png",
+    "kind": "generated_station_art",
+    "source": "Original CNK cutting_board.png and actual Minecraft 26.3 Nether Star extracted to artwork/source/nether-star-reference.png; image edit artwork/source/nether-star-board.png.",
+    "detail": "Keep board and replace cleaver with Nether Star. Import with existing System.Drawing nearest-neighbor 64x64 original-palette pipeline; dedicated font only for dragon-egg recipe, preserving 65px station advance."
+  },
+  {
+    "path": "tools/ends_delight.py",
+    "kind": "ends_delight_cooking_port",
+    "source": "full repos\\End-s-Delight",
+    "detail": "Source food registrations, recipes, languages, hunting probabilities and original model/texture pixels. Existing cooking/discovery/feast systems; source succulent generation and bonemeal clusters. Optional teleport/combat/Comfort excluded. Dragon-leg halves combined and reduced to existing single-block footprint. Native recipe discovery inferred from ingredients where source has no recipe advancements."
+  },
+  {
+    "path": "tools/barbeques_delight.py",
+    "kind": "barbeques_delight_existing_station_port",
+    "source": "full repos\\BarbequesDelight",
+    "detail": "Source BBQSkewers/BBQDItems food values, generated ingredient counts, native discovery, language files and original item pixels. Existing station adaptations and authored burnt-food acquisition are recorded per recipe. Source FoodItem effect names/durations/probabilities are retained with native potion localization and the original chance text. User omitted optional seasonings. No new grill/flipping/storage/compatibility systems."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/gui/fermenting_jar",
+    "kind": "fermenting_gui_alignment",
+    "source": "Original Vintage Delight GUI static and white progress arrows.",
+    "detail": "Crop the white arrow at source y12 and alpha-compose at x88/y26 so every progress pixel overlays the static arrow. Fermentation cookbook pages preserve all six physical inputs and separate serving container using the existing six-slot layout."
+  },
+  {
+    "path": "tools/vintage_delight.py",
+    "kind": "vintage_delight_cooking_port",
+    "source": "full repos\\VintageDelight-master",
+    "detail": "Reuse canonical cheese slice/wheel and dough. Four curds assemble into the existing wheel, matching the source mold yield without another mold station. Harvest oat ears then use the source cutting recipe for raw oats and straw; repairs the unreachable ear/cutting path in the supplied source. Correct cucumber seed maturity to age seven and exclude optional magic-vine peanut drops. Preserve eleven timed fermentation recipes, including both vinegar secondary outputs and recipe containers. Omit unrelated slime-block fermentation. Reuse CNK crop growth, bonemeal, scythes, replanting and cleanup; retain four source crop identities and five Gearo berry stages. Source patches run only in new chunks. Portable food jars and bottle portioning retain source recipes/remainders; decorative jar stacking, salt building pieces, chef hats, magic vines and optional mod integrations are omitted. Salt remains obtainable through source water-bucket smelting; no separate evaporator is needed. Source vanilla effects and existing Nourishment retained; optional Comfort omitted. Existing six culinary sections and automatic Culinary Extravaganza catalog updated."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/stations/fermenting_jar.png",
+    "kind": "generated_station_art",
+    "source": "Original CNK pan/board/bowl drawings and actual Vintage Delight fermenting_jar texture; artwork/source/fermenting-jar.png generated with built-in imagegen.",
+    "detail": "Prompt: single squat square glass fermentation jar, pickled vegetables and liquid, wooden lid, isometric sepia pixel ink, transparent background, no labels/fire/steam. Imported with existing nearest-neighbor 64x64 original-palette pipeline."
+  },
+  {
+    "path": "tools/veggies_delight.py",
+    "kind": "veggies_delight_cooking_port",
+    "source": "full repos\\VeggiesDelight",
+    "detail": "Source cooking, native craft/heating, cutting, crops, wild plants and served feasts on existing FSF stations. Omit decorative storage crates. Rename the distinct sweet-potato/potato mash to Mixed Mashed Potatoes. Source water dough retains its filled water bucket."
+  },
+  {
+    "path": "tools/dumplings_delight.py",
+    "kind": "dumplings_delight_cooking_port",
+    "source": "full repos\\Dumplings-Delight-1.20.1",
+    "detail": "Reuse source item pixels/translations, existing cooking/cutting/mixing/native recipes, crops and served feast. Reuse Veggies garlic/clove and Vintage vinegar. Omit crates, invalid unregistered celery/compatibility recipes and optional Garlic bonus effect. Existing vinegar and garlic-cutting acquisition replaces their duplicate source recipes."
+  },
+  {
+    "path": "data/farmstead_feast/function/cookbook",
+    "kind": "user_requested_page_filter",
+    "source": "User instructions and native crafting-table/furnace/smoker recipe books.",
+    "detail": "Omit native recipe-book station pages and the Straw explanation page; retain all gameplay recipes/unlocks and alternate CNK station pages."
+  },
+  {
+    "path": "data/farmstead_feast/function/cookbook/*template.mcfunction",
+    "kind": "shared_quantity_encoding_fix",
+    "source": "Observed Camp Oven hover and previous UTF-8 template reread with Windows default encoding.",
+    "detail": "Read derived templates explicitly as UTF-8 and use ASCII xN in shared output hovers, preserving source yields and names."
+  },
+  {
+    "path": "data/farmstead_feast/loot_table/materials/canvas.json",
+    "kind": "source_material_and_native_crafting",
+    "source": "FD ModItems.CANVAS and generated canvas, book_from_canvas, painting_from_canvas, scaffolding_from_canvas, lead_from_straw, packed_mud_from_straw and paper_from_tree_bark recipes.",
+    "detail": "Keep original Canvas name/texture, non-edible/non-compostable behavior and source DataMaps 400-tick fuel, exact recipe patterns/yields and ingredient identities. Native recipe book only; no extra cookbook prose/pages."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "kind": "user_requested_camp_page_simplification",
+    "source": "User image 1 and existing CNK ingredient frames/navigation.",
+    "detail": "Center contiguous 3x2 ingredients, remove pot/horizontal arrow, preserve scoop/container coordinates and the single bottom result."
+  },
+  {
+    "path": "data/farmstead_feast/advancement/main/root.json",
+    "kind": "target_version_asset_identifier",
+    "source": "Original FD minecraft:textures/block/bricks.png and target 26.3 ClientAsset.ResourceTexture.",
+    "detail": "Use minecraft:block/bricks so the client resolves the same FD brick background."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java",
+    "kind": "native_recipe_book_grouping",
+    "source": "Native Java recipe group behavior and canonical output identities.",
+    "detail": "All imported native variants share the canonical output group; preserve ingredient patterns, counts and discovery conditions."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/CampOvens.java",
+    "kind": "shared_metadata_and_tooltip_fix",
+    "source": "Observed native break/pickup and texture profile before/after Bukkit SkullMeta conversion.",
+    "detail": "Edit item PDC directly, preserve texture profiles and custom names/stored meals, and repair carried oven profiles on join. Hide filler tooltips; native client slot highlights require a client mod for selective suppression."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Cabinets.java",
+    "kind": "outside_block_display_lighting",
+    "source": "Observed dark cabinet display in daylight and native display brightness sampling inside its opaque barrel carrier.",
+    "detail": "Sample adjacent block/sky light for the display, keeping the original textures and source shading. Update with ambient light changes; do not force full brightness or emit world light."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/RecipeBookVisuals.java",
+    "kind": "native_recipe_book_craftability",
+    "source": "Vanilla 26.3 RecipeDisplayEntry.canCraft and ingredient stream codec, plus Paper StackedItemContents native predicate support.",
+    "detail": "Send component-aware server craftability to the native recipe book while retaining original ingredient/result previews, canonical grouping, discovery, flags and actual recipe validation. Refresh after inventory or crafting-grid changes; unrelated custom foods sharing a base carrier cannot count as slices."
+  },
+  {
+    "path": "tools/brewery.py",
+    "kind": "cnk_brewery_and_spirited_repairs",
+    "source": "CNK distiller callback declarations, existing Ginger Beer main function, basin extraction, wine timestamp and calendar/date lore.",
+    "detail": "Supply the missing Ginger Beer give callback; verify delivery before consuming basin liquid/bottle for every brewing output. Return explicit delivered counts. Encode Spirited color as the equivalent hex string and show positive elapsed-age lore after timestamp backdating; preserve all wine components and native ageing effects. Correct English calendar day placeholder without new prose."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Feasts.java",
+    "kind": "user_requested_hoglin_knife_hint",
+    "source": "User requested the words cut with knife above the hotbar before Stuffed Hoglin knife steps.",
+    "detail": "Show Cut with knife only when a required knife step has no knife in the active hand. Preserve the feast, its serving sequence and the source tool/container checks."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/village_house.png",
+    "kind": "generated_seed_source_art",
+    "source": "Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.",
+    "detail": "Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "key": "book.farmstead_feast.crop_seeds",
+    "kind": "user_requested_seed_grid",
+    "source": "Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons",
+    "detail": "Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "kind": "seed_page_margins",
+    "source": "Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.",
+    "detail": "Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/*.json",
+    "kind": "shared_book_font_fix",
+    "source": "Original CNK cookbook and Brewers Digest icon translation/font contracts.",
+    "detail": "Do not override canonical book.item/book.block icon translations with glyphs from a different font. Preserve original pixels and measured slot advances across both books; extension-only icons keep their own font."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/*.json",
+    "key": "farmstead_feast.tooltip",
+    "kind": "user_requested_branding",
+    "source": "User-provided name FARMSTEAD FEAST and original CNK tooltip font/icon",
+    "detail": "Extension item lore says FARMSTEAD FEAST; retain the existing pixel font, icon and gold styling. The base cnk.tooltip translation stays unchanged."
+  },
+  {
+    "path": "tools/village_structures.py",
+    "kind": "source_village_structures",
+    "source": "FD VillageStructures.java and five original village compost-pile NBT templates; native 26.3 house pools.",
+    "detail": "Preserve every source block position, jigsaw, pool weight and rigid projection. Custom block palettes use functional native carriers with generation markers initialized into existing owned blocks/canonical crops when entities load. Village crop processors retain source ordered first-match chances; native village elements remain intact."
+  },
+  {
+    "path": "data/farmstead_feast/advancement/main/plant_all_crops.json",
+    "kind": "source_gameplay_milestones",
+    "source": "FD place_campfire, place_cooking_pot, place_skillet, use_cutting_board, plant_rice and plant_all_crops advancements and successful placement/cutting callbacks.",
+    "detail": "Keep original titles, descriptions, frames, rewards, crop checklist and parents. Vanilla planting/campfires use successful native BlockPlaceEvent callbacks: the vanilla advancement trigger runs before Paper rolls back cancelled placements. Successful player-only custom planting awards the matching criterion; harvest replant entities and failed placements do not. Successful Pan/Camp Oven placement and completed cutting award their original milestones. Camp Oven uses its canonical icon. No new wording or artwork."
+  },
+  {
+    "path": "data/farmstead_feast/advancement/main/root.json",
+    "kind": "user_requested_advancement_tab",
+    "source": "User-provided name Farmstead Feast; original FD advancement descriptions, titles and root background",
+    "detail": "Create a separate Farmstead Feast advancement tab. Keep imported FD milestone wording, use canonical item predicates/icons, and move hidden book flags/toasts under separate invisible extension roots."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/CampOvens.java",
+    "kind": "source_cooking_experience",
+    "source": "FD CookingPotBlockEntity.usedRecipeTracker, splitAndSpawnExperience, awardUsedRecipes and CookingPotBlock.onRemove.",
+    "detail": "Persist completed cooking counts per source recipe; round each recipe fractional XP independently on collection or breaking. Spawn native experience orbs for pickup, Mending and XP events. Preserve accumulated experience from older saved ovens; claiming clears it once. No new assets or wording."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/KnifeInteractions.java",
+    "kind": "source_knife_actions",
+    "source": "FD KnifeItem.useOn, KnifeEvents.onCakeInteraction/onKnifeKnockback and drops_cake_slice tag; native Paper pumpkin shearing protection and cake states.",
+    "detail": "Canonical knives carve pumpkins with source facing, four seeds and one durability; preserve Paper shearing protection. Slice all seven vanilla cake portions and all seventeen candle cakes, returning their candle and canonical Cake Slice without knife wear. Keep source sound, item-use stats, both hands and native adventure/protection checks. Source knockback strength minus0.1 applies before resistance, preserving native airborne/grounded velocity and other listeners. Original canonical CNK tool stats remain unchanged; no new assets or wording."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Soils.java",
+    "kind": "source_rich_soil_tree_preservation",
+    "source": "FD KeepRichSoilTreeMixin and KeepRichSoilGiantTreeMixin.",
+    "detail": "Remove only owned Rich Soil dirt/podzol substitutions from native StructureGrowEvent changes; retain ordinary tree growth, event cancellation and all other ground changes. Persistent original soil/name survives ordinary and giant-tree ground preparation. No new assets or wording."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/Farmers.java",
+    "kind": "canonical_farmer_work",
+    "source": "FD villager_plantable_seeds tag and VillagersTargetRichSoilMixin; pinned NeoForge21.1.219 HarvestFarmland patch; target native HarvestFarmland/UseBonemeal weighted behavior and CNK canonical crop callbacks.",
+    "detail": "Extend actual native work controls for cabbage seeds, tomato seeds and onions. Keep native schedule/navigation, task weights, timings, pickup, protection and existing villager-food components. During a synchronous native work check only, adapt matching seed stacks and owned crop sensors; restore original counts/components/backing in finally. Accepted planting/harvest/bonemeal use canonical crop callbacks and source FD crop growth/yields. Check actual carrier protection too; automated harvest cannot borrow a nearby player Fortune level. Native planting sounds and bonemeal particles replace duplicate callback feedback. No global shared-carrier seed tag, added item, artwork or wording."
+  },
+  {
+    "path": "data/farmstead_feast/item_modifier/composting/refresh.json",
+    "kind": "source_composting",
+    "source": "FD generated NeoForge item/compostables data map; native Minecraft 26.3 compostable context providers.",
+    "detail": "Apply exact source chances to implemented canonical foods, crops, seeds and materials, including original CNK loot and native recipe results. Native composters preserve the guaranteed first layer, hopper input, bone-meal output and native consumption. Give native composter use priority over whole-feast placement unless sneaking. Refresh old inventory copies on load/inventory changes without changing names, counts, lore, meals or other components. Deferred plants/colonies remain pending; no new book text/art."
+  },
+  {
+    "path": "data/farmstead_feast/villager_trade/*",
+    "kind": "source_villager_trades",
+    "source": "FD VillagerEvents farmer/wanderer lists and BasicItemListing helpers; original CNK rice/tomato offers and native 26.3 villager_trade tags.",
+    "detail": "Append novice onion purchases (26 for one emerald, 16 uses, 2 XP) and apprentice cabbage purchases (16 for one emerald, 16 uses, 5 XP). Wandering traders may sell one cabbage seed, tomato seed, rice or onion for one emerald, one use and 12 XP, matching the source helper arguments; all use 0.05 reputation discount. Retain the canonical CNK tomato/rice novice offers, 12 crops for one emerald, 16 uses and 2 XP, instead of duplicate FD 26/20-crop offers. Append to existing native pools without replacing vanilla or CNK entries; preserve native random selection, restocking and discounts. No new book text/art."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/TradeIngredients.java",
+    "kind": "canonical_trade_input_compatibility",
+    "source": "Native TradeCost component predicates; original CNK rice offer hard-codes obsolete medium composting, while canonical rice now uses source FD low composting.",
+    "detail": "Match known farmer crop costs by canonical carrier, item model and item name instead of mutable food/lore/compost data. New trade definitions and existing farmer offers use the same rule; normalize old costs on merchant open without changing prices, uses, demand, discounts, XP, outputs or other trades. Custom player names and extra item data remain accepted; unrelated crops/carriers are rejected. Merchant cost previews retain original item names/models."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/AnimalFoods.java",
+    "kind": "source_animal_food_interactions",
+    "source": "FD generated cat_food, chicken_food, parrot_food, pig_food and rabbit_food item tags; native Minecraft 26.3 mob interactions and TemptGoal.",
+    "detail": "Canonical raw cod/salmon fillets feed cats; cabbage seeds, tomato seeds and rice feed chickens/parrots; whole cabbage and tomatoes feed pigs; whole cabbage feeds rabbits. Keep raw/cooked and whole/leaf distinctions. Extend existing temptation predicates without replacing native goals, speeds, fear, poses or vanilla foods. Bridge only a recognized feeding interaction through a native accepted food type, preserving original item components and restoring the canonical hand stack/count in finally. Native breeding, growth, tame/heal chances, cooldowns, sounds, ownership, creative consumption and cancellable events remain authoritative. Restore predicates on unload/death/plugin disable. No new item, recipe, prose or art; the internal goal hook is specific to the tested 26.3 runtime."
+  },
+  {
+    "path": "plugin/src/main/java/io/farmsteadfeast/FoodServing.java",
+    "kind": "source_portable_pot_serving",
+    "source": "FD FoodServingRecipe matches/assemble/getRemainingItems; CookingPotBlockEntity meal/container components; CookingPotItem maximum stack size one.",
+    "detail": "Use existing saved Camp Oven meals/containers in native 2x2/3x3 crafting and automated crafters. One serving consumes one matching container and returns the original pot with one fewer stored meal. Preserve names, texture profile, food components and unrelated PDC; assembly/preview never mutates ingredients. Reject empty pots, wrong/extra inputs and malformed saved payloads. Special recipe has no static native-book entry or redundant cookbook page. New Camp Ovens have source max stack one; legacy stacks and their counts remain intact. No new wording or artwork."
+  },
+  {
+    "path": "data/farmstead_feast/advancement/main/culinary_extravaganza.json",
+    "kind": "user_requested_challenge",
+    "source": "User title; CNK Seasoned inventory criteria and native advancement progress.",
+    "detail": "Automatically derive unique recipe results from all integrated station/native catalogs and recipe registrations; retain CNK base criteria. Include all compiled native crafting/heating results, brewing drinks and the successful Booze Wine creature callback. Ignore wine timestamps in acquisition predicates. One persistent criterion per distinct result, visible native progress, no tick polling. Authored description."
+  },
+  {
+    "path": "assets/minecraft/atlases/blocks.json",
+    "kind": "cnk_entity_atlas_preservation",
+    "source": "Original CNK blocks atlas and FSF canvas-sign atlas directory.",
+    "detail": "Retain CNK entity sprite sources and append the existing canvas-sign source. Restores Fizz textures without altering source pixels."
+  },
+  {
+    "path": "assets/farmstead_feast/font/icons.json",
+    "kind": "unique_cookbook_glyphs",
+    "source": "Original Trails & Tales vanilla icons, core ingredient icons and knife icons.",
+    "detail": "Move Trails & Tales vanilla glyphs to U+F300 and knife glyphs to U+ED20; fixes Pink Petals/Rice Panicle and Canvas/Stone Knife collisions. Pixels, advances and discovery flags are preserved."
+  },
+  {
+    "path": "data/cnk/tags/function/addons/cookbook",
+    "kind": "culinary_section_assignments",
+    "source": "User request for the existing six cookbook sections and canonical CNK recipe categories.",
+    "detail": "Preserve canonical CNK categories and classify new preparations by culinary role: staples, drinks/snacks, light dishes, hearty dishes, whole feasts and desserts. Native crafting and furnace recipes remain in the native book."
+  },
+  {
+    "path": "tools/food_recipes.py",
+    "kind": "normal_egg_group_icon",
+    "source": "Original CNK normal Egg icon, existing per-player alternative discovery and three compatible vanilla egg identities.",
+    "detail": "Prefer the normal Egg for interchangeable egg groups, including when only blue/brown egg is discovered. Keep actual recipe alternatives, strict single-egg requirements and discovery flags unchanged."
+  },
+  {
+    "path": "assets/farmstead_feast/textures/book/village_house.png",
+    "kind": "generated_seed_source_art",
+    "source": "Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.",
+    "detail": "Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "key": "book.farmstead_feast.crop_seeds",
+    "kind": "user_requested_seed_grid",
+    "source": "Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons",
+    "detail": "Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures."
+  },
+  {
+    "path": "assets/farmstead_feast/lang/en_us.json",
+    "kind": "seed_page_margins",
+    "source": "Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.",
+    "detail": "Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs."
+  }
+]

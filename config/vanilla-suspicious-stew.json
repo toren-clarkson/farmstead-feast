@@ -1,0 +1,60 @@
+{
+  "minecraft": "26.3",
+  "server_jar_sha256": "a362163eec5d1612d520772bc16e5b39c09e3b234fdc045f56bf544284ee8ae6",
+  "usage": "Source native shapeless mushroom grouping and discovery contract; FD wild flowers supply their distinct original effects/durations.",
+  "files": {
+    "data/minecraft/recipe/suspicious_stew_from_allium.json": {
+      "type": "minecraft:crafting_shapeless",
+      "group": "suspicious_stew",
+      "ingredients": [
+        "minecraft:bowl",
+        "#minecraft:mushrooms",
+        "#minecraft:mushrooms",
+        "minecraft:allium"
+      ],
+      "result": {
+        "components": {
+          "minecraft:suspicious_stew_effects": [
+            {
+              "duration": 60,
+              "id": "minecraft:fire_resistance"
+            }
+          ]
+        },
+        "id": "minecraft:suspicious_stew"
+      }
+    },
+    "data/minecraft/advancement/recipes/food/suspicious_stew_from_allium.json": {
+      "parent": "minecraft:recipes/root",
+      "criteria": {
+        "has_allium": {
+          "conditions": {
+            "items": [
+              {
+                "items": "minecraft:allium"
+              }
+            ]
+          },
+          "trigger": "minecraft:inventory_changed"
+        },
+        "has_the_recipe": {
+          "conditions": {
+            "recipes": "minecraft:suspicious_stew_from_allium"
+          },
+          "trigger": "minecraft:recipe_unlocked"
+        }
+      },
+      "requirements": [
+        [
+          "has_the_recipe",
+          "has_allium"
+        ]
+      ],
+      "rewards": {
+        "recipes": [
+          "minecraft:suspicious_stew_from_allium"
+        ]
+      }
+    }
+  }
+}

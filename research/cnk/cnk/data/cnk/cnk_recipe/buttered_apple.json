@@ -1,0 +1,12 @@
+{
+    "id": "buttered_apple",
+    "name": "Buttered Apple",
+    "ingredients": [
+        "cnk:butter",
+        "minecraft:apple"
+    ],
+    "nutrition": 7,
+    "saturation": 2.1,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

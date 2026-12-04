@@ -1,0 +1,14 @@
+{
+    "id": "bibimbap",
+    "name": "Bibimbap",
+    "ingredients": [
+        "cnk:rice",
+        "cnk:any_meat",
+        "minecraft:egg",
+        "minecraft:carrot"
+    ],
+    "nutrition": 9,
+    "saturation": 10.8,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

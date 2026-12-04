@@ -1,0 +1,14 @@
+{
+    "id": "gyro",
+    "name": "Gyro",
+    "ingredients": [
+        "cnk:dough",
+        "cnk:mutton_cutlets",
+        "cnk:tomato",
+        "cnk:lettuce"
+    ],
+    "nutrition": 8,
+    "saturation": 10.4,
+    "category": "light",
+    "tool": "cooking_pot"
+}

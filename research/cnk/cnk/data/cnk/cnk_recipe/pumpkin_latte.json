@@ -1,0 +1,16 @@
+{
+    "id": "pumpkin_latte",
+    "name": "Pumpkin Latte",
+    "ingredients": [
+        "cnk:coffee",
+        "minecraft:pumpkin",
+        "cnk:cinnamon",
+        "minecraft:sugar",
+        "cnk:milk_bottle"
+    ],
+    "nutrition": 7,
+    "saturation": 6.3,
+    "category": "snacks",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/pumpkin_latte"
+}

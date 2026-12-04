@@ -1,0 +1,26 @@
+{
+  "version": "0.15.1-dev",
+  "cabinet_lighting": {
+    "negative_test": "0.15.0 daylight assertion failed on warped_cabinet",
+    "fix": "Adjacent block/sky light; original textures and ambient brightness retained",
+    "paper": "passed"
+  },
+  "recipe_book": {
+    "cause": "Vanilla wire ingredients count base carrier types",
+    "wire_checks": {
+      "unrelated_crop_stack": false,
+      "three_named_slices": false,
+      "four_named_slices": true,
+      "eight_named_slices": true
+    },
+    "paper_checks": 3718
+  },
+  "test_mining_speed": {
+    "observed_saved_base": 100,
+    "normal_base": 1,
+    "repair": "staged; stopped-server launcher applies exact local-player repair with backup"
+  },
+  "headless_checks": 1310,
+  "source_asset_checks": 87,
+  "rendered_client": "not_rechecked"
+}

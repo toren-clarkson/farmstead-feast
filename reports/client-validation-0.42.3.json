@@ -1,0 +1,14 @@
+{
+  "status": "native_attack_and_feedback_verified_rendered_pending",
+  "plugin_sha256": "c42c65443605afebb5ac1a38949776c2dc7d5d821be407bed2cd8ac3566de116",
+  "data_pack_content_sha256": "e9aeb734eceb0749c002a261f1986dc9f0e131b62617a5dbb068ab37d47bffb7",
+  "checks": [
+    "Native Interaction attack triggers canonical hit reward and yields exactly two chicken cutlets from one chicken, with no original returned",
+    "Dispatcher probe rejects success/admin feedback, accepts failures and emits no broadcast marker",
+    "Core recipes and prior single-item board/advancement regressions pass"
+  ],
+  "limitations": [
+    "No live rendered-client acceptance session for this checkpoint",
+    "Matching plugin and datapack must be installed together; Java-only upgrade does not contain the hit-function hook"
+  ]
+}

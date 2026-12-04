@@ -1,0 +1,13 @@
+{
+    "id": "halloween_donut",
+    "name": "Halloween Donut",
+    "ingredients": [
+        "cnk:dough",
+        "minecraft:sugar",
+        "minecraft:pumpkin"
+    ],
+    "nutrition": 7,
+    "saturation": 4.9,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

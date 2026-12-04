@@ -1,0 +1,122 @@
+{
+  "wheat_dough": {
+    "target": "cnk:dough",
+    "reason": "Reuse the existing wheat dough and its mixing-bowl progression."
+  },
+  "raw_pasta": {
+    "target": "cnk:noodles",
+    "reason": "Both are the uncooked dough product made on the cutting board."
+  },
+  "minced_beef": {
+    "target": "cnk:beef_cutlets",
+    "reason": "Reuse the existing raw beef preparation instead of a second raw beef cut."
+  },
+  "chicken_cuts": {
+    "target": "cnk:chicken_cutlets",
+    "reason": "Reuse the existing raw chicken cuts; cooked chicken remains a different preparation state."
+  },
+  "bacon": {
+    "target": "cnk:pork_cutlets",
+    "reason": "Reuse the existing raw pork cuts; cooked bacon remains a different preparation state."
+  },
+  "cod_slice": {
+    "target": "cnk:cod_fillets",
+    "reason": "Reuse the existing raw cod preparation; cooked slices remain distinct."
+  },
+  "salmon_slice": {
+    "target": "cnk:salmon_fillets",
+    "reason": "Reuse the existing raw salmon preparation; cooked slices remain distinct."
+  },
+  "mutton_chops": {
+    "target": "cnk:mutton_cutlets",
+    "reason": "Reuse the existing raw mutton preparation; cooked chops remain distinct."
+  },
+  "hot_cocoa": {
+    "target": "cnk:hot_chocolate",
+    "reason": "Keep one hot chocolate drink and review the unique consumption effect separately."
+  },
+  "fried_rice": {
+    "target": "cnk:egg_fried_rice",
+    "reason": "Keep the existing rice, egg, and vegetable dish."
+  },
+  "mushroom_rice": {
+    "target": "cnk:mushroom_risotto",
+    "reason": "Keep one mushroom and rice dish."
+  },
+  "mixed_salad": {
+    "target": "cnk:spring_salad",
+    "reason": "Use the existing leafy salad and retain its established preparation."
+  },
+  "bacon_sandwich": {
+    "target": "cnk:blt",
+    "reason": "Use the existing bacon, lettuce, and tomato sandwich."
+  },
+  "barbecue_stick": {
+    "target": "cnk:kebab",
+    "reason": "Use the existing skewered meat and vegetable dish."
+  },
+  "beef_stew": {
+    "target": "cnk:stew",
+    "reason": "The existing meat and vegetable stew covers this recipe family."
+  },
+  "salmon_roll": {
+    "target": "cnk:sushi",
+    "reason": "The existing sushi recipe accepts fish, rice, and kelp."
+  },
+  "cod_roll": {
+    "target": "cnk:sushi",
+    "reason": "Use the same canonical sushi rather than separate cod and salmon identities."
+  },
+  "sweet_berry_cheesecake": {
+    "target": "cnk:cheesecake",
+    "reason": "Keep the existing cheesecake; preserve portion mechanics as a separate feature."
+  },
+  "honey_glazed_ham": {
+    "target": "cnk:honey-glazed_ham",
+    "reason": "Reuse the existing dish despite the punctuation difference in its identifier."
+  },
+  "honey_glazed_ham_block": {
+    "target": "cnk:honey-glazed_ham",
+    "reason": "Extend the canonical dish with feast serving behavior; do not create a second ham item."
+  },
+  "shepherds_pie_block": {
+    "target": "cnk:shepherds_pie",
+    "reason": "Extend the existing shepherd's pie with feast behavior rather than a duplicate pie."
+  },
+  "stuffed_pumpkin_block": {
+    "target": "cnk:stuffed_pumpkin",
+    "reason": "Extend the existing stuffed pumpkin with feast behavior rather than a duplicate dish."
+  },
+  "skillet": {
+    "target": "cnk:pan",
+    "reason": "Add missing skillet behavior to the existing pan rather than creating a second pan."
+  },
+  "bone_broth": {
+    "target": "cnk:stock",
+    "reason": "Use the existing edible cooking stock as the canonical broth."
+  },
+  "roast_chicken": {
+    "target": "cnk:roast_dinner",
+    "reason": "Use the existing chicken roast dinner and its established preparation."
+  },
+  "roast_chicken_block": {
+    "target": "cnk:roast_dinner",
+    "reason": "Extend the canonical roast dinner with feast placement/servings when that system is ported."
+  },
+  "bacon_and_eggs": {
+    "target": "cnk:classic_breakfast",
+    "reason": "Use the existing pork-and-egg breakfast rather than introducing another identity for this meal."
+  },
+  "mutton_wrap": {
+    "target": "cnk:gyro",
+    "reason": "Use the existing meat-filled bread wrap; keep the base identity and preparation."
+  },
+  "flint_knife": {
+    "target": "cnk:stone_knife",
+    "reason": "Both provide the basic pre-iron mineral knife tier. Reuse the existing CNK Stone Knife and its stats/repair material; preserve FD flint-and-stick crafting as an alternative route."
+  },
+  "fried_egg": {
+    "target": "cnk:fried_egg",
+    "reason": "Actual CNK native recipe files define Fried Egg on a baked-potato carrier. Reuse that item across all recipes; remove the earlier duplicate caused by overlooking native recipe outputs."
+  }
+}

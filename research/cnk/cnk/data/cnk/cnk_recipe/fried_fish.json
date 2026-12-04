@@ -1,0 +1,14 @@
+{
+    "id": "fried_fish",
+    "name": "Fried Fish",
+    "ingredients": [
+        "cnk:any_fish",
+        "cnk:cooking_oil",
+        "minecraft:wheat"
+    ],
+    "nutrition": 8,
+    "saturation": 10.4,
+    "category": "light",
+    "tool": "cooking_pot",
+    "plateable": true
+}

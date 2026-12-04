@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "results": [
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_DYNAMIC cnk:music_disc_dinner Can't access registry minecraft:jukebox_song missed input: {\"minecraft:jukebox_playable\":\"cnk:dinner\"}",
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_DYNAMIC cnk:music_disc_greetings Can't access registry minecraft:jukebox_song missed input: {\"minecraft:jukebox_playable\":\"cnk:greetings\"}",
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_DYNAMIC cnk:music_disc_meal Can't access registry minecraft:jukebox_song missed input: {\"minecraft:jukebox_playable\":\"cnk:meal\"}",
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_DYNAMIC cnk:music_disc_saute Can't access registry minecraft:jukebox_song missed input: {\"minecraft:jukebox_playable\":\"cnk:saute\"}",
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_DYNAMIC cnk:rotten_tomato Can't access registry minecraft:enchantment missed input: {\"cnk:technical/rotten_tomato\":1} missed input: {\"minecraft:enchantments\":{\"cnk:technical/rotten_tomato\":1}}",
+    "[07:15:24] [main/INFO]: [STDOUT]: FF_CODEC_RESULT passed=274 dynamic_registry_required=5 failed=0"
+  ],
+  "scope": "Actual target JSON DataComponentPatch codec; full ItemStack construction requires loaded data-bound item defaults. Custom dynamic jukebox songs require a loaded datapack/server and are reported separately."
+}

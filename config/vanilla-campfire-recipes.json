@@ -1,0 +1,132 @@
+{
+  "minecraft": "26.3",
+  "source": "Official Minecraft 26.3 server JAR",
+  "recipes": [
+    {
+      "id": "minecraft:baked_potato_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:potato",
+        "result": {
+          "id": "minecraft:baked_potato"
+        }
+      },
+      "sha256": "0bbc8ad10017abdee10ffa06acd45925de50930484783abb2293529c08d5cb08"
+    },
+    {
+      "id": "minecraft:cooked_beef_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:beef",
+        "result": {
+          "id": "minecraft:cooked_beef"
+        }
+      },
+      "sha256": "601ed0bcaa74acf63d69db8ec50c660908cb436436057f2095a76f0f307774c3"
+    },
+    {
+      "id": "minecraft:cooked_chicken_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:chicken",
+        "result": {
+          "id": "minecraft:cooked_chicken"
+        }
+      },
+      "sha256": "988d0db4d6381064c8ee3423f0c3cd0c98be58c76e383aab3c670cdfba2aade1"
+    },
+    {
+      "id": "minecraft:cooked_cod_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:cod",
+        "result": {
+          "id": "minecraft:cooked_cod"
+        }
+      },
+      "sha256": "b2ee7880886ed79b535fb52f56401d74033bd7a45fba355db5287999b12f5696"
+    },
+    {
+      "id": "minecraft:cooked_mutton_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:mutton",
+        "result": {
+          "id": "minecraft:cooked_mutton"
+        }
+      },
+      "sha256": "8031d14b7359c20aa7ea57148f26d93f2c01e7c1ef726b975d22a58c31b38023"
+    },
+    {
+      "id": "minecraft:cooked_porkchop_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:porkchop",
+        "result": {
+          "id": "minecraft:cooked_porkchop"
+        }
+      },
+      "sha256": "62c6363e55710d4b19977648f228580b74b44cca436bea4cad86c31d2e8bb2ec"
+    },
+    {
+      "id": "minecraft:cooked_rabbit_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:rabbit",
+        "result": {
+          "id": "minecraft:cooked_rabbit"
+        }
+      },
+      "sha256": "e2b9c3093cd5a2df87a17421ef24e6f80fdf959de6b437dd30fa5c5292dbc9d1"
+    },
+    {
+      "id": "minecraft:cooked_salmon_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.35,
+        "ingredient": "minecraft:salmon",
+        "result": {
+          "id": "minecraft:cooked_salmon"
+        }
+      },
+      "sha256": "5beb7479032ff4edd371d6c759e7fc17aca5801688cb32e74f8b2bd19a6ddd9e"
+    },
+    {
+      "id": "minecraft:dried_kelp_from_campfire_cooking",
+      "recipe": {
+        "type": "minecraft:campfire_cooking",
+        "category": "food",
+        "cookingtime": 600,
+        "experience": 0.1,
+        "ingredient": "minecraft:kelp",
+        "result": {
+          "id": "minecraft:dried_kelp"
+        }
+      },
+      "sha256": "4e410f01f94cc4544722b398c86efe7931a6c3b9f114702876519e2bcc112fd4"
+    }
+  ]
+}

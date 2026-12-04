@@ -1,0 +1,74 @@
+[
+  {
+    "name": "furnace_front",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEXFxcWw\nsLCoqKidnZ2RkZGFhYV3d3doaGhdW1tQTk48OzshISERERGSYbg8AAAAdElE\nQVR42gXBwQHCMAwEMJ1jHt1/XGgOKQ9SQqPWVWkqTSeT9Lpp773NtW2zAf2K\nVZ8B8vklEzO0LXPZwoUOuvF+FcTcXbLJTdo06hEAzLNGmoO3abLS2RP0/V1d\nyeeAbN7XGIe25bwxuaOF1mnWOVdBuvEHfptGY6k/wX4AAAAASUVORK5CYII=\n",
+    "encoding": "base64",
+    "sha": "db854a715a9ab076946d274b30c2fb70a561c2da",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/furnace_front.png",
+    "display_title": "furnace_front.png"
+  },
+  {
+    "name": "furnace_side",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEVQTk5d\nW1t3d3doaGiFhYWRkZGdnZ2oqKjFxcWwsLB/f388OzssRTY3AAAAe0lEQVR4\n2gXBQW7DMBAEMI6UFEX0/6f6UDjeKQkOzjnOIbI0mdCYLrr2tEmTROyQ7+qu\nxncjhojhs4623Tt9rHnEXp5EWtXuc8dqzGyJz0tGRvoqkyt+UwD6Fz+xZoFn\nP++cWwCYe6m2Csq63lVVnfYttkpBeALn4uDCP1TkRnZGCC1gAAAAAElFTkSu\nQmCC\n",
+    "encoding": "base64",
+    "sha": "3e5765113aa9585199f25effa8dce51e941a1c0a",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/furnace_side.png",
+    "display_title": "furnace_side.png"
+  },
+  {
+    "name": "furnace_top",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEVQTk6R\nkZGFhYV3d3doaGhdW1s8OztCEpz6AAAAdklEQVR42k2PuQ0DARACh2/7L9ny\nnQNHiE8CAA64O+4AttXO2rgDFimZ5doBKkuLJDcBYjlrJC09rmvntPHGwaxa\nkje7cJFc6VVznL4Yv9yAJLl1Yxsgj/OoW49bnOrNKXDeuify60Rb1iS/6Uvj\nsHZN+b9/AB9cpQKIH34ARQAAAABJRU5ErkJggg==\n",
+    "encoding": "base64",
+    "sha": "2914ab7966c9db9cb0f7c89fe778c6f66d631d09",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/furnace_top.png",
+    "display_title": "furnace_top.png"
+  },
+  {
+    "name": "smoker_front",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEVnUCzF\nxcWrrKuIh4h/f3+WdEF0dHRoaGh+YjdZWFhQTk5JSEhRPSQ8Ozs6Lx41KyQn\nJycjGxUZGRk//bIKAAAAgklEQVR42k2O0Q6DMAwDXbIUd3hNw/9/7KCAxOl0\nUp4cOH4v3EF1gIRIoQvwWXXNQnBv60NtBMCtlLGfjHV1h9BK2S+sgiBaWa57\nWBVA38pnXFSDIJlVW2w5MJtbmaE4k5lO0JMIRhxFztnepa7Z+1M+HiGcAd1K\nIMCMeEwI6t8X6n/R7gl2Ym84ewAAAABJRU5ErkJggg==\n",
+    "encoding": "base64",
+    "sha": "50dcaadecb8bd99810b4cfa646d1712b9d631911",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/smoker_front.png",
+    "display_title": "smoker_front.png"
+  },
+  {
+    "name": "smoker_side",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEVnUCyR\nkZGFhYWWdEF3d3doaGh+YjddW1tQTk5RPSQ8Ozs6Lx4pVnRMAAAAgUlEQVR4\n2k2OMQLEQAgCWQVdzv//95JNioxAQYNI/D5kojxAFVxljIE86fFJGJktqXXo\nAlCKaMaFqEwYDLYYd00UClIHJUY3DVRScdN9GYZNio/JZ2vseXKyUDmFV5gz\nO/Ar+3y61+rr1tLaVcjaEavFFaGNAu6CTcWK3jA8+4PnD9mBBWBoRVSQAAAA\nAElFTkSuQmCC\n",
+    "encoding": "base64",
+    "sha": "eb538d9423ae30fb4bcd002c712bdae685c1edd1",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/smoker_side.png",
+    "display_title": "smoker_side.png"
+  },
+  {
+    "name": "smoker_top",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEVQTk48\nOzsnJycZGRlnUCxUPx5dW1toaGh3d3eFhYWLYXFPAAAAdUlEQVR42k2PWwrD\nUBBCj7eTUfe/4YZAac6niA9mQIAkpBnmYt1mnZRrgDiJnaQFcNxu2sYJEBed\nG7GxkG2dB2URrHvO5+ac2qDsS4hQ344CLyEGiPsPtdAmv1pvQPH62dXUBYj3\neZLYwFw4DWuvuYbXfcHMF1jgBFvPCvGFAAAAAElFTkSuQmCC\n",
+    "encoding": "base64",
+    "sha": "589f1d0ecf770419aa60fdfda76e5ccc6366944f",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/smoker_top.png",
+    "display_title": "smoker_top.png"
+  },
+  {
+    "name": "campfire_log",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAALVBMVEUAAADC\nnWK4lF+fhE2YeEmWdEGRcUJWY3h0WjZfSis6SF9MPSYsNUMfIykZGx6CWYDL\nAAAAAXRSTlMAQObYZgAAAHVJREFUeNqNjEkSAzEIA/EyGMuS///cmKkc4lt0\ngKarkLmH9+5xZi63mGvNGekTw7z3eI+0x9uR0d09TtaJ1VKq/aY8rdyiPe0S\nrbZbUFvg4BYPchsoEII4EmUElEiQAGkYufWqIdBAJFIQCOaLvn2DkP4o/QBa\nfQe4ddsvcQAAAABJRU5ErkJggg==\n",
+    "encoding": "base64",
+    "sha": "bfaad2abdc81d32121faf6de8ec50bfedee0fb97",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/campfire_log.png",
+    "display_title": "campfire_log.png"
+  },
+  {
+    "name": "campfire_log_lit",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAABACAMAAAAkowekAAAAPFBMVEWRcUL5\n66vvzVbfohuYeEnJbANWY3iXTS10WjZfSis6SF9MPSYsNUMsND4mLDU4JBQi\nJy4fIykZGx4TFBa8NaszAAABhUlEQVR42rXTwZKkIBAEUMyctJwSgcL//9e1\nuu0IZ0+7hzkoZUAS+KIopWzl66ts1zuH6/N737+/s3iVW7kmtjnLFs22XFD2\nfdtCDDQd2ve9lDL6aK2RGmBGNcM0hiJGaG6lkOOwNmz0Q62XskdEiK0NnZqn\nSo0Z3VeRtJh1Fq9hIiisbuFRqlvOY6GoXmvxtQvEAkGre70ibvKVgiirGYnu\nEihz6/Ha1KuHR12zzBUeWVav1a+n/I+HHh5EsPHg7WHpAXAAGeUMcQymB9MD\nGIfa0LCDzW4P4vLgyXkyPXr+LwWzt0c3gkgP2evo8lVYQBHq6WECiUVMs5qR\n9IAIyfrHA6L42x5CqOHA7aH0oDSMGcUMYQykB9KDGAfTQ9eg2wO6PHBinvj0\nB0To9ohuAqHV1d9H95VaFoKymh5VJJBCq/cf/YFPf0w3g6jf9qDCHh5MDxOH\n7O4P6ukhGwfa4A8P2u3xuC+CrP/tYfHwACj1t4cJXJbHfblNRenjkbvIvMe/\nePwBYdojR0QuCasAAAAASUVORK5CYII=\n",
+    "encoding": "base64",
+    "sha": "d0e21d934c1dfef35548cc960843d39b1eadf951",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/campfire_log_lit.png",
+    "display_title": "campfire_log_lit.png"
+  },
+  {
+    "name": "campfire_fire",
+    "content": "iVBORw0KGgoAAAANSUhEUgAAABAAAACACAMAAAA1SxkQAAAAGFBMVEUAAAD+\n/vv566vvzVbpvTnfohvJbAOxPwBr6S3vAAAAAXRSTlMAQObYZgAAAflJREFU\neNp9lVuO5DgMBG1GPu5/493pGpckD9D8y4QkmgGSvn4ica49ak7HwGG0xodO\n7HQZsa3tSMxY27OOZkB9DkjRAM8r1gjQY1QMjJw8ORAzuE/SiplB/TowwzpS\nM3PfoORv1uH+PwZlffzVF4/mNBL3xaPXicyts2lhe3OiwbOYNQyGdOUAia/W\nSOB0VQsD2aADzHRBZwZGu571SARzM5Au/eJRXe8oLyMvZqUnszhNdy3H7dKM\nTLqgC7QXJwB7MY8Z0F6/gNGja7EbiYDtioAZ9KQNH0B6ToiZHxxo//jr3+gp\n+jJyHeXX47ibFt6rFbAnbYBhA5QIgbMlkUDK0iDNMTAIeq1ykb48ImYGeG5I\nzAfQdfBg1Ov36Esl2XUS52wHp69O7nXwGI75EaCcjmR9nR9N08VjOBEywAZs\nYPC6YYYZOYvofNrhm/MzL9BfYaSHkfrk4dhZMuatee9X1Kv7vEjpVn0kSc2q\ntiPcPasg3fXM2+CgbgbkHel9j9Sv5v4T8u8NkryUN6ONk14nj7aHkV7b6jck\nTTegOO2eRPYBPYPPR0dK9xugdafKuXFizdwbj09/3NsMos867W/lO4eR2O8/\ncg6d4F7ZHTtXl3ZPhInB7f7K4OW0V0fyQkgktBVnCRahRuJZjdt84GV85mVf\nSbN+L/8BcdMRnIl34rQAAAAASUVORK5CYII=\n",
+    "encoding": "base64",
+    "sha": "53b7cd7cbd957a072274c468b93adb1adeeb0dad",
+    "display_url": "https://github.com/InventivetalentDev/minecraft-assets/blob/da144c1099f419fcd799dbe34c89ec2bbe84ff3b/assets/minecraft/textures/block/campfire_fire.png",
+    "display_title": "campfire_fire.png"
+  }
+]

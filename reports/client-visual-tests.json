@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "client_version": "26.3",
+  "resource_pack_content_sha256": "9c885c8694beba18e664003d03fde31982bc3190020b05f6381e7a107bd63d16",
+  "missing_texture_or_model_warnings": 0,
+  "checks": [
+    "Unknown and discovered seed page with all fourteen identities",
+    "Ghost pepper crop and seed",
+    "Mason Jar, Nut Mash jar and bottle",
+    "Veggies food and feast inventory sprites",
+    "Final resource pack reloaded with repaired source lasagna seam aliases; zero missing asset warnings"
+  ],
+  "screenshots": {
+    "client-seed-page-unknown.png": "91693e50b3722a02482c870a74dc9ca5a58ba197ff6dab5e667b5e1fcd97f653",
+    "client-seed-page-discovered.png": "ca3748dd79c5e539d59580f36061658b75ccb15f7c4a32e0898d0a8cfa6582a3",
+    "client-vintage-textures.png": "81364dc948a7034e725e770ee0c50b2ac94ca506aacc35edc8fec255f6662a97",
+    "client-inventory-textures.png": "61f7bb2d7b6a30169990f5ac639b794a616ce83c56d387213568239354dfee29"
+  },
+  "limitations": [
+    "No multiplayer or long-session soak acceptance. Visual probe uses final resource pack; recipe tag changes validated separately."
+  ],
+  "client_log_sha256": "1790a9daa48a9e01299b3a876e2f96203046a333af3fa9c4717adf84c95387b1"
+}

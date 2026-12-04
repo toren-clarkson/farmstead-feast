@@ -1,0 +1,14 @@
+{
+    "id": "honey_bun",
+    "name": "Honey Bun",
+    "ingredients": [
+        "cnk:dough",
+        "minecraft:honey_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 10,
+    "saturation": 3.0,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/honey_bun"
+}

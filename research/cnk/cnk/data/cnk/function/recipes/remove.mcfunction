@@ -1,0 +1,1 @@
+$execute at @s run item modify block ~ ~ ~ container.$(slot) {"type":"minecraft:set_count","count":-1,"add":true}

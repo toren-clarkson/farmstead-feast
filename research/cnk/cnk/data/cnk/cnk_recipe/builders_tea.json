@@ -1,0 +1,14 @@
+{
+    "id": "builders_tea",
+    "name": "Builders Tea",
+    "ingredients": [
+        "cnk:tea",
+        "cnk:milk_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 2,
+    "saturation": 1,
+    "category": "snacks",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/builders_tea"
+}

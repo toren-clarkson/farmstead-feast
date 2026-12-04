@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "farmersdelight:salvaging/acacia_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:acacia_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:acacia_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/acacia_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:acacia_door"
+            },
+            {
+              "item": "minecraft:acacia_trapdoor"
+            },
+            {
+              "item": "minecraft:acacia_sign"
+            },
+            {
+              "item": "minecraft:acacia_hanging_sign"
+            },
+            {
+              "item": "minecraft:acacia_fence"
+            },
+            {
+              "item": "minecraft:acacia_fence_gate"
+            },
+            {
+              "item": "minecraft:acacia_pressure_plate"
+            },
+            {
+              "item": "minecraft:acacia_button"
+            },
+            {
+              "item": "minecraft:acacia_boat"
+            },
+            {
+              "item": "farmersdelight:acacia_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:acacia_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/amethyst_block",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:amethyst_block"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 4,
+            "id": "minecraft:amethyst_shard"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/bamboo_chest_raft",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:bamboo_chest_raft"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:bamboo_raft"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/bamboo_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:bamboo_door"
+            },
+            {
+              "item": "minecraft:bamboo_trapdoor"
+            },
+            {
+              "item": "minecraft:bamboo_sign"
+            },
+            {
+              "item": "minecraft:bamboo_hanging_sign"
+            },
+            {
+              "item": "minecraft:bamboo_fence"
+            },
+            {
+              "item": "minecraft:bamboo_fence_gate"
+            },
+            {
+              "item": "minecraft:bamboo_pressure_plate"
+            },
+            {
+              "item": "minecraft:bamboo_button"
+            },
+            {
+              "item": "minecraft:bamboo_raft"
+            },
+            {
+              "item": "farmersdelight:bamboo_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:bamboo_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/birch_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:birch_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:birch_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/birch_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:birch_door"
+            },
+            {
+              "item": "minecraft:birch_trapdoor"
+            },
+            {
+              "item": "minecraft:birch_sign"
+            },
+            {
+              "item": "minecraft:birch_hanging_sign"
+            },
+            {
+              "item": "minecraft:birch_fence"
+            },
+            {
+              "item": "minecraft:birch_fence_gate"
+            },
+            {
+              "item": "minecraft:birch_pressure_plate"
+            },
+            {
+              "item": "minecraft:birch_button"
+            },
+            {
+              "item": "minecraft:birch_boat"
+            },
+            {
+              "item": "farmersdelight:birch_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:birch_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/bricks",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:bricks"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 4,
+            "id": "minecraft:brick"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/cherry_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:cherry_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:cherry_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/cherry_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:cherry_door"
+            },
+            {
+              "item": "minecraft:cherry_trapdoor"
+            },
+            {
+              "item": "minecraft:cherry_sign"
+            },
+            {
+              "item": "minecraft:cherry_hanging_sign"
+            },
+            {
+              "item": "minecraft:cherry_fence"
+            },
+            {
+              "item": "minecraft:cherry_fence_gate"
+            },
+            {
+              "item": "minecraft:cherry_pressure_plate"
+            },
+            {
+              "item": "minecraft:cherry_button"
+            },
+            {
+              "item": "minecraft:cherry_boat"
+            },
+            {
+              "item": "farmersdelight:cherry_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:cherry_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/chest_minecart",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:chest_minecart"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:minecart"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "sound": {
+        "sound_id": "minecraft:block.metal.break"
+      },
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/crimson_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:crimson_door"
+            },
+            {
+              "item": "minecraft:crimson_trapdoor"
+            },
+            {
+              "item": "minecraft:crimson_sign"
+            },
+            {
+              "item": "minecraft:crimson_hanging_sign"
+            },
+            {
+              "item": "minecraft:crimson_fence"
+            },
+            {
+              "item": "minecraft:crimson_fence_gate"
+            },
+            {
+              "item": "minecraft:crimson_pressure_plate"
+            },
+            {
+              "item": "minecraft:crimson_button"
+            },
+            {
+              "item": "farmersdelight:crimson_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:crimson_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/dark_oak_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:dark_oak_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:dark_oak_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/dark_oak_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:dark_oak_door"
+            },
+            {
+              "item": "minecraft:dark_oak_trapdoor"
+            },
+            {
+              "item": "minecraft:dark_oak_sign"
+            },
+            {
+              "item": "minecraft:dark_oak_hanging_sign"
+            },
+            {
+              "item": "minecraft:dark_oak_fence"
+            },
+            {
+              "item": "minecraft:dark_oak_fence_gate"
+            },
+            {
+              "item": "minecraft:dark_oak_pressure_plate"
+            },
+            {
+              "item": "minecraft:dark_oak_button"
+            },
+            {
+              "item": "minecraft:dark_oak_boat"
+            },
+            {
+              "item": "farmersdelight:dark_oak_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:dark_oak_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/deepslate",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:deepslate"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:cobbled_deepslate"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/furnace_minecart",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:furnace_minecart"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:minecart"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:furnace"
+          }
+        }
+      ],
+      "sound": {
+        "sound_id": "minecraft:block.metal.break"
+      },
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/hopper_minecart",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:hopper_minecart"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:minecart"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:hopper"
+          }
+        }
+      ],
+      "sound": {
+        "sound_id": "minecraft:block.metal.break"
+      },
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/jungle_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:jungle_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:jungle_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/jungle_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:jungle_door"
+            },
+            {
+              "item": "minecraft:jungle_trapdoor"
+            },
+            {
+              "item": "minecraft:jungle_sign"
+            },
+            {
+              "item": "minecraft:jungle_hanging_sign"
+            },
+            {
+              "item": "minecraft:jungle_fence"
+            },
+            {
+              "item": "minecraft:jungle_fence_gate"
+            },
+            {
+              "item": "minecraft:jungle_pressure_plate"
+            },
+            {
+              "item": "minecraft:jungle_button"
+            },
+            {
+              "item": "minecraft:jungle_boat"
+            },
+            {
+              "item": "farmersdelight:jungle_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:jungle_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/leather_armor",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:leather_helmet"
+            },
+            {
+              "item": "minecraft:leather_chestplate"
+            },
+            {
+              "item": "minecraft:leather_leggings"
+            },
+            {
+              "item": "minecraft:leather_boots"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:leather"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "shears_dig"
+        },
+        {
+          "tag": "c:tools/shear"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/leather_horse_armor",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:leather_horse_armor"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 2,
+            "id": "minecraft:leather"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "shears_dig"
+        },
+        {
+          "tag": "c:tools/shear"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/mangrove_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:mangrove_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:mangrove_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/mangrove_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:mangrove_door"
+            },
+            {
+              "item": "minecraft:mangrove_trapdoor"
+            },
+            {
+              "item": "minecraft:mangrove_sign"
+            },
+            {
+              "item": "minecraft:mangrove_hanging_sign"
+            },
+            {
+              "item": "minecraft:mangrove_fence"
+            },
+            {
+              "item": "minecraft:mangrove_fence_gate"
+            },
+            {
+              "item": "minecraft:mangrove_pressure_plate"
+            },
+            {
+              "item": "minecraft:mangrove_button"
+            },
+            {
+              "item": "minecraft:mangrove_boat"
+            },
+            {
+              "item": "farmersdelight:mangrove_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:mangrove_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/nether_bricks",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:nether_bricks"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 4,
+            "id": "minecraft:nether_brick"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/oak_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:oak_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:oak_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/oak_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:oak_door"
+            },
+            {
+              "item": "minecraft:oak_trapdoor"
+            },
+            {
+              "item": "minecraft:oak_sign"
+            },
+            {
+              "item": "minecraft:oak_hanging_sign"
+            },
+            {
+              "item": "minecraft:oak_fence"
+            },
+            {
+              "item": "minecraft:oak_fence_gate"
+            },
+            {
+              "item": "minecraft:oak_pressure_plate"
+            },
+            {
+              "item": "minecraft:oak_button"
+            },
+            {
+              "item": "minecraft:oak_boat"
+            },
+            {
+              "item": "farmersdelight:oak_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:oak_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/quartz_block",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:quartz_block"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 4,
+            "id": "minecraft:quartz"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/saddle",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:saddle"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 2,
+            "id": "minecraft:leather"
+          }
+        },
+        {
+          "chance": 0.5,
+          "item": {
+            "count": 2,
+            "id": "minecraft:iron_nugget"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "shears_dig"
+        },
+        {
+          "tag": "c:tools/shear"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/spruce_chest_boat",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:spruce_chest_boat"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:spruce_boat"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:chest"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/spruce_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:spruce_door"
+            },
+            {
+              "item": "minecraft:spruce_trapdoor"
+            },
+            {
+              "item": "minecraft:spruce_sign"
+            },
+            {
+              "item": "minecraft:spruce_hanging_sign"
+            },
+            {
+              "item": "minecraft:spruce_fence"
+            },
+            {
+              "item": "minecraft:spruce_fence_gate"
+            },
+            {
+              "item": "minecraft:spruce_pressure_plate"
+            },
+            {
+              "item": "minecraft:spruce_button"
+            },
+            {
+              "item": "minecraft:spruce_boat"
+            },
+            {
+              "item": "farmersdelight:spruce_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:spruce_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/stone",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:stone"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:cobblestone"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "pickaxe_dig"
+        },
+        {
+          "tag": "minecraft:pickaxes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/tnt_minecart",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "item": "minecraft:tnt_minecart"
+        }
+      ],
+      "result": [
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:minecart"
+          }
+        },
+        {
+          "item": {
+            "count": 1,
+            "id": "minecraft:tnt"
+          }
+        }
+      ],
+      "sound": {
+        "sound_id": "minecraft:block.metal.break"
+      },
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "hoe_dig"
+        },
+        {
+          "tag": "minecraft:hoes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "farmersdelight:salvaging/warped_furniture",
+    "source": {
+      "type": "farmersdelight:cutting",
+      "ingredients": [
+        {
+          "type": "neoforge:compound",
+          "children": [
+            {
+              "item": "minecraft:warped_door"
+            },
+            {
+              "item": "minecraft:warped_trapdoor"
+            },
+            {
+              "item": "minecraft:warped_sign"
+            },
+            {
+              "item": "minecraft:warped_hanging_sign"
+            },
+            {
+              "item": "minecraft:warped_fence"
+            },
+            {
+              "item": "minecraft:warped_fence_gate"
+            },
+            {
+              "item": "minecraft:warped_pressure_plate"
+            },
+            {
+              "item": "minecraft:warped_button"
+            },
+            {
+              "item": "farmersdelight:warped_cabinet"
+            }
+          ]
+        }
+      ],
+      "result": [
+        {
+          "chance": 0.75,
+          "item": {
+            "count": 1,
+            "id": "minecraft:warped_planks"
+          }
+        }
+      ],
+      "tool": [
+        {
+          "type": "farmersdelight:item_ability",
+          "action": "axe_dig"
+        },
+        {
+          "tag": "minecraft:axes"
+        }
+      ]
+    }
+  }
+]

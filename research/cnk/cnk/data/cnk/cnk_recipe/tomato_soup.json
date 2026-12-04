@@ -1,0 +1,13 @@
+{
+    "id": "tomato_soup",
+    "name": "Tomato Soup",
+    "ingredients": [
+        "cnk:milk_bottle",
+        "cnk:tomato"
+    ],
+    "nutrition": 6,
+    "saturation": 7.2,
+    "category": "light",
+    "tool": "cooking_pot",
+    "plateable": true
+}

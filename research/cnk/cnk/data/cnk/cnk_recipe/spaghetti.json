@@ -1,0 +1,13 @@
+{
+    "id": "spaghetti",
+    "name": "Spaghetti",
+    "ingredients": [
+        "cnk:noodles",
+        "cnk:tomato"
+    ],
+    "nutrition": 7,
+    "saturation": 9.1,
+    "category": "hearty",
+    "tool": "cooking_pot",
+    "plateable": true
+}

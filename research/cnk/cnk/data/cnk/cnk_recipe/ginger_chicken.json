@@ -1,0 +1,15 @@
+{
+    "id": "ginger_chicken",
+    "name": "Ginger Chicken",
+    "ingredients": [
+        "cnk:ginger",
+        "cnk:chicken_cutlets",
+        "cnk:rice",
+        "cnk:chili_pepper",
+        "minecraft:honey_bottle"
+    ],
+    "nutrition": 11,
+    "saturation": 14.3,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

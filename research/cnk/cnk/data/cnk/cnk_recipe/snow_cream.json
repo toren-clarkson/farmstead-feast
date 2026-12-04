@@ -1,0 +1,13 @@
+{
+    "id": "snow_cream",
+    "name": "Snow Cream",
+    "ingredients": [
+        "minecraft:snowball",
+        "cnk:milk_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 5,
+    "saturation": 3.6,
+    "category": "desserts",
+    "tool": "mixing_bowl"
+}

@@ -1,0 +1,14 @@
+{
+    "id": "caramel_apple",
+    "name": "Caramel Apple",
+    "ingredients": [
+        "minecraft:apple",
+        "cnk:caramel",
+        "minecraft:stick"
+    ],
+    "nutrition": 11,
+    "saturation": 9.9,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

@@ -1,0 +1,336 @@
+{
+  "assets/minecraft/textures/block/acacia_log.png": [
+    {
+      "name": "acacia_wood",
+      "translation_key": "block.minecraft.acacia_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/allium.png": [
+    {
+      "name": "allium",
+      "translation_key": "block.minecraft.allium"
+    }
+  ],
+  "assets/minecraft/textures/block/azure_bluet.png": [
+    {
+      "name": "azure_bluet",
+      "translation_key": "block.minecraft.azure_bluet"
+    }
+  ],
+  "assets/minecraft/textures/block/birch_log.png": [
+    {
+      "name": "birch_log",
+      "translation_key": "block.minecraft.birch_log"
+    },
+    {
+      "name": "birch_wood",
+      "translation_key": "block.minecraft.birch_wood"
+    }
+  ],
+  "assets/minecraft/textures/item/black_dye.png": [
+    {
+      "name": "black_dye",
+      "translation_key": "item.minecraft.black_dye"
+    }
+  ],
+  "assets/minecraft/textures/block/blue_orchid.png": [
+    {
+      "name": "blue_orchid",
+      "translation_key": "block.minecraft.blue_orchid"
+    }
+  ],
+  "assets/minecraft/textures/block/cherry_log.png": [
+    {
+      "name": "cherry_log",
+      "translation_key": "block.minecraft.cherry_log"
+    },
+    {
+      "name": "cherry_wood",
+      "translation_key": "block.minecraft.cherry_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/clay.png": [
+    {
+      "name": "clay",
+      "translation_key": "block.minecraft.clay"
+    }
+  ],
+  "assets/minecraft/textures/item/clay_ball.png": [
+    {
+      "name": "clay_ball",
+      "translation_key": "item.minecraft.clay_ball"
+    }
+  ],
+  "assets/minecraft/textures/block/cornflower.png": [
+    {
+      "name": "cornflower",
+      "translation_key": "block.minecraft.cornflower"
+    }
+  ],
+  "assets/minecraft/textures/block/crimson_stem.png": [
+    {
+      "name": "crimson_hyphae",
+      "translation_key": "block.minecraft.crimson_hyphae"
+    },
+    {
+      "name": "crimson_stem",
+      "translation_key": "block.minecraft.crimson_stem"
+    }
+  ],
+  "assets/minecraft/textures/block/dandelion.png": [
+    {
+      "name": "dandelion",
+      "translation_key": "block.minecraft.dandelion"
+    }
+  ],
+  "assets/minecraft/textures/block/dark_oak_log.png": [
+    {
+      "name": "dark_oak_log",
+      "translation_key": "block.minecraft.dark_oak_log"
+    },
+    {
+      "name": "dark_oak_wood",
+      "translation_key": "block.minecraft.dark_oak_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/flint.png": [
+    {
+      "name": "flint",
+      "translation_key": "block.minecraft.flint"
+    }
+  ],
+  "assets/minecraft/textures/block/gravel.png": [
+    {
+      "name": "gravel",
+      "translation_key": "block.minecraft.gravel"
+    }
+  ],
+  "assets/minecraft/textures/block/jungle_log.png": [
+    {
+      "name": "jungle_log",
+      "translation_key": "block.minecraft.jungle_log"
+    },
+    {
+      "name": "jungle_wood",
+      "translation_key": "block.minecraft.jungle_wood"
+    }
+  ],
+  "assets/minecraft/textures/item/light_gray_dye.png": [
+    {
+      "name": "light_gray_dye",
+      "translation_key": "item.minecraft.light_gray_dye"
+    }
+  ],
+  "assets/minecraft/textures/block/lily_of_the_valley.png": [
+    {
+      "name": "lily_of_the_valley",
+      "translation_key": "block.minecraft.lily_of_the_valley"
+    }
+  ],
+  "assets/minecraft/textures/item/magenta_dye.png": [
+    {
+      "name": "magenta_dye",
+      "translation_key": "item.minecraft.magenta_dye"
+    }
+  ],
+  "assets/minecraft/textures/block/mangrove_log.png": [
+    {
+      "name": "mangrove_log",
+      "translation_key": "block.minecraft.mangrove_log"
+    },
+    {
+      "name": "mangrove_wood",
+      "translation_key": "block.minecraft.mangrove_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/melon.png": [
+    {
+      "name": "melon",
+      "translation_key": "block.minecraft.melon"
+    }
+  ],
+  "assets/minecraft/textures/block/oak_log.png": [
+    {
+      "name": "oak_log",
+      "translation_key": "block.minecraft.oak_log"
+    },
+    {
+      "name": "oak_wood",
+      "translation_key": "block.minecraft.oak_wood"
+    }
+  ],
+  "assets/minecraft/textures/item/orange_dye.png": [
+    {
+      "name": "orange_dye",
+      "translation_key": "item.minecraft.orange_dye"
+    }
+  ],
+  "assets/minecraft/textures/block/orange_tulip.png": [
+    {
+      "name": "orange_tulip",
+      "translation_key": "block.minecraft.orange_tulip"
+    }
+  ],
+  "assets/minecraft/textures/block/oxeye_daisy.png": [
+    {
+      "name": "oxeye_daisy",
+      "translation_key": "block.minecraft.oxeye_daisy"
+    }
+  ],
+  "assets/minecraft/textures/block/pink_tulip.png": [
+    {
+      "name": "pink_tulip",
+      "translation_key": "block.minecraft.pink_tulip"
+    }
+  ],
+  "assets/minecraft/textures/block/poppy.png": [
+    {
+      "name": "poppy",
+      "translation_key": "block.minecraft.poppy"
+    }
+  ],
+  "assets/minecraft/textures/block/red_tulip.png": [
+    {
+      "name": "red_tulip",
+      "translation_key": "block.minecraft.red_tulip"
+    }
+  ],
+  "assets/minecraft/textures/block/spruce_log.png": [
+    {
+      "name": "spruce_log",
+      "translation_key": "block.minecraft.spruce_log"
+    },
+    {
+      "name": "spruce_wood",
+      "translation_key": "block.minecraft.spruce_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_acacia_log.png": [
+    {
+      "name": "stripped_acacia_log",
+      "translation_key": "block.minecraft.stripped_acacia_log"
+    },
+    {
+      "name": "stripped_acacia_wood",
+      "translation_key": "block.minecraft.stripped_acacia_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_birch_log.png": [
+    {
+      "name": "stripped_birch_log",
+      "translation_key": "block.minecraft.stripped_birch_log"
+    },
+    {
+      "name": "stripped_birch_wood",
+      "translation_key": "block.minecraft.stripped_birch_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_cherry_log.png": [
+    {
+      "name": "stripped_cherry_log",
+      "translation_key": "block.minecraft.stripped_cherry_log"
+    },
+    {
+      "name": "stripped_cherry_wood",
+      "translation_key": "block.minecraft.stripped_cherry_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_crimson_stem.png": [
+    {
+      "name": "stripped_crimson_hyphae",
+      "translation_key": "block.minecraft.stripped_crimson_hyphae"
+    },
+    {
+      "name": "stripped_crimson_stem",
+      "translation_key": "block.minecraft.stripped_crimson_stem"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_dark_oak_log.png": [
+    {
+      "name": "stripped_dark_oak_log",
+      "translation_key": "block.minecraft.stripped_dark_oak_log"
+    },
+    {
+      "name": "stripped_dark_oak_wood",
+      "translation_key": "block.minecraft.stripped_dark_oak_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_jungle_log.png": [
+    {
+      "name": "stripped_jungle_log",
+      "translation_key": "block.minecraft.stripped_jungle_log"
+    },
+    {
+      "name": "stripped_jungle_wood",
+      "translation_key": "block.minecraft.stripped_jungle_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_mangrove_log.png": [
+    {
+      "name": "stripped_mangrove_log",
+      "translation_key": "block.minecraft.stripped_mangrove_log"
+    },
+    {
+      "name": "stripped_mangrove_wood",
+      "translation_key": "block.minecraft.stripped_mangrove_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_oak_log.png": [
+    {
+      "name": "stripped_oak_log",
+      "translation_key": "block.minecraft.stripped_oak_log"
+    },
+    {
+      "name": "stripped_oak_wood",
+      "translation_key": "block.minecraft.stripped_oak_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_spruce_log.png": [
+    {
+      "name": "stripped_spruce_log",
+      "translation_key": "block.minecraft.stripped_spruce_log"
+    },
+    {
+      "name": "stripped_spruce_wood",
+      "translation_key": "block.minecraft.stripped_spruce_wood"
+    }
+  ],
+  "assets/minecraft/textures/block/stripped_warped_stem.png": [
+    {
+      "name": "stripped_warped_hyphae",
+      "translation_key": "block.minecraft.stripped_warped_hyphae"
+    },
+    {
+      "name": "stripped_warped_stem",
+      "translation_key": "block.minecraft.stripped_warped_stem"
+    }
+  ],
+  "assets/minecraft/textures/block/torchflower.png": [
+    {
+      "name": "torchflower",
+      "translation_key": "block.minecraft.torchflower"
+    }
+  ],
+  "assets/minecraft/textures/block/warped_stem.png": [
+    {
+      "name": "warped_hyphae",
+      "translation_key": "block.minecraft.warped_hyphae"
+    },
+    {
+      "name": "warped_stem",
+      "translation_key": "block.minecraft.warped_stem"
+    }
+  ],
+  "assets/minecraft/textures/block/white_tulip.png": [
+    {
+      "name": "white_tulip",
+      "translation_key": "block.minecraft.white_tulip"
+    }
+  ],
+  "assets/minecraft/textures/block/wither_rose.png": [
+    {
+      "name": "wither_rose",
+      "translation_key": "block.minecraft.wither_rose"
+    }
+  ]
+}

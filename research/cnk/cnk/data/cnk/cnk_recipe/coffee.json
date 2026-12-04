@@ -1,0 +1,13 @@
+{
+    "id": "coffee",
+    "name": "Coffee",
+    "ingredients": [
+        "cnk:coffee_beans",
+        "minecraft:water"
+    ],
+    "nutrition": 2,
+    "saturation": 1,
+    "category": "snacks",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/coffee"
+}

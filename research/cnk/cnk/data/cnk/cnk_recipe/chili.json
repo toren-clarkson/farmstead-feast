@@ -1,0 +1,13 @@
+{
+    "id": "chili",
+    "name": "Chili",
+    "ingredients": [
+        "cnk:tomato",
+        "cnk:chili_pepper",
+        "cnk:beef_cutlets"
+    ],
+    "nutrition": 7,
+    "saturation": 8.4,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

@@ -1,0 +1,198 @@
+{
+  "repository": "InventivetalentDev/minecraft-assets",
+  "ref": "da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+  "icons": [
+    {
+      "name": "bowl",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAaklEQVQ4y2NgGAW0Afba3P+xYaI1Blty/i/054djEB+E8RoE0+hswA3HMI3I4iC2vCjTf6wGWKmzgTGyIcgYJo/TAJhzYQrRMcw1WA0AAQNFVL+jY7yaYQCkAISRAxKmkaBmbAaRrHHoAQAnaW6jfE4B3QAAAABJRU5ErkJggg==",
+      "sha": "826be5a46631d81f42af277967a4f19c38fe9b34"
+    },
+    {
+      "name": "ink_sac",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcElEQVQ4jWNgGDnA1CTwPwyTpXliRvz/vT2NYJoiQ7wcvEg3AKQBpNHKygWMiTIA2c/JycX/K1ML4YZISBvhNgBdEwyHhaWADSCoGaQRl2aiDAA5EaQBhGGGEaUZ2RCQQmSDQHyiNCMDmCaSNQ49AAAG5XX3ewANhQAAAABJRU5ErkJggg==",
+      "sha": "dcabb0ab7b12ce7a7958e2576730df4d28ac8275"
+    },
+    {
+      "name": "cake",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAD//f7/+OL15sbVyKzwc1rHYSS4XSevWCPoNTWnUyCXSRrTIS2NQySwITJvMhg9HQvvivntAAAAAXRSTlMAQObYZgAAAHZJREFUeNptj0ESxCAIBIVhNRJd8//XZsBUTmkPVLfFgfKJPbwKTbCTQeQvYwiBhVN1/PrgjGIqomJ9GEdXy40e6xo/iKAqSaczLGgCGn2VdWKH7VdZ07Fd4TPC2ZrDm09MdwaW2uIdh/uks6xWKxOVnlwPn5ff7TkEkIU9dpsAAAAASUVORK5CYII=",
+      "sha": "7b552a695ac7830624ecfdd5492a3164c439998b"
+    },
+    {
+      "name": "cooked_chicken",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAADuyqzmvqTeqoPenXvSjmLNfUqsXTGLRCBaLBCUOqCOAAAAAXRSTlMAQObYZgAAAGFJREFUeNpjQAIcHQ0QRptrBoRVkl5WAZYJK3NSnQBmhCipZIIYbU5KLmFAoVZ3JxVXMCPCvSM0HcTIaFFpA6lpa29SqagEMiwqUtw6QdolO1wygDQQTO6YCbFLciYDMgAAbfQbCHdca14AAAAASUVORK5CYII=",
+      "sha": "95c9845f0ad521726dbb86938227101c6a720372"
+    },
+    {
+      "name": "cooked_cod",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAADi5cbWxa3PuIzGonGui2exiVOYbU5rRCsAAAAj+0ljAAAAAXRSTlMAQObYZgAAAEtJREFUeNpjQAWsATCGKoyhAhEKDXUtANNCquEgBqtQoChYIkhUSZ0BIiBkDtGqpAxWWl4CEWCodDcuADNK3MohppZlQI3n6EB1AADztQueAdNTxAAAAABJRU5ErkJggg==",
+      "sha": "32ee7666c5ce3d1be2401de441c3cdc1a623eb31"
+    },
+    {
+      "name": "cooked_mutton",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAACjcFqcaFSdYUeIT0CCSDp8QC9rOipSLx8qFg2lXMSyAAAAAXRSTlMAQObYZgAAAFRJREFUeNp9zkEOwEAIAsCiYuH/H27Sg9vdQ7kNiZHrL9LuO1tHQe2Oowi0v0ahvZkhD+9EVGgMZCFT4ySZaK9zkgVNkUXWmqXOAKLnh/XGa4RtDx/cEwIyCXttcQAAAABJRU5ErkJggg==",
+      "sha": "254ac96f582416090f007ae762a514e0b670cf83"
+    },
+    {
+      "name": "cooked_salmon",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEUAAADTnHTffVO8fUlllHNdd2S6TyOeRB9MYFFsRidzPSA+TkNmNh09KykbKiYXFxflDe/LAAAAAXRSTlMAQObYZgAAAFVJREFUeNpjQAWcE2AMSShjovAFsPiZdNsLIK5NmRaIZpiclpQHVnAsTa0ORHOHFqWvAzO2umc9ADG2RoeuAjP2d0SDZRh2cO5+AGZsYJ4HNd8Y1QEAfc0YNjczR/EAAAAASUVORK5CYII=",
+      "sha": "456f3e99a28ab90b076379135e70c817e8db57e3"
+    },
+    {
+      "name": "pumpkin_pie",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEUAAAD+zH7xuHvqtWPurG7qnmDVn0vYi1DbdCKrd1y3XBKkVBN3Vh8LQS+RAAAAAXRSTlMAQObYZgAAAFpJREFUeNqtjzkOwCAQA1nMcvr/780ahJQiZaawNNM5/cbYvNTMANw0AG+BR9ou9VK0URRayT6XilHBS5/H/YTZ+1y5yaHAcNItQGVSIRMrAPmFVSq/MPh+8QBbJwMuaT55OgAAAABJRU5ErkJggg==",
+      "sha": "fb051534c0da91187fb0d368007706a577469a4a"
+    },
+    {
+      "name": "cooked_beef",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAACYXEOOUjx8SDVxPy1nNyhSLx9OJxk/IRYqFg2C15LvAAAAAXRSTlMAQObYZgAAAFVJREFUeNpjIADYywsgjBITdYhAoqorWKhIzShlApAuDxNKdgMy2JNVE1UiQAw3ITXRTpAWw0SVDBCj0FnMGSTDwC6kHAESYOCc1tE5gQHMmjkB2T4APwYSlCSomwUAAAAASUVORK5CYII=",
+      "sha": "6e226944cbfa89d7fb7ed0ee20bd8ebf49f94a28"
+    },
+    {
+      "name": "cooked_porkchop",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAADi06zay6TTwIjPuoHFrXe8pHSZeUKMaTKBYCtfTyczMeNKAAAAAXRSTlMAQObYZgAAAFJJREFUeNpjIAA4yhsgjDa1KohAqmH4AhCjydhJfAFYQMjYHcRoE3YWAkmxpyoaO0UBBcpUjFXCQbpKA51dK0FK2JNEK2ZBjC3vgpjLtWoBsn0AYzYS0MDjDI4AAAAASUVORK5CYII=",
+      "sha": "3c91eea58ee9f2920a729e417d35868dc05c6104"
+    },
+    {
+      "name": "iron_ingot",
+      "sha": "9e1709ecfa401bb177dc276af843146f3d497db2",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABWSURBVHjalc8xEcAwDENRkzKXTgIhCEIjSGbj3sWXXjpG2/ub4mbAX7B5qqrKPLULur51FwPurS46A3aPRGqCR6TtDMjeVGZEQCtIuThFz9YUZF5cfAGg5lJ3ApNkTAAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "brick",
+      "sha": "5e8d2b9ccf285259142854934c215dc5e3e8d9d8",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAAtFhB/PiyORjG3WkDHYkVhLyJJIxlaONp/AAAAAXRSTlMAQObYZgAAAEhJREFUeNqVzzEOADEIA0Fsw/n/Pz5Fgigps924gnjJvmUlL614ahZX7qrEsKq1SISlGrEHjcgPYUq5iYi1ZAt9BbM12cDDiz8WIwH1aYLtbwAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "baked_potato",
+      "sha": "7a786e5c868f3709a9af5c7963b0409c72f52e07",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAADwzVrZqlHVrDfIlzq1mECvhESddy6GaT6aVQBtNwFdrTuaAAAAAXRSTlMAQObYZgAAAFpJREFUeNqdzzESwCAIRNGAC6t7/wNnMOqkSZPfPRgKrv+N6s10B8axO1iN5WIza7EHKFojMaZz2QE9FzRrQXd07YtgmXwGjFon2HXNFIQDVHmmnjl5kqSvp241ggKsGsoAtgAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "cooked_rabbit",
+      "sha": "e042d345218e2397edd5e4639fb6e6ff98d8b3ff",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAADnv6LbpYHSjmKpXzKIRyF6PRxZLRQVPCOSAAAAAXRSTlMAQObYZgAAAF5JREFUeNqFy0EOAgEMQlEoFO5/Y5NpjK70r8pLih8l+VwBotFJNKNE5Ek8w2tmC0Sa9x4/YA85tvQAQllrkdIWQElvTZIqAFTcbnX7pGgrubj6fK69xVftHnxT8b8XJOUCDtum4K0AAAAASUVORK5CYII="
+    },
+    {
+      "name": "blue_egg",
+      "sha": "47a93c0311ac4ba03318b725f4e7fbafe8a112c9",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADi//DH5dSguaN3lH9ZcGBBU0hytkD3AAAAAXRSTlMAQObYZgAAAERJREFUeNqdj1EKwDAIxdpEe/8jD4Sh+xvNX4IIb12TmflxwZy+hcgOewOecQBinDcggHYoYgZBOwiE/WOd0PYqxc9VD5BBATjP0sN4AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/blue_egg.png"
+    },
+    {
+      "name": "bone",
+      "sha": "c9b379315d78c73454c508d6effd3b51c2de05a0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAAD///38++3o5dLLxqV7fmuVDo9QAAAAAXRSTlMAQObYZgAAADtJREFUeNqNz7ENADAMAkFj+P1XTk2KKHRHYZl5Jc7lhSpWa6pYhzLQnvl22rZUXkn0w3IfxGEq8Jh8AHk/AOKbFvVMAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/bone.png"
+    },
+    {
+      "name": "brown_egg",
+      "sha": "24d06cb32ed46dcced65897e7e5b977f9bdb7851",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADgknLWd1GwYEyUU0Z6QDZmMSnn1DsuAAAAAXRSTlMAQObYZgAAAEZJREFUeNqdj0EKwDAMw1orzv+fPLpCk91GfZOIAx7Xse0PI+HOU0S4xFyC7AeSiDwCJMERAvWOtRJN7EL9GBkUb/Pm56oHlVEBQXwr1hQAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/brown_egg.png"
+    },
+    {
+      "name": "glow_lichen",
+      "sha": "2eb9ec0b3d1f4cc47582dd4be3f21200f0265135",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAACur4xzkoVxhn5ufnhjdW6dVVXZAAAAAXRSTlMAQObYZgAAAFRJREFUeNoFwQEBADAMAiA+tX/lA5dCTQpdQS8yNu+CdPqKnIISWrFCCuCycgEQXkoDmzKQUugGjFdQUiAOOV1BT0ryFiAY7aC8QUFhrENOUWaF1AfQRQF99Ca6IQAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/glow_lichen.png"
+    },
+    {
+      "name": "milk_bucket",
+      "sha": "c0dcc4f5d3c12044cb27c2856925d3c46948a071",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////d8/XY2NiszNWoqKiYmJiWlpZ4eHhycnI1NTUfW6naAAAAAXRSTlMAQObYZgAAAFZJREFUeNptz9sKwDAIA9B5rc3/f/DAGhijefNgBJ970PmMVZmZJJSriKh64YDLxMEDririwIAFOnsRzCxi7Q/IgRiIP+yGU2GnoefpWKwBChconfvjL/d2A7IAtkSVAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/milk_bucket.png"
+    },
+    {
+      "name": "rotten_flesh",
+      "sha": "98a16df1cc865f1b287674e0343ab43285d5e4c6",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAJFBMVEUAAADFlWrFgVrFZUG0RCBqXRiDRBhvTRuLNBhiLBBSLBAoFAoaz3hLAAAAAXRSTlMAQObYZgAAAF1JREFUeNpjQAWrofSqbgjN5ea2AcxYYZ6ZuRvEWORhUTYbJKMS7B4JklvskdKcDRIoaXFWmQ0WMDX0mLEBqCLJXSOzG2SISnPnTJDaVR2Vs8GmcLXshpjLsBvVAQAPABsq5+AwRAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/rotten_flesh.png"
+    },
+    {
+      "name": "red_mushroom",
+      "sha": "4a6809cbd906f54658fc066095ef6b9bfba3ee32",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAWklEQVR42mMYBaOApmDWmQv//2lpwTFJmh8JCaFoBvLBmGjNQIyhedra9cQZAlJ4RFYNphHEBuOVQlIgTJpXzh+p/79yQep/sgPy7YtT/4GGUGbAtQtr8BoAAB94TOh3Q2qMAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/red_mushroom.png"
+    },
+    {
+      "name": "brown_mushroom",
+      "sha": "c2baf352454a29c7090da0fbacbcce7c86eec46d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUUlEQVR42mMYBaMAHzgzs+I/DE/MDf1PpmaEAUVhzsQZAlSMrBGGiTcky88arhjIBmEQG8YnzSupoV7/fWyN/5MdkFun1P4HGUJRTAANoa0BALQMUg92Spo8AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/brown_mushroom.png"
+    },
+    {
+      "name": "kelp",
+      "sha": "fa33241cd84861b12252d26a24cd5bb8c113f642",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEUAAABZqzBcgzJecCVVZx5BUBFIYyi6AAAAAXRSTlMAQObYZgAAAE5JREFUeNp9zzESw1AMAlGxwP2vnJnkx5Yb072tpHlf8iCQLSSyJaET/BVIvQzS30H6sXMClkTn2BhuTxzAnRUM3efa9gqNnc5a2748/AGDaAETr56sLAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/kelp.png"
+    },
+    {
+      "name": "crimson_fungus",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEUAAAD/pGj/ZQB5YVLFNDmFQkLCKwSkJClbRThyMjKUGBhJNyxQGxtSGBBzBAhIAAATDjY9AAAAAXRSTlMAQObYZgAAAElJREFUeNpjIBK4FEJoRpXyBWAGk4oihMG3SukBiOYtcX97DcTiv/fu7rsPIKG/9//eZwADng0MEMAxAcpgNYAymANgIhMYGBgAbcQSvfddRXoAAAAASUVORK5CYII=",
+      "sha": "9c683279dba5a36316db921c438d74f27dc9d194",
+      "source_path": "assets/minecraft/textures/block/crimson_fungus.png"
+    },
+    {
+      "name": "warped_fungus",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcklEQVQ4y2NgGAXDDQjObv3/P5Xhv8iWVhQMEvu/JAPMBqnBaYBYXRtYAVYDgBgkB1KD24DEaLACEAZpeGnHA9cEx0A1+A2AYpBmELbzjwBjZDmiw8RF0fA/CJMdqN7q5pQZEKZj9x9kCEUuABlCUxcAAFM0Zsf+C0qwAAAAAElFTkSuQmCC",
+      "sha": "fe9ffb40d26a08a6d2ccbcd920684ef19283600a",
+      "source_path": "assets/minecraft/textures/block/warped_fungus.png"
+    },
+    {
+      "name": "diamond",
+      "sha": "83ac14dfcc6b7efa8e476f1d89f47137879c3444",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAAD////V//ah++hK7dks4NggxbUaqqcckZoRcnoUXlN/hNeyAAAAAXRSTlMAQObYZgAAAFxJREFUeNqNjzkOxDAMAyORS1n8/4MXyGEnQIpMN1Po2L7S3f3wiMi+O4mUbw4kKK8QGUl6OQmUyldIAhgrhABw1BWSrKqSxjnELEmqucW/I2Ae4kEC8jbxzvubfzBNAqq5tnU2AAAAAElFTkSuQmCC"
+    },
+    {
+      "name": "gold_ingot",
+      "sha": "d623b0ca51808dfd81bf96cf109e2970088e7e61",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAD//////eD99V/61krpsRXclhOyZBF1KALSidGuAAAAAXRSTlMAQObYZgAAAE5JREFUeNqVz0ESgDAMQlFMSOH+J3YmrVaX/bvHDpwk/SVSH2WnJeaKBhT5FpGGGI8iBw0xY6rGWAOvqVGkoUpuGoCqhyo357LVSfbBxRs/dgKAjgB7sgAAAABJRU5ErkJggg=="
+    },
+    {
+      "name": "wooden_shovel",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAY0lEQVR42mMY\nWsBcU+A/CCtIcP0nS3NbqhoYZwfKgw0hWXNphCJIM4gNNoAczSAaYQCxwNNM\nlDLNnenq/zXkuCnTDOKTrDnDTw6iGQrIsxkKaGkzQiPUZro7GwFAmkGYrhkM\nAK9VV54ZoGHrAAAAAElFTkSuQmCC\n",
+      "sha": "044205968dac884be148b3bcd805d0e1ceaef319"
+    },
+    {
+      "name": "water_bucket",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAKlBMVEUAAAD/\n///Y2NioqKiYmJiWlpZagvN4eHhycnJEb+k0X9ouWNMjT8w1NTVOyVFYAAAA\nAXRSTlMAQObYZgAAAFtJREFUeNptz0sOwCAIBNBWqvzvf90aKKkxzo4XhoTr\nHI8sI+IzU+RoyiKqhp5gPAbLEDavAybMYnXGG3iEesEMQKcF7gT4AHaggKxU\nJyDn7DToAb/Ewv7c+fEXrL0ElZIZxT0AAAAASUVORK5CYII=\n",
+      "sha": "3ee09fd51381080a62fc052e366adbe3e9726f3f"
+    },
+    {
+      "name": "oak_planks",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEW4lF+v\nj1WfhE1nUCx+YjeWdEHCnWJT722OAAAAaUlEQVR42gXBgRHAMAyEMKCX339j\nVwLZtrFt4wH6ElAoBMQqhec75A45Dw/WtrUNDQSzlwJIifoArb6sT6++SmBD\nt23bCASwMusxtEq1yA/lDvQ4YLFB2xobCmWBqFhiD6zq+9KKL0P9AbiHDNWk\nCjANAAAAAElFTkSuQmCC\n",
+      "sha": "e5a15780171bdff340a8bab625c31d0891e8ba5e",
+      "translation_key": "block.minecraft.oak_planks"
+    },
+    {
+      "name": "ice",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEWSuf6h\nw/+81P/I3P+Grv2Ms/45lChYAAAABnRSTlO+vr6+vr6FYzTvAAAAW0lEQVR4\n2gXBgQHAMAzDINJZ/788sI13qLtj4w7lNAsopw2hkloUaVuFQm0LdxZlxR22\nCnHvZAWre8cEtt13bHC2OWxxp81B445tQeE7bUHBaRtHuY9tvKO6dz8n3wIc\ntbKCrAAAAABJRU5ErkJggg==\n",
+      "sha": "18ca91111d3cdfdd43b7f31079c32908f4392122",
+      "translation_key": "block.minecraft.ice"
+    },
+    {
+      "name": "beetroot_soup",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAcklEQVQ4y2NgGAW0Afba3P+xYaI1tojxgnGumCgKxmsQTOMOLQMMDDMQZqi8KNN/rAa4GvGCMUgRsiaYRpg8TgMK/fn/B1tywhWiY5CclTobdgNAwECRE2wINkxQMwyAFIAwSAOyZpg40VEJ00CyxqEHAKyicrhiIapPAAAAAElFTkSuQmCC",
+      "sha": "e26fe6e7a92b5f9e2969cac7125ca89852b25d5b",
+      "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/beetroot_soup.png"
+    },
+    {
+      "name": "mushroom_stew",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAdklEQVQ4y2NgGAW0Afba3P+xYaI17quI+3+2Jx+MQWwYxmsQSAKk4czMCgwMMwxmoLwo03+sBrga8YIxsguQNcLkcRpQ6M//P9iSE64QHYPkrNTZsBsAAgaKnGBDsGGCmmEApACEQRqQNcPEiY5KmAaSNQ49AABqBYjdXXuupQAAAABJRU5ErkJggg==",
+      "sha": "d38b0e0b2e30d58b9b9ba59a0a5938d448360d5c",
+      "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/mushroom_stew.png"
+    },
+    {
+      "name": "rabbit_stew",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAo0lEQVR42mMYBTQGSwIM/l9qDP1PssYZXjr/QThPTxpswP/l9v//93H+J1rjozleII0wA8CaL2fx/ofJ49T8aK7X/0/ro/9vT+MHaYIbcrYnH2YQiI3dEHtt7v+uRrwgDFIMwnAbL9UHg/hweXlRJuwGFPrz/w+25IQoxMRgOSt1NpgBmMBAkRNkCDZMSDMCgBQAMUgDsmaQGKZmwgYh8OBNrQBQUJGiEBzNjgAAAABJRU5ErkJggg==",
+      "sha": "bc1ac1229b42a51ee6a228017fdbb9934994dbb0",
+      "source": "Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/rabbit_stew.png"
+    },
+    {
+      "name": "sugar_cane",
+      "sha": "2ae5f67fddbe9484960aa1335757e1234c3ba6b41ea0ef5b0a2ec818008b4d88",
+      "source": "Minecraft 26.3 installed client assets/minecraft/textures/block/sugar_cane.png",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAABph0d1wSiWwWaR7zLl79qq23SCqFnM33M0AAAAAXRSTlMAQObYZgAAAE5JREFUeNptjsENwDAIAy8Gwv4b95G2VqI8LMEJY0MFzLbo4aUCmJ0vED1YgyHfqXbQAyp+YDg7DZZEnj106YEqyPXHKdpiLTa/jh53ywOiQQMVaaOoTgAAAABJRU5ErkJggg=="
+    }
+  ]
+}

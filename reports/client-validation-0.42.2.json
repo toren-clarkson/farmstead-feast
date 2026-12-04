@@ -1,0 +1,18 @@
+{
+  "status": "native_packet_and_interaction_verified_rendered_pending",
+  "plugin_sha256": "c43a1d301a504e929a88a59f907c8a992d26670da98a5ad5a81650ad81888238",
+  "data_pack_content_sha256": "977ad76a861f467fe3a7ea2aae390f7cc3d9e1904a891b31e0b03799b79bffe7",
+  "checks": [
+    "Internal cooldown additions are cached; repeated adds and removals produce no client tree packet",
+    "Real advancement progress/removals and reset/visibility flags are preserved",
+    "One-item player/hopper storage, protected transfers, creative counts and named items",
+    "Knife left-click processing; right-click knife cancellation",
+    "Axe right-click strips one log and produces bark",
+    "Legacy physical surplus is returned exactly once"
+  ],
+  "limitations": [
+    "No live rendered-client frame-time measurement or multiplayer soak",
+    "Previously stacked board surplus appears as collectible world drops",
+    "Datapack/resource-pack payloads and their matching existing headless/asset evidence are unchanged"
+  ]
+}

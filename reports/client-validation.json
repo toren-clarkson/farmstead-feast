@@ -1,0 +1,26 @@
+{
+  "status": "passed_selected_client_checks",
+  "checked_at": "2026-12-01T01:11:59.070017+00:00",
+  "minecraft": "26.3",
+  "environment": "Separate FFClientProbe client/account on the persistent isolated loopback Paper server; normal player inventory/settings preserved.",
+  "plugin_sha256": "3b0aacd06193c5d5eaa26ea8b5095238df714b092efb1e708e6c5538e590dcad",
+  "data_pack_content_sha256": "8e9592c9920e44e38a41e9fc38f01a5c3bdf7cce2804a4b4bfc22dc52a888d9e",
+  "resource_pack_content_sha256": "54f75daf12b5f78e3d3ceeb5b7da0202b6caa5e67ad3b7533e3ff51a20be70d2",
+  "checks": [
+    "Real mouse placement and reopening of the Camp Oven; original FD GUI slots, pot-shaped meal display and scoop render",
+    "Raw canonical Rice cooks into sixteen Cooked Rice servings over a campfire; no output is served without bowls",
+    "Raised handle toggle and campfire tray render with original source assets",
+    "Restart/reconnect retains placed cookware and sixteen-meal inventory",
+    "Real middle-click copies the filled oven after the shared native Interaction pick bridge; original station retains sixteen servings",
+    "Inventory hover displays Camp Oven, 16 x Cooked Rice and the existing brand; blue portable fill bar renders",
+    "Travel between the origin boards and the distant cookware area reloads the saved displays without entity-section/removal errors"
+  ],
+  "runtime_plugin_errors": [],
+  "limitations": [
+    "Selected rendered acceptance checks, not exhaustive client coverage of all source features",
+    "Broad multiplayer, drag/shift-click stress and long-duration soak testing were not performed",
+    "Physical sound output was not captured; earlier source sound subtitles are retained in client-validation-earlier-checkpoint.json",
+    "Held-Pan progress/flipping and metadata/conservation have native probe coverage; continuous mouse-held use was not fully exercised through desktop control",
+    "Client-mod/carrier and optional-loader differences remain explicit in FEATURE-COVERAGE.md"
+  ]
+}

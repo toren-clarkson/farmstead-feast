@@ -1,0 +1,30 @@
+{
+  "status": "passed_selected_client_checks",
+  "checked_at": "2026-12-01T04:31:16.108920+00:00",
+  "minecraft": "26.3",
+  "environment": "Separate FFClientProbe account/client and fresh loopback world on port 25592; user server/world/inventory preserved.",
+  "plugin_sha256": "2a62623fa7fc16018ee334c6b517c28f9261feab8fb60c261ee378ada262c0b2",
+  "data_pack_content_sha256": "977ad76a861f467fe3a7ea2aae390f7cc3d9e1904a891b31e0b03799b79bffe7",
+  "resource_pack_content_sha256": "c1ab10644fa678067c441185ce8817940f5c74e0e899e98eaf073f751f3a220a",
+  "checks": [
+    "Real angled mouse placement of a centered Bamboo Basket; connected Survival player remains at [0.5,65,0.5] after falling onto it",
+    "Real fence placements join east/west and north/south arms; native geometric regression checks all four rotations",
+    "Safety Net renders horizontally with its supporting floor visible through the mesh",
+    "Connected Survival player falls 30 blocks onto a net and retains Health 20 at [5.5,64.5,-0.5]",
+    "Canvas Rug and joined two-part Full Tatami Mat render without missing textures",
+    "Canvas Sign renders its source canvas front toward the placing player; native sign editor opens and closes",
+    "Raw Chicken placed through the canonical CNK cutting board interaction remains contained within the board",
+    "Actual mouse hoe action changes placed Rich Soil into the rich-soil-farmland display and preserves its identity",
+    "First fresh startup/client-pack join and controlled restart/reconnect remain running; original one-time stop not reproduced"
+  ],
+  "runtime_plugin_errors": [],
+  "latest_resource_reload_fsf_asset_warnings": [],
+  "limitations": [
+    "Selected acceptance checks; no exhaustive multiplayer or long-duration soak test",
+    "Physical sound output was not recorded; native source sound-family mapping has regression coverage",
+    "Kelp legacy discovery, recolor recipe acceptance, net bounce and all six basket centers have native coverage; every cookbook screen and gate contact path was not manually repeated",
+    "Conservative basket/fence collision envelopes and native carrier sound/particle differences remain explicit",
+    "First-start shutdown remains unresolved; shutdown-only JFR diagnostics are included",
+    "No controlled post-change Spark comparison; no new CPU percentage claimed"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+    "id": "stuffed_pumpkin",
+    "name": "Stuffed Pumpkin",
+    "ingredients": [
+        "minecraft:pumpkin",
+        "cnk:stock",
+        "cnk:any_meat",
+        "cnk:any_vegetable",
+        "minecraft:sweet_berries"
+    ],
+    "nutrition": 10,
+    "saturation": 13,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

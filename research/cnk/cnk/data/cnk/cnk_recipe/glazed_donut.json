@@ -1,0 +1,14 @@
+{
+    "id": "glazed_donut",
+    "name": "Glazed Donut",
+    "ingredients": [
+        "cnk:dough",
+        "minecraft:sugar",
+        "cnk:milk_bottle"
+    ],
+    "nutrition": 7,
+    "saturation": 4.9,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

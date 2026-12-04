@@ -1,0 +1,771 @@
+{
+  "source": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.219/neoforge-21.1.219-universal.jar",
+  "sha256": "a062142f38543701e3d4da385f19e8dd9d76d19625c204e9c0aca22ad491b4fd",
+  "version": "21.1.219",
+  "usage": "Exact NeoForge dependency declared by the preserved FD source; retain common biome-tag membership on Paper without loading NeoForge.",
+  "tags": {
+    "hidden_from_locator_selection": {
+      "values": []
+    },
+    "is_aquatic": {
+      "values": [
+        "#c:is_ocean",
+        "#c:is_river",
+        {
+          "id": "#forge:is_water",
+          "required": false
+        }
+      ]
+    },
+    "is_aquatic_icy": {
+      "values": [
+        "minecraft:frozen_river",
+        "minecraft:deep_frozen_ocean",
+        "minecraft:frozen_ocean"
+      ]
+    },
+    "is_badlands": {
+      "values": [
+        "#minecraft:is_badlands"
+      ]
+    },
+    "is_beach": {
+      "values": [
+        "#minecraft:is_beach"
+      ]
+    },
+    "is_birch_forest": {
+      "values": [
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest"
+      ]
+    },
+    "is_cave": {
+      "values": [
+        "minecraft:lush_caves",
+        "minecraft:dripstone_caves",
+        "minecraft:deep_dark",
+        {
+          "id": "#forge:is_cave",
+          "required": false
+        }
+      ]
+    },
+    "is_cold": {
+      "values": [
+        "#c:is_cold/overworld",
+        "#c:is_cold/nether",
+        "#c:is_cold/end",
+        {
+          "id": "#forge:is_cold",
+          "required": false
+        }
+      ]
+    },
+    "is_cold/end": {
+      "values": [
+        "minecraft:the_end",
+        "minecraft:small_end_islands",
+        "minecraft:end_midlands",
+        "minecraft:end_highlands",
+        "minecraft:end_barrens",
+        {
+          "id": "#forge:is_cold/end",
+          "required": false
+        }
+      ]
+    },
+    "is_cold/nether": {
+      "values": [
+        {
+          "id": "#forge:is_cold/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_cold/overworld": {
+      "values": [
+        "minecraft:taiga",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:windswept_forest",
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        "minecraft:stony_shore",
+        "minecraft:snowy_beach",
+        "minecraft:snowy_taiga",
+        "minecraft:frozen_river",
+        "minecraft:cold_ocean",
+        "minecraft:frozen_ocean",
+        "minecraft:deep_cold_ocean",
+        "minecraft:deep_frozen_ocean",
+        {
+          "id": "#forge:is_cold/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_dead": {
+      "values": [
+        {
+          "id": "#forge:is_dead",
+          "required": false
+        }
+      ]
+    },
+    "is_deep_ocean": {
+      "values": [
+        "#minecraft:is_deep_ocean"
+      ]
+    },
+    "is_dense_vegetation": {
+      "values": [
+        "#c:is_dense_vegetation/overworld",
+        "#c:is_dense_vegetation/nether",
+        "#c:is_dense_vegetation/end",
+        {
+          "id": "#forge:is_dense",
+          "required": false
+        }
+      ]
+    },
+    "is_dense_vegetation/end": {
+      "values": [
+        {
+          "id": "#forge:is_dense/end",
+          "required": false
+        }
+      ]
+    },
+    "is_dense_vegetation/nether": {
+      "values": [
+        {
+          "id": "#forge:is_dense/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_dense_vegetation/overworld": {
+      "values": [
+        "minecraft:dark_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:mangrove_swamp",
+        {
+          "id": "#forge:is_dense/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_desert": {
+      "values": [
+        "minecraft:desert",
+        {
+          "id": "#forge:is_desert",
+          "required": false
+        }
+      ]
+    },
+    "is_dry": {
+      "values": [
+        "#c:is_dry/overworld",
+        "#c:is_dry/nether",
+        "#c:is_dry/end",
+        {
+          "id": "#forge:is_dry",
+          "required": false
+        }
+      ]
+    },
+    "is_dry/end": {
+      "values": [
+        "minecraft:the_end",
+        "minecraft:small_end_islands",
+        "minecraft:end_midlands",
+        "minecraft:end_highlands",
+        "minecraft:end_barrens",
+        {
+          "id": "#forge:is_dry/end",
+          "required": false
+        }
+      ]
+    },
+    "is_dry/nether": {
+      "values": [
+        "minecraft:nether_wastes",
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest",
+        "minecraft:soul_sand_valley",
+        "minecraft:basalt_deltas",
+        {
+          "id": "#forge:is_dry/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_dry/overworld": {
+      "values": [
+        "minecraft:desert",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        {
+          "id": "#forge:is_dry/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_end": {
+      "values": [
+        "#minecraft:is_end",
+        {
+          "id": "#forge:is_end",
+          "required": false
+        }
+      ]
+    },
+    "is_floral": {
+      "values": [
+        "#c:is_flower_forest",
+        "minecraft:sunflower_plains",
+        "minecraft:cherry_grove",
+        "minecraft:meadow",
+        {
+          "id": "#forge:is_floral",
+          "required": false
+        }
+      ]
+    },
+    "is_flower_forest": {
+      "values": [
+        "minecraft:flower_forest"
+      ]
+    },
+    "is_forest": {
+      "values": [
+        "#minecraft:is_forest"
+      ]
+    },
+    "is_hill": {
+      "values": [
+        "#minecraft:is_hill"
+      ]
+    },
+    "is_hot": {
+      "values": [
+        "#c:is_hot/overworld",
+        "#c:is_hot/nether",
+        "#c:is_hot/end",
+        {
+          "id": "#forge:is_hot",
+          "required": false
+        }
+      ]
+    },
+    "is_hot/end": {
+      "values": [
+        {
+          "id": "#forge:is_hot/end",
+          "required": false
+        }
+      ]
+    },
+    "is_hot/nether": {
+      "values": [
+        "minecraft:nether_wastes",
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest",
+        "minecraft:soul_sand_valley",
+        "minecraft:basalt_deltas",
+        {
+          "id": "#forge:is_hot/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_hot/overworld": {
+      "values": [
+        "minecraft:jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:desert",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        "minecraft:stony_peaks",
+        "minecraft:mushroom_fields",
+        "minecraft:warm_ocean",
+        {
+          "id": "#forge:is_hot/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_icy": {
+      "values": [
+        "minecraft:ice_spikes",
+        "minecraft:frozen_peaks"
+      ]
+    },
+    "is_jungle": {
+      "values": [
+        "#minecraft:is_jungle"
+      ]
+    },
+    "is_lush": {
+      "values": [
+        "minecraft:lush_caves",
+        {
+          "id": "#forge:is_lush",
+          "required": false
+        }
+      ]
+    },
+    "is_magical": {
+      "values": [
+        {
+          "id": "#forge:is_magical",
+          "required": false
+        }
+      ]
+    },
+    "is_modified": {
+      "values": [
+        {
+          "id": "#forge:is_modified",
+          "required": false
+        }
+      ]
+    },
+    "is_mountain": {
+      "values": [
+        "#minecraft:is_mountain",
+        "#c:is_mountain/peak",
+        "#c:is_mountain/slope",
+        {
+          "id": "#forge:is_mountain",
+          "required": false
+        }
+      ]
+    },
+    "is_mountain/peak": {
+      "values": [
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        "minecraft:stony_peaks",
+        {
+          "id": "#forge:is_peak",
+          "required": false
+        }
+      ]
+    },
+    "is_mountain/slope": {
+      "values": [
+        "minecraft:snowy_slopes",
+        "minecraft:meadow",
+        "minecraft:grove",
+        "minecraft:cherry_grove",
+        {
+          "id": "#forge:is_slope",
+          "required": false
+        }
+      ]
+    },
+    "is_mushroom": {
+      "values": [
+        "minecraft:mushroom_fields",
+        {
+          "id": "#forge:is_mushroom",
+          "required": false
+        }
+      ]
+    },
+    "is_nether": {
+      "values": [
+        "#minecraft:is_nether",
+        {
+          "id": "#forge:is_nether",
+          "required": false
+        }
+      ]
+    },
+    "is_nether_forest": {
+      "values": [
+        "minecraft:crimson_forest",
+        "minecraft:warped_forest"
+      ]
+    },
+    "is_ocean": {
+      "values": [
+        "#minecraft:is_ocean",
+        "#c:is_shallow_ocean",
+        "#c:is_deep_ocean"
+      ]
+    },
+    "is_old_growth": {
+      "values": [
+        "minecraft:old_growth_birch_forest",
+        "minecraft:old_growth_pine_taiga",
+        "minecraft:old_growth_spruce_taiga"
+      ]
+    },
+    "is_outer_end_island": {
+      "values": [
+        "minecraft:end_highlands",
+        "minecraft:end_midlands",
+        "minecraft:end_barrens"
+      ]
+    },
+    "is_overworld": {
+      "values": [
+        "#minecraft:is_overworld",
+        {
+          "id": "#forge:is_overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_plains": {
+      "values": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        {
+          "id": "#forge:is_plains",
+          "required": false
+        }
+      ]
+    },
+    "is_plateau": {
+      "values": [
+        "minecraft:wooded_badlands",
+        "minecraft:savanna_plateau",
+        "minecraft:cherry_grove",
+        "minecraft:meadow",
+        {
+          "id": "#forge:is_plateau",
+          "required": false
+        }
+      ]
+    },
+    "is_rare": {
+      "values": [
+        "minecraft:sunflower_plains",
+        "minecraft:flower_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:old_growth_spruce_taiga",
+        "minecraft:bamboo_jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:eroded_badlands",
+        "minecraft:savanna_plateau",
+        "minecraft:windswept_savanna",
+        "minecraft:ice_spikes",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:mushroom_fields",
+        "minecraft:deep_dark",
+        {
+          "id": "#forge:is_rare",
+          "required": false
+        }
+      ]
+    },
+    "is_river": {
+      "values": [
+        "#minecraft:is_river"
+      ]
+    },
+    "is_sandy": {
+      "values": [
+        "minecraft:desert",
+        "minecraft:badlands",
+        "minecraft:wooded_badlands",
+        "minecraft:eroded_badlands",
+        "minecraft:beach",
+        {
+          "id": "#forge:is_sandy",
+          "required": false
+        }
+      ]
+    },
+    "is_savanna": {
+      "values": [
+        "#minecraft:is_savanna"
+      ]
+    },
+    "is_shallow_ocean": {
+      "values": [
+        "minecraft:ocean",
+        "minecraft:lukewarm_ocean",
+        "minecraft:warm_ocean",
+        "minecraft:cold_ocean",
+        "minecraft:frozen_ocean"
+      ]
+    },
+    "is_snowy": {
+      "values": [
+        "minecraft:snowy_beach",
+        "minecraft:snowy_plains",
+        "minecraft:ice_spikes",
+        "minecraft:snowy_taiga",
+        "minecraft:grove",
+        "minecraft:snowy_slopes",
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        {
+          "id": "#forge:is_snowy",
+          "required": false
+        }
+      ]
+    },
+    "is_snowy_plains": {
+      "values": [
+        "minecraft:snowy_plains"
+      ]
+    },
+    "is_sparse_vegetation": {
+      "values": [
+        "#c:is_sparse_vegetation/overworld",
+        "#c:is_sparse_vegetation/nether",
+        "#c:is_sparse_vegetation/end",
+        {
+          "id": "#forge:is_sparse_vegetation",
+          "required": false
+        },
+        {
+          "id": "#forge:is_sparse",
+          "required": false
+        }
+      ]
+    },
+    "is_sparse_vegetation/end": {
+      "values": [
+        {
+          "id": "#forge:is_sparse_vegetation/end",
+          "required": false
+        },
+        {
+          "id": "#forge:is_sparse/end",
+          "required": false
+        }
+      ]
+    },
+    "is_sparse_vegetation/nether": {
+      "values": [
+        {
+          "id": "#forge:is_sparse_vegetation/nether",
+          "required": false
+        },
+        {
+          "id": "#forge:is_sparse/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_sparse_vegetation/overworld": {
+      "values": [
+        "minecraft:wooded_badlands",
+        "minecraft:savanna",
+        "minecraft:savanna_plateau",
+        "minecraft:sparse_jungle",
+        "minecraft:windswept_savanna",
+        "minecraft:windswept_forest",
+        "minecraft:windswept_hills",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:snowy_slopes",
+        "minecraft:jagged_peaks",
+        "minecraft:frozen_peaks",
+        {
+          "id": "#forge:is_sparse_vegetation/overworld",
+          "required": false
+        },
+        {
+          "id": "#forge:is_sparse/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_spooky": {
+      "values": [
+        "minecraft:dark_forest",
+        "minecraft:deep_dark",
+        {
+          "id": "#forge:is_spooky",
+          "required": false
+        }
+      ]
+    },
+    "is_stony_shores": {
+      "values": [
+        "minecraft:stony_shore"
+      ]
+    },
+    "is_swamp": {
+      "values": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        {
+          "id": "#forge:is_swamp",
+          "required": false
+        }
+      ]
+    },
+    "is_taiga": {
+      "values": [
+        "#minecraft:is_taiga"
+      ]
+    },
+    "is_temperate": {
+      "values": [
+        "#c:is_temperate/overworld",
+        "#c:is_temperate/nether",
+        "#c:is_temperate/end"
+      ]
+    },
+    "is_temperate/end": {
+      "values": []
+    },
+    "is_temperate/nether": {
+      "values": []
+    },
+    "is_temperate/overworld": {
+      "values": [
+        "minecraft:plains",
+        "minecraft:sunflower_plains",
+        "minecraft:forest",
+        "minecraft:flower_forest",
+        "minecraft:birch_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:dark_forest",
+        "minecraft:cherry_grove",
+        "minecraft:meadow",
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:beach",
+        "minecraft:ocean",
+        "minecraft:deep_ocean"
+      ]
+    },
+    "is_tree/coniferous": {
+      "values": [
+        "#c:is_taiga",
+        "minecraft:grove",
+        {
+          "id": "#forge:is_tree/coniferous",
+          "required": false
+        }
+      ]
+    },
+    "is_tree/deciduous": {
+      "values": [
+        "minecraft:forest",
+        "minecraft:flower_forest",
+        "minecraft:birch_forest",
+        "minecraft:dark_forest",
+        "minecraft:old_growth_birch_forest",
+        "minecraft:windswept_forest"
+      ]
+    },
+    "is_tree/jungle": {
+      "values": [
+        "#c:is_jungle"
+      ]
+    },
+    "is_tree/savanna": {
+      "values": [
+        "#c:is_savanna"
+      ]
+    },
+    "is_underground": {
+      "values": [
+        "#c:is_cave"
+      ]
+    },
+    "is_void": {
+      "values": [
+        "minecraft:the_void",
+        {
+          "id": "#forge:is_void",
+          "required": false
+        }
+      ]
+    },
+    "is_wasteland": {
+      "values": [
+        {
+          "id": "#forge:is_wasteland",
+          "required": false
+        }
+      ]
+    },
+    "is_wet": {
+      "values": [
+        "#c:is_wet/overworld",
+        "#c:is_wet/nether",
+        "#c:is_wet/end",
+        {
+          "id": "#forge:is_wet",
+          "required": false
+        }
+      ]
+    },
+    "is_wet/end": {
+      "values": [
+        {
+          "id": "#forge:is_wet/end",
+          "required": false
+        }
+      ]
+    },
+    "is_wet/nether": {
+      "values": [
+        {
+          "id": "#forge:is_wet/nether",
+          "required": false
+        }
+      ]
+    },
+    "is_wet/overworld": {
+      "values": [
+        "minecraft:swamp",
+        "minecraft:mangrove_swamp",
+        "minecraft:jungle",
+        "minecraft:bamboo_jungle",
+        "minecraft:sparse_jungle",
+        "minecraft:beach",
+        "minecraft:lush_caves",
+        "minecraft:dripstone_caves",
+        {
+          "id": "#forge:is_wet/overworld",
+          "required": false
+        }
+      ]
+    },
+    "is_windswept": {
+      "values": [
+        "minecraft:windswept_hills",
+        "minecraft:windswept_gravelly_hills",
+        "minecraft:windswept_forest",
+        "minecraft:windswept_savanna"
+      ]
+    },
+    "no_default_monsters": {
+      "values": [
+        "minecraft:mushroom_fields",
+        "minecraft:deep_dark"
+      ]
+    }
+  }
+}

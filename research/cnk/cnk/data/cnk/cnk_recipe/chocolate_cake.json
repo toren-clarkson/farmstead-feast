@@ -1,0 +1,16 @@
+{
+    "id": "chocolate_cake",
+    "name": "Chocolate Cake",
+    "ingredients": [
+        "minecraft:wheat",
+        "minecraft:sugar",
+        "minecraft:egg",
+        "minecraft:cocoa_beans",
+        "cnk:milk_bottle"
+    ],
+    "nutrition": 11,
+    "saturation": 6.6,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

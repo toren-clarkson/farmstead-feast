@@ -1,0 +1,445 @@
+{
+  "repository": "InventivetalentDev/minecraft-assets",
+  "ref": "da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+  "icons": [
+    {
+      "name": "acacia_wood",
+      "translation_key": "block.minecraft.acacia_wood",
+      "sha": "0439f5ab4b2866d681d11376273f9b2d87ffa268",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEVpYlmNhHd7c2hbVU1YU0lQS0DqY+IaAAAAaElEQVR42gXBwQ3DIBREwSd2/90SKWAl8B0lDRAqcPpvJjM4lWpHuFevtkV9qttb3LJUezBV6nLInu7TYe2xEof15M1Q8I+3xgh8WZp5oKnkPLiprro2L8bdi8W142Egh9s+kLOnOfoDKZ4L2kN8RTwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/acacia_log.png"
+    },
+    {
+      "name": "allium",
+      "translation_key": "block.minecraft.allium",
+      "sha": "b5678ec5cacdd597dcb3887c75006361be5477b7",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAADoz/7Spva4eO1Vqy2mXuFSmi5Kjyh7TqAXfAQSwnSGAAAAAXRSTlMAQObYZgAAADlJREFUeNpjwAqUAyA0k5AFhKGoGNQAZhgZmUIYrMrBUMXtBlAGO0w7G4zBgsFgQzDQdXEyMDAwAACVCARQ+FH48gAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/allium.png"
+    },
+    {
+      "name": "azure_bluet",
+      "translation_key": "block.minecraft.azure_bluet",
+      "sha": "067494099f56cbbdd96c81fd9193950de37ce025",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEUAAAD39/fW6Oj/7E9Vqy1Smi5KjyhF3ORcAAAAAXRSTlMAQObYZgAAADpJREFUeNpjIBswQWlmYQWoQAijAVhAQFEELMTokGQKkUoJCBAGMxhNHZwgDBUXqH6WACiDjYGBgQEAxz0EkqFQctkAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/azure_bluet.png"
+    },
+    {
+      "name": "birch_log",
+      "translation_key": "block.minecraft.birch_log",
+      "sha": "3f615adf311fc6173dc5f7e0976e099581aa71cf",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEX////u8erw7uvY2M7e09W+vq5gXlQ2NCp5/NgbAAAAcUlEQVR42gXB0RGCQAxAwUe0AOngTCiASXJ8q1CDDTBwFei1zy66uqaGkqpIbg73tag6UNvfYcbt23bs4AzbPJbOoflBnpWc4ZajIVGGBwMwvUfEnCiI5ktwKAwYm5uXsTZ+iuTaOn0P5KwnthSmML8ArpMUX2RrQvgAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/birch_log.png"
+    },
+    {
+      "name": "birch_wood",
+      "translation_key": "block.minecraft.birch_wood",
+      "sha": "3f615adf311fc6173dc5f7e0976e099581aa71cf",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEX////u8erw7uvY2M7e09W+vq5gXlQ2NCp5/NgbAAAAcUlEQVR42gXB0RGCQAxAwUe0AOngTCiASXJ8q1CDDTBwFei1zy66uqaGkqpIbg73tag6UNvfYcbt23bs4AzbPJbOoflBnpWc4ZajIVGGBwMwvUfEnCiI5ktwKAwYm5uXsTZ+iuTaOn0P5KwnthSmML8ArpMUX2RrQvgAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/birch_log.png"
+    },
+    {
+      "name": "black_dye",
+      "translation_key": "item.minecraft.black_dye",
+      "sha": "031060e6eabdde591995137d1f5454d496700cbd",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAAA4HhuKbldXKyOwpntuSjuZh104N1FPSnQaGCcnJj0FBQhbAEaPAAAAAXRSTlMAQObYZgAAAFdJREFUeNqlykkOwDAIQ1EgTYLx/e9bokxSt4XV+7L8O+BDd1wlu3ceuy/fkA7yziMCQHDPByN/BPZpkBhBmZoopKmoMq8kSjVTFcn0PFbrpqzU2uRJmy+Z5wOjupTjpwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/black_dye.png"
+    },
+    {
+      "name": "blue_orchid",
+      "translation_key": "block.minecraft.blue_orchid",
+      "sha": "25ece91855ed8ef40029c1b9cf118ff4ec5beae7",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAAAvzv0qv/0nqfRVqy0cktZKjygXfATwu876AAAAAXRSTlMAQObYZgAAAEZJREFUeNpjIBIIQWlm5QAGZjAjzIDBSAHECmFgSIVIJrCAZQIYAhxADCMzViMDEIOVwUERqj8lAMpgT4AZnQ5jFDAwMAAAYAUGjioow1QAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/blue_orchid.png"
+    },
+    {
+      "name": "cherry_log",
+      "translation_key": "block.minecraft.cherry_log",
+      "sha": "e4fcc958d57a2d56d7fa6d53ac1f5f8e432b60f0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEUwHSlUNUNGLDk7Iy0nFiDrHYzOAAAAYUlEQVR42gXBgQ3DMAwDwUfkBZIJGnoBwuoAQsH9Z+odpaZcxlzqFUj1e2sN7UwfGVNOAtpmTYvNypEvKE+vQHSLcgjnk8lAwtQq9rSP7gfX+8g0ayhtA/0duoXU63fv/gPCXxERpxVhNwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/cherry_log.png"
+    },
+    {
+      "name": "cherry_wood",
+      "translation_key": "block.minecraft.cherry_wood",
+      "sha": "e4fcc958d57a2d56d7fa6d53ac1f5f8e432b60f0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEUwHSlUNUNGLDk7Iy0nFiDrHYzOAAAAYUlEQVR42gXBgQ3DMAwDwUfkBZIJGnoBwuoAQsH9Z+odpaZcxlzqFUj1e2sN7UwfGVNOAtpmTYvNypEvKE+vQHSLcgjnk8lAwtQq9rSP7gfX+8g0ayhtA/0duoXU63fv/gPCXxERpxVhNwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/cherry_log.png"
+    },
+    {
+      "name": "clay",
+      "translation_key": "block.minecraft.clay",
+      "sha": "5488b0e6cf0b5cb9fb2f4ca8c10043e3adbdc8c9",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEWhp7Gvudasrr2ao7OcoayUmaQyP0y5AAAAcElEQVR42gXBMQ6DMAxA0V/b7BXtAQxpd5eEPQJ3R4L7n4X3OCcXRQZkoMVGh96q21vIZRn57qAU8qCBXNVZK+vu3l8HeChDUtBnapOpY+mnhwXbUlax+LDpzzMEruYSNo9on4vPWjCp+bB/MKpD0G9g9Q+q82ZaXAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/clay.png"
+    },
+    {
+      "name": "clay_ball",
+      "translation_key": "item.minecraft.clay_ball",
+      "sha": "226b59e5f2fa795d1e51633bba9cd72dabf7d06d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAG1BMVEUAAACvudasrr2hp7GUmaR1fZBebI1ARFo3OUQcuTmNAAAAAXRSTlMAQObYZgAAAEtJREFUeNpjwA/KyyE0e3BoAZhRYmIaARYwNBJObQAxjB2NwYxiJ0HXMJBcibGJMZhRaixkFpoBUpNsHBrWANLWEZraATGxowOrhQD+ng/8MnX9UgAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/clay_ball.png"
+    },
+    {
+      "name": "cornflower",
+      "translation_key": "block.minecraft.cornflower",
+      "sha": "8bf44c83735b4e11e62eb40689cd1def8cef3a97",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEX///9yj/FigeiObMNbnFFXjE1Gaus/eTUqTMcuaSRDLpmnoOIrAAAAAXRSTlMAQObYZgAAADpJREFUeNpjIA4wMiZBGIliaglgBlPHsgaIEKcBVBFrAEz5BAgVwBAAlWFwAGkBIriSUgcog9MBWRcAqC4G9wWWR48AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/cornflower.png"
+    },
+    {
+      "name": "crimson_hyphae",
+      "translation_key": "block.minecraft.crimson_hyphae",
+      "sha": "859b80add09cf8c74c3bf536f5ce2cd6049fce19",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAABQBAMAAADiheg+AAAAGFBMVEWxJyeWFRVWLD5LJzeJDw9EITFSGBB7AADjfS7qAAABeklEQVR42l3SvU7sMBCG4Wk2/RGHuYBYuzUkbLgAFPeLs3Zry2PmApCH28c/CUh0Uz6a74W7nwXNluAejODMCUgirecPDafXZLWSfxAvsshECO8XURytBh55ughFeFNsRpYZVmvFLHmEsM0sThR4fD8zxyvgNY5OVgtvr2nihBYisdHGE1jtUogLwh2v2WNl0OHh6gkJWCIXzwDrH4/+9fjm4QgPh+exedYRyBXPphWQFE8oHqkefbLw+ZImap7ABk1gsEPz6N3jukfMrXtk9t2Tzx8IuXhEyf/dw91D0QrwSNMFKcKnCmYMwwzZWjTL4wjsZo8bKuDiCbR7Nr0Wz3P1SPeI4eIpBI6LwF1fM0v1cPW47tF1L+57SfOgkq/mwYmleLTy3ROKh6vHm5Hk8OTmCdpJ9xAf/5HcPdw8dHj04ZHmOfa61aPuRQkIYzjVfvLTjwcX3T2o6McjzUN/+iG39xP03s9weB5aP7p4uHpCACvNMzQPyS19A/8FyUauE379AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/crimson_stem.png"
+    },
+    {
+      "name": "crimson_stem",
+      "translation_key": "block.minecraft.crimson_stem",
+      "sha": "859b80add09cf8c74c3bf536f5ce2cd6049fce19",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAABQBAMAAADiheg+AAAAGFBMVEWxJyeWFRVWLD5LJzeJDw9EITFSGBB7AADjfS7qAAABeklEQVR42l3SvU7sMBCG4Wk2/RGHuYBYuzUkbLgAFPeLs3Zry2PmApCH28c/CUh0Uz6a74W7nwXNluAejODMCUgirecPDafXZLWSfxAvsshECO8XURytBh55ughFeFNsRpYZVmvFLHmEsM0sThR4fD8zxyvgNY5OVgtvr2nihBYisdHGE1jtUogLwh2v2WNl0OHh6gkJWCIXzwDrH4/+9fjm4QgPh+exedYRyBXPphWQFE8oHqkefbLw+ZImap7ABk1gsEPz6N3jukfMrXtk9t2Tzx8IuXhEyf/dw91D0QrwSNMFKcKnCmYMwwzZWjTL4wjsZo8bKuDiCbR7Nr0Wz3P1SPeI4eIpBI6LwF1fM0v1cPW47tF1L+57SfOgkq/mwYmleLTy3ROKh6vHm5Hk8OTmCdpJ9xAf/5HcPdw8dHj04ZHmOfa61aPuRQkIYzjVfvLTjwcX3T2o6McjzUN/+iG39xP03s9weB5aP7p4uHpCACvNMzQPyS19A/8FyUauE379AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/crimson_stem.png"
+    },
+    {
+      "name": "dandelion",
+      "translation_key": "block.minecraft.dandelion",
+      "sha": "118914d283235c93a5623f929ea88834aa34c2f1",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAUUlEQVR42mMYBcMe/H/j/x+Eydb875rl/49zVcGGkKoZrnFvlhLIININoUAzAojXsPwHYbI0evVr/A9drQuiybYdZgAIk+cSkAFwb5ADiLEZALIzTU6CcaDcAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/dandelion.png"
+    },
+    {
+      "name": "dark_oak_log",
+      "translation_key": "block.minecraft.dark_oak_log",
+      "sha": "9992db20f8993c07a05ede329d3afb1c3e49b6db",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEU/MR1YRChKOB4zJxUwJRMpIBHj3MsTAAAAaElEQVR42gXBwQ3DIBREwSd2/90SKWAl8B0lDRAqcPpvJjM4lWpHuFevtkV9qttb3LJUezBV6nLInu7TYe2xEof15M1Q8I+3xgh8WZp5oKnkPLiprro2L8bdi8W142Egh9s+kLOnOfoDKZ4L2kN8RTwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/dark_oak_log.png"
+    },
+    {
+      "name": "dark_oak_wood",
+      "translation_key": "block.minecraft.dark_oak_wood",
+      "sha": "9992db20f8993c07a05ede329d3afb1c3e49b6db",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEU/MR1YRChKOB4zJxUwJRMpIBHj3MsTAAAAaElEQVR42gXBwQ3DIBREwSd2/90SKWAl8B0lDRAqcPpvJjM4lWpHuFevtkV9qttb3LJUezBV6nLInu7TYe2xEof15M1Q8I+3xgh8WZp5oKnkPLiprro2L8bdi8W142Egh9s+kLOnOfoDKZ4L2kN8RTwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/dark_oak_log.png"
+    },
+    {
+      "name": "gravel",
+      "translation_key": "block.minecraft.gravel",
+      "sha": "9551021225bb0ab0848b01f8bc5bf3aaa85d9426",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEWBf39ya2lkW1uWjo6xoqKwrq6Xl5eJgX4xLozLAAAAaklEQVR42gXBgQHDQBACILxvdP+NC24vqUaoKGGRs63ILVtZs2ImpTFkfi9BTsfJu2z1tcRyj69pd0E7XVlCp6uw5fQLlnyVGhmxdjmV6aFbP8mokEH3e2nVllPzkLLOlnhbbhW/F8xE/AGAXALc0uZRQgAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/gravel.png"
+    },
+    {
+      "name": "jungle_log",
+      "translation_key": "block.minecraft.jungle_log",
+      "sha": "a9ca8c6e41b667d4aa1f13d8de90ce5e6939937a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVZRhpANhJQPxZ9XSZUTRpjWCB2ZiY+MBNoTiBcxdK3AAAAdElEQVR42kWPUQpEMQgDZ6w+vf+Jl0ph86NEgyPMOcTVzMBKQcBuRc2v3B7PMAOzsQ2Ca6GS9SXAnWSltt3NDMPb5pzh7/vcBdG+BUAj6qu8NezmqwLmiqz6wIWKwGhnUDg7TlSZy5BEqMCD3Lu+bx/BQ44ffPMC2QAEy4cAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/jungle_log.png"
+    },
+    {
+      "name": "jungle_wood",
+      "translation_key": "block.minecraft.jungle_wood",
+      "sha": "a9ca8c6e41b667d4aa1f13d8de90ce5e6939937a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVZRhpANhJQPxZ9XSZUTRpjWCB2ZiY+MBNoTiBcxdK3AAAAdElEQVR42kWPUQpEMQgDZ6w+vf+Jl0ph86NEgyPMOcTVzMBKQcBuRc2v3B7PMAOzsQ2Ca6GS9SXAnWSltt3NDMPb5pzh7/vcBdG+BUAj6qu8NezmqwLmiqz6wIWKwGhnUDg7TlSZy5BEqMCD3Lu+bx/BQ44ffPMC2QAEy4cAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/jungle_log.png"
+    },
+    {
+      "name": "light_gray_dye",
+      "translation_key": "item.minecraft.light_gray_dye",
+      "sha": "0832f5c9451ba5c4c20e1664a080de935db1ea1b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAIVBMVEUAAABhYHDJyc2oqK6Hh5ROTVqwpnuZh11uSjuKblc4HhsqV8ZcAAAAAXRSTlMAQObYZgAAAFtJREFUeNoFwbEBwyAQADEduGL/WV3FfCQAAAAAACogiHQHFlqlgAWT+gZEFT4Mm/aILAjtGTTdsThGNIXlXKll5Tk6M98A2vXoxhCPxPEz7OQVHD/ZXgQcvOAP4RscXxOad78AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/light_gray_dye.png"
+    },
+    {
+      "name": "lily_of_the_valley",
+      "translation_key": "block.minecraft.lily_of_the_valley",
+      "sha": "90606f2097eeffeb92e62f0b819faefcf5ec731c",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAAD////n5+fY2Nh/wFlksTJQki83fxMPqLYtAAAAAXRSTlMAQObYZgAAAEJJREFUeNpjIA64BEBoRgU2KMMgIQEmlMAAYjIZmhSwBYAYBgzprAEQufIUGMO1AKK8LAxqZGk6lFFeAGUUMDAwAAABRAoBOhrAWAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/lily_of_the_valley.png"
+    },
+    {
+      "name": "magenta_dye",
+      "translation_key": "item.minecraft.magenta_dye",
+      "sha": "8273c6753124531e9d304e4c958d10b426f6eb80",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAAB5P5LnnOHKbcSuT6hrIWaKbleZh12wpns4Hhsq703eAAAAAXRSTlMAQObYZgAAAFtJREFUeNoFwbFhAgEQBDHNgYPvv1giWEsAAAAAAKBCALrZBLLC5qAKenOAjoajjutaeCurjYYD26D9OS51XUHPdwZrp9fb69eXqfISj/mNvHwEj5nzQcCDD/gH8cAgT/+cWtIAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/magenta_dye.png"
+    },
+    {
+      "name": "mangrove_log",
+      "translation_key": "block.minecraft.mangrove_log",
+      "sha": "a7f14934e5c7484dc890d0c22f3eb8c81840eae9",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEVnUjBaSCxOPydENSI8LyOSFTV2AAAAX0lEQVR42gXBAQHDMAwDwXdHIDKCWUawuAjW8MfUO1wQImkXnjNkkUoCu6fIobctSZBKf69ipgTdPFKP941WpLI344LQ4fy9Qn3j0ue3JAi7cgE59mWRvec8WThKlvwCnN8NQ9qjvpMAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/mangrove_log.png"
+    },
+    {
+      "name": "mangrove_wood",
+      "translation_key": "block.minecraft.mangrove_wood",
+      "sha": "a7f14934e5c7484dc890d0c22f3eb8c81840eae9",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEVnUjBaSCxOPydENSI8LyOSFTV2AAAAX0lEQVR42gXBAQHDMAwDwXdHIDKCWUawuAjW8MfUO1wQImkXnjNkkUoCu6fIobctSZBKf69ipgTdPFKP941WpLI344LQ4fy9Qn3j0ue3JAi7cgE59mWRvec8WThKlvwCnN8NQ9qjvpMAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/mangrove_log.png"
+    },
+    {
+      "name": "oak_log",
+      "translation_key": "block.minecraft.oak_log",
+      "sha": "ddc88abc3d7f70963715f50c63701b2fb40fc992",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEV0WjaYeEmRcUJfSitMPSY4Kxi/mP6UAAAAaElEQVR42gXBwQ3DIBREwSd2/90SKWAl8B0lDRAqcPpvJjM4lWpHuFevtkV9qttb3LJUezBV6nLInu7TYe2xEof15M1Q8I+3xgh8WZp5oKnkPLiprro2L8bdi8W142Egh9s+kLOnOfoDKZ4L2kN8RTwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/oak_log.png"
+    },
+    {
+      "name": "oak_wood",
+      "translation_key": "block.minecraft.oak_wood",
+      "sha": "ddc88abc3d7f70963715f50c63701b2fb40fc992",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEV0WjaYeEmRcUJfSitMPSY4Kxi/mP6UAAAAaElEQVR42gXBwQ3DIBREwSd2/90SKWAl8B0lDRAqcPpvJjM4lWpHuFevtkV9qttb3LJUezBV6nLInu7TYe2xEof15M1Q8I+3xgh8WZp5oKnkPLiprro2L8bdi8W142Egh9s+kLOnOfoDKZ4L2kN8RTwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/oak_log.png"
+    },
+    {
+      "name": "orange_dye",
+      "translation_key": "item.minecraft.orange_dye",
+      "sha": "4f746d2b8c7b331469d26906bc171874a54ef67e",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAACzVQDQdRTzmxn8yXWUQQJXKyOZh12wpntuSjuKblc4HhsYUooFAAAAAXRSTlMAQObYZgAAAGNJREFUeNqNzEESAyEIRFG7W6LI/e8bMVip2Q279ylobwfA070Lj6AsAP4W1TOWKZHbRD3oJNWZrpAnEu0XKJ5CnBAOnvW2x/ZyIynK7OMrWsSYlpNcEXkTcy73y1ZpjOJNl1/kqgLN7AvDMAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/orange_dye.png"
+    },
+    {
+      "name": "orange_tulip",
+      "translation_key": "block.minecraft.orange_tulip",
+      "sha": "3657204d96dfc6279cb24ed4d09d5600e0e7e053",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAADxnSXTfTJVqy29aiJSmi5KjygXfARlYKGaAAAAAXRSTlMAQObYZgAAADpJREFUeNpjwA8EBKAMQQUow8kBymCBqWFng9Bs7OEQBjObOZSRDmWwmkMZbGbhUF3JBegMdgYGBgYA4bQE3W3fEmsAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/orange_tulip.png"
+    },
+    {
+      "name": "oxeye_daisy",
+      "translation_key": "block.minecraft.oxeye_daisy",
+      "sha": "1ca1cf1d50bdcc7838f93a79e35c851c2d57421b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAD39/fW6Oj/7E/+1jn1uiebvb3xnSVVqy1Smi4XfASlTh/ZAAAAAXRSTlMAQObYZgAAAEBJREFUeNpjwAoSFSA0k6IQhKEY4pQAZgg6BwqAGUkhhQoQNYJKDFBFCVAG5wIogwNKc82AmbyCCya1AF0xWAYAFzwH4CPK+UcAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/oxeye_daisy.png"
+    },
+    {
+      "name": "pink_tulip",
+      "translation_key": "block.minecraft.pink_tulip",
+      "sha": "06ceef545a672814f3fc6ef9b20e13afe454d46a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAGFBMVEUAAAD24v/rxf3kr/RVqy1Smi5KjygXfAQokMEAAAAAAXRSTlMAQObYZgAAADlJREFUeNpjwA8EFKAMRRjDyADKYIbSbOxQBks4G5Thxg5luKdDGKzu7lDFYVAGQ0gBlJECY4A1AQDvsQUd5qhYbgAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/pink_tulip.png"
+    },
+    {
+      "name": "poppy",
+      "translation_key": "block.minecraft.poppy",
+      "sha": "51975dba840433d76ce5ea4373b027d76d7361de",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAVklEQVR42mMYBXQAbw10/s9WkvpPlsb9qppgzTA2yZpLlJnBNMmuAGmAYbK9ALJZwU3tv1qU6n+KAtGrX2MoGoDsd+0CLTAN4oMwSYbAaBibXJfgNQAAH2VCe7wPV9gAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/poppy.png"
+    },
+    {
+      "name": "red_tulip",
+      "translation_key": "block.minecraft.red_tulip",
+      "sha": "a692e6236d026c7fc49f2d82a6735cf0b6b15c4b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAG1BMVEUAAABVqy3/RUBSmi5KjyjtMCy/JSkXfASbIhpcLhjbAAAAAXRSTlMAQObYZgAAAEJJREFUeNpjwA8CAqCMoAQILZDaAGEIc0BlDIuhDEZHBnEwg0WYsQDKcIQw2J3NGSAMR3eo6sICKKMYxmBnYGBgAADF5geLCht14AAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/red_tulip.png"
+    },
+    {
+      "name": "spruce_log",
+      "translation_key": "block.minecraft.spruce_log",
+      "sha": "7b3a11b8dd0a540e628407d86a3fe52c332b313c",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEU7JxNVOh9NMxcxHgsuHAouFginnvcOAAAAaElEQVR42gXBwQ3DIBREwSd2/91SKGAl8J1QAYpSgNN/M5lBqVTbRr16tWXqW11a5rbsWpPhcrdC1lAfCmfNkyicJx+mg358PGfgzfHIA81l5UHNddW1eDHvXhyuFU0B2dzShuw1xPYfHrgLgTont60AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/spruce_log.png"
+    },
+    {
+      "name": "spruce_wood",
+      "translation_key": "block.minecraft.spruce_wood",
+      "sha": "7b3a11b8dd0a540e628407d86a3fe52c332b313c",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEU7JxNVOh9NMxcxHgsuHAouFginnvcOAAAAaElEQVR42gXBwQ3DIBREwSd2/91SKGAl8J1QAYpSgNN/M5lBqVTbRr16tWXqW11a5rbsWpPhcrdC1lAfCmfNkyicJx+mg358PGfgzfHIA81l5UHNddW1eDHvXhyuFU0B2dzShuw1xPYfHrgLgTont60AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/spruce_log.png"
+    },
+    {
+      "name": "stripped_acacia_log",
+      "translation_key": "block.minecraft.stripped_acacia_log",
+      "sha": "29cca3ad04c155e1c0a45ac4ae5a17b2ab2d34ea",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAABbklEQVQoz23Sa2rCQBDA8dwqJpuHx8iaxE3qnfzSiq0EUav1DbYilNKD9b87sBVaGELE+e08NsG4CPe1Oph0V6pDqZZFfG4yebmajDi32WaoLk22HMQkB5MiXFXxdphg1k3uwanNPXgq40OdAKYC5mXMAd+jvgedjjwAz6o/YGtSAbcm8wBsn7UFBGCuw2Cqe2jApc0FvLf5gh7cSACpQMyHqZ0BB6AIBy/K5HPUv7kZCPoRsGY8k5JjwaMOPSC+Rn16k2xhNoxdUVdE60oFYzfDbBBthons5x7cHmyFo0mJrujZCswwd1uTCnKkfwEQAmY6tIBsAbcml7x7KdVY+tHPIC2tKnW1K8ovJvsXEGxpeg/4D7O/641muAQr6+QXMAPZWwcIATwZGvDhjgC8DhRHu5vW4bPuAXauAVri+l50BOAngG9pWSrARMCzW9ZbnQAIAXwUGKlpv1aTdLpHjH1LJ5N5QEsAwgOZgWziB6vGR4RRs7OpAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_acacia_log.png"
+    },
+    {
+      "name": "stripped_acacia_wood",
+      "translation_key": "block.minecraft.stripped_acacia_wood",
+      "sha": "29cca3ad04c155e1c0a45ac4ae5a17b2ab2d34ea",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAABbklEQVQoz23Sa2rCQBDA8dwqJpuHx8iaxE3qnfzSiq0EUav1DbYilNKD9b87sBVaGELE+e08NsG4CPe1Oph0V6pDqZZFfG4yebmajDi32WaoLk22HMQkB5MiXFXxdphg1k3uwanNPXgq40OdAKYC5mXMAd+jvgedjjwAz6o/YGtSAbcm8wBsn7UFBGCuw2Cqe2jApc0FvLf5gh7cSACpQMyHqZ0BB6AIBy/K5HPUv7kZCPoRsGY8k5JjwaMOPSC+Rn16k2xhNoxdUVdE60oFYzfDbBBthons5x7cHmyFo0mJrujZCswwd1uTCnKkfwEQAmY6tIBsAbcml7x7KdVY+tHPIC2tKnW1K8ovJvsXEGxpeg/4D7O/641muAQr6+QXMAPZWwcIATwZGvDhjgC8DhRHu5vW4bPuAXauAVri+l50BOAngG9pWSrARMCzW9ZbnQAIAXwUGKlpv1aTdLpHjH1LJ5N5QEsAwgOZgWziB6vGR4RRs7OpAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_acacia_log.png"
+    },
+    {
+      "name": "stripped_birch_log",
+      "translation_key": "block.minecraft.stripped_birch_log",
+      "sha": "7e081cef60d63ee7e5cc6f24c9369975a33aae7d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAh1BMVEXTxIfSw4bSwobRwYTRwITRwIPQvoLPvYHPvIDOvIDNvIHOu3/Oun/NuH3MuH3MtnzLtnvKtnvLtXrHtn7KtHrJtHnKs3nGtHzJs3jHs3jIsnfHsXfHsXbIsHbHsHbGsHbGr3TGrnTErHLDrHLAq3K6qHS4qHW+pm26omm1oGq0oGq2nWWxmGCYq98xAAAAvElEQVR42gXBC0LCQAwE0BELa4QohuIHrNjB0ZTs/c/ne+gMC0aziAj2RGda0HbGsCCFhZkTrQ0+WYiCflM8DwN8stA1sdwoOgCfIloW6taoRtA9XNdC/TRu2vjtzelKQZfkxkd6O9vbSxZ06dw8jOZOG+y6QKHD5n409xEDVFj+8rAaTvtPHxOpQs/E6u60p3t+qHf0lPD4viOdohaUqKd5Xh/p7qyCZJzn53U7egSr0CX7et1u2zaCVcs/8SwYu4CpdRIAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_birch_log.png"
+    },
+    {
+      "name": "stripped_birch_wood",
+      "translation_key": "block.minecraft.stripped_birch_wood",
+      "sha": "7e081cef60d63ee7e5cc6f24c9369975a33aae7d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAh1BMVEXTxIfSw4bSwobRwYTRwITRwIPQvoLPvYHPvIDOvIDNvIHOu3/Oun/NuH3MuH3MtnzLtnvKtnvLtXrHtn7KtHrJtHnKs3nGtHzJs3jHs3jIsnfHsXfHsXbIsHbHsHbGsHbGr3TGrnTErHLDrHLAq3K6qHS4qHW+pm26omm1oGq0oGq2nWWxmGCYq98xAAAAvElEQVR42gXBC0LCQAwE0BELa4QohuIHrNjB0ZTs/c/ne+gMC0aziAj2RGda0HbGsCCFhZkTrQ0+WYiCflM8DwN8stA1sdwoOgCfIloW6taoRtA9XNdC/TRu2vjtzelKQZfkxkd6O9vbSxZ06dw8jOZOG+y6QKHD5n409xEDVFj+8rAaTvtPHxOpQs/E6u60p3t+qHf0lPD4viOdohaUqKd5Xh/p7qyCZJzn53U7egSr0CX7et1u2zaCVcs/8SwYu4CpdRIAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_birch_log.png"
+    },
+    {
+      "name": "stripped_cherry_log",
+      "translation_key": "block.minecraft.stripped_cherry_log",
+      "sha": "c60455bef3429a58171601682619234c0eee7425",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEXNhYDfnKTcmJ7ZlJnWj5PSiY3JfXkHWugUAAAAcElEQVR42gXBsRHCMBAEwBsEzk0Jd67g/5Vr9FIFSMQO6L8GdvFDN2UcKOFOn1/AeKWpYacG56dinfSra6JQRveN++kM5sTLGOgMFJk6A1guu7oa1khWuLCN59viwMNppBpK20lFQ4nuwxW401RX7j+W1xeuwEsUOwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/stripped_cherry_log.png"
+    },
+    {
+      "name": "stripped_cherry_wood",
+      "translation_key": "block.minecraft.stripped_cherry_wood",
+      "sha": "c60455bef3429a58171601682619234c0eee7425",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEXNhYDfnKTcmJ7ZlJnWj5PSiY3JfXkHWugUAAAAcElEQVR42gXBsRHCMBAEwBsEzk0Jd67g/5Vr9FIFSMQO6L8GdvFDN2UcKOFOn1/AeKWpYacG56dinfSra6JQRveN++kM5sTLGOgMFJk6A1guu7oa1khWuLCN59viwMNppBpK20lFQ4nuwxW401RX7j+W1xeuwEsUOwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/stripped_cherry_log.png"
+    },
+    {
+      "name": "stripped_crimson_hyphae",
+      "translation_key": "block.minecraft.stripped_crimson_hyphae",
+      "sha": "e4ca2c6022bcacb5916ede309498c6be4be6a992",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEWJOVugRGiWPmKCOFqAOFN+NFJ4LEknEG74AAAAd0lEQVR42gXBsQ3DMAwEwOeT8gJZQGKU3giQnoAl1UbguE5h7b+C76Cont0MsVZnsYE9LFNSx7W2THk1HNsbTg8kLShSA4sWFmjHsjm96sBsLlL5gWkWOE8kBcNx4k9lq9ZxfR9u1ifS/swSv4kllIxjIDmcmeMGavwQWRDe++0AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_crimson_stem.png"
+    },
+    {
+      "name": "stripped_crimson_stem",
+      "translation_key": "block.minecraft.stripped_crimson_stem",
+      "sha": "e4ca2c6022bcacb5916ede309498c6be4be6a992",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEWJOVugRGiWPmKCOFqAOFN+NFJ4LEknEG74AAAAd0lEQVR42gXBsQ3DMAwEwOeT8gJZQGKU3giQnoAl1UbguE5h7b+C76Cont0MsVZnsYE9LFNSx7W2THk1HNsbTg8kLShSA4sWFmjHsjm96sBsLlL5gWkWOE8kBcNx4k9lq9ZxfR9u1ifS/swSv4kllIxjIDmcmeMGavwQWRDe++0AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_crimson_stem.png"
+    },
+    {
+      "name": "stripped_dark_oak_log",
+      "translation_key": "block.minecraft.stripped_dark_oak_log",
+      "sha": "c9bdfcce674b21b67e9d34e07ca6ce0ba4962a5b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVSPydQPSZOPCVKOiRJOSRIOSRIOCRFNiM7MCDAZEHZAAAAdUlEQVR42gXBgQHCIBAEsHBfrPtvW8uDSb7Xzc2U6apvXG77ngxBnAbY+xC9ZP30x3ENobbpHWyIahzlEiXIXPQyPYQwjGJLn2A5AoUwz2OkxxO7hC5zaIQRXW8UBzeByWuUnxbwMPtaB1Gy8wofSmhkqkXzByNxMGsCI+AyAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_dark_oak_log.png"
+    },
+    {
+      "name": "stripped_dark_oak_wood",
+      "translation_key": "block.minecraft.stripped_dark_oak_wood",
+      "sha": "c9bdfcce674b21b67e9d34e07ca6ce0ba4962a5b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVSPydQPSZOPCVKOiRJOSRIOSRIOCRFNiM7MCDAZEHZAAAAdUlEQVR42gXBgQHCIBAEsHBfrPtvW8uDSb7Xzc2U6apvXG77ngxBnAbY+xC9ZP30x3ENobbpHWyIahzlEiXIXPQyPYQwjGJLn2A5AoUwz2OkxxO7hC5zaIQRXW8UBzeByWuUnxbwMPtaB1Gy8wofSmhkqkXzByNxMGsCI+AyAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_dark_oak_log.png"
+    },
+    {
+      "name": "stripped_jungle_log",
+      "translation_key": "block.minecraft.stripped_jungle_log",
+      "sha": "e2360156151ee38e1df3d7b68557c329c53294ca",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEW/kWW7jWG0hlqugFSfhE2bgEmXfEW4xCwdAAAAd0lEQVR42gVAwRGCMBBcO+AC+jZHwp8cwz/xpABl+Ovo9l8CA6qas02wImR6G2ijDC0f+O+PpXoZIWGvGuXAS6/JXDN+kPtQnwS9BkjeAFFtzg6dzZdbSEQMC8ViRRKJHntDDaMF5QRS+vkzJHzRqW9eUHRd6bQTPt8ZFm/eGgwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_jungle_log.png"
+    },
+    {
+      "name": "stripped_jungle_wood",
+      "translation_key": "block.minecraft.stripped_jungle_wood",
+      "sha": "e2360156151ee38e1df3d7b68557c329c53294ca",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEW/kWW7jWG0hlqugFSfhE2bgEmXfEW4xCwdAAAAd0lEQVR42gVAwRGCMBBcO+AC+jZHwp8cwz/xpABl+Ovo9l8CA6qas02wImR6G2ijDC0f+O+PpXoZIWGvGuXAS6/JXDN+kPtQnwS9BkjeAFFtzg6dzZdbSEQMC8ViRRKJHntDDaMF5QRS+vkzJHzRqW9eUHRd6bQTPt8ZFm/eGgwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_jungle_log.png"
+    },
+    {
+      "name": "stripped_mangrove_log",
+      "translation_key": "block.minecraft.stripped_mangrove_log",
+      "sha": "e7c3ce46a09f7018028b6fa1c8e6ea0bcb762318",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEV6NzF1MTFvLi1tLC2ARTN6PS/JSSQlAAAAYElEQVR42gXBgQHAMAzDIJxO/788sO0tZezOMSi2Pe9UbZSNTbbyxrz5iqbsTEXl+zLvbpRlNpvK3q0yE2WV3bkRtZWdsSnuKFP1fZHdI0pV2Tx2m4rtDMVGmXejeG/DDxTdAgyEpx3iAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_mangrove_log.png"
+    },
+    {
+      "name": "stripped_mangrove_wood",
+      "translation_key": "block.minecraft.stripped_mangrove_wood",
+      "sha": "e7c3ce46a09f7018028b6fa1c8e6ea0bcb762318",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEV6NzF1MTFvLi1tLC2ARTN6PS/JSSQlAAAAYElEQVR42gXBgQHAMAzDIJxO/788sO0tZezOMSi2Pe9UbZSNTbbyxrz5iqbsTEXl+zLvbpRlNpvK3q0yE2WV3bkRtZWdsSnuKFP1fZHdI0pV2Tx2m4rtDMVGmXejeG/DDxTdAgyEpx3iAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_mangrove_log.png"
+    },
+    {
+      "name": "stripped_oak_log",
+      "translation_key": "block.minecraft.stripped_oak_log",
+      "sha": "dcd8427ed7b8fc5f857b21c40686ef31baad35ea",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAb1BMVEXBombCoWa/n2O/nmK/nmHAnWK+nV+9nF+8m126l1q5lVi2k1izk1i2klW0kVizkFewjlWujlKtjVetjVKsi1KniU+jg0mjgkmjgUqigUmigEuggEidgEebfEeafEWZfEObekWYe0WYekSTdUSRdUHJhwd1AAAAqElEQVR42g3DS07DMBQAwPFzfk0EZcENuP/J2BSVNH8bRpr81dXW/cp5kIcppqCH1F5OujF2PlLVKD1jpHBjUsDJHCfMN4WmfvuMcd2W+aSe5fBGGKmUwthnr6CvGv/PHm3sr6wme3tWHvmIblvbyJjMtG2knlsqTV8u0RL70wJ60zmsVxje7Y60mQzDvUSXL0lqPJpt4ArjFjSHBuvPGHWZFw78ejz5A6qfR5OHsZUOAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_oak_log.png"
+    },
+    {
+      "name": "stripped_oak_wood",
+      "translation_key": "block.minecraft.stripped_oak_wood",
+      "sha": "dcd8427ed7b8fc5f857b21c40686ef31baad35ea",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAb1BMVEXBombCoWa/n2O/nmK/nmHAnWK+nV+9nF+8m126l1q5lVi2k1izk1i2klW0kVizkFewjlWujlKtjVetjVKsi1KniU+jg0mjgkmjgUqigUmigEuggEidgEebfEeafEWZfEObekWYe0WYekSTdUSRdUHJhwd1AAAAqElEQVR42g3DS07DMBQAwPFzfk0EZcENuP/J2BSVNH8bRpr81dXW/cp5kIcppqCH1F5OujF2PlLVKD1jpHBjUsDJHCfMN4WmfvuMcd2W+aSe5fBGGKmUwthnr6CvGv/PHm3sr6wme3tWHvmIblvbyJjMtG2knlsqTV8u0RL70wJ60zmsVxje7Y60mQzDvUSXL0lqPJpt4ArjFjSHBuvPGHWZFw78ejz5A6qfR5OHsZUOAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/stripped_oak_log.png"
+    },
+    {
+      "name": "stripped_spruce_log",
+      "translation_key": "block.minecraft.stripped_spruce_log",
+      "sha": "1c7f276b0d88b69ccf23626cd4e6aa6147427390",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVhUS2GYjiCYDh+Xjh9XTd5WzdwWTRsWDNnVjFHHnNaAAAAeUlEQVR42gXBgQHDQBDCMJ6eifefuFLirlw3eGrC+jiG9zBJeew6PWpiobuHnDURj+39uMpn1If0B9UvibzTVso3k9GbPH/vmMnWbjx/HJ/JRkef4fySbAL9NWIShzxK43PGTUsBjyVObKl4XRJ3vIrYt8RxjyfKQ/92JASvL4xaTQAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/stripped_spruce_log.png"
+    },
+    {
+      "name": "stripped_spruce_wood",
+      "translation_key": "block.minecraft.stripped_spruce_wood",
+      "sha": "1c7f276b0d88b69ccf23626cd4e6aa6147427390",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEVhUS2GYjiCYDh+Xjh9XTd5WzdwWTRsWDNnVjFHHnNaAAAAeUlEQVR42gXBgQHDQBDCMJ6eifefuFLirlw3eGrC+jiG9zBJeew6PWpiobuHnDURj+39uMpn1If0B9UvibzTVso3k9GbPH/vmMnWbjx/HJ/JRkef4fySbAL9NWIShzxK43PGTUsBjyVObKl4XRJ3vIrYt8RxjyfKQ/92JASvL4xaTQAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/stripped_spruce_log.png"
+    },
+    {
+      "name": "stripped_warped_hyphae",
+      "translation_key": "block.minecraft.stripped_warped_hyphae",
+      "sha": "d8a2c54fe283855fbd1f377a8238c21ed3ff4715",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEU7mZc9qaZEoZ82lI4xjYwxi4UuhXjAm0TWAAAAd0lEQVR42gXBsQ3DMAwEwOeT8gJZQGKU3giQnoAl1UbguE5h7b+C76Cont0MsVZnsYE9LFNSx7W2THk1HNsbTg8kLShSA4sWFmjHsjm96sBsLlL5gWkWOE8kBcNx4k9lq9ZxfR9u1ifS/swSv4kllIxjIDmcmeMGavwQWRDe++0AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_warped_stem.png"
+    },
+    {
+      "name": "stripped_warped_stem",
+      "translation_key": "block.minecraft.stripped_warped_stem",
+      "sha": "d8a2c54fe283855fbd1f377a8238c21ed3ff4715",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEU7mZc9qaZEoZ82lI4xjYwxi4UuhXjAm0TWAAAAd0lEQVR42gXBsQ3DMAwEwOeT8gJZQGKU3giQnoAl1UbguE5h7b+C76Cont0MsVZnsYE9LFNSx7W2THk1HNsbTg8kLShSA4sWFmjHsjm96sBsLlL5gWkWOE8kBcNx4k9lq9ZxfR9u1ifS/swSv4kllIxjIDmcmeMGavwQWRDe++0AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/stripped_warped_stem.png"
+    },
+    {
+      "name": "torchflower",
+      "translation_key": "block.minecraft.torchflower",
+      "sha": "e068536b67db3f7726821eadb222739b03a04586",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAKlBMVEUAAABlLXD84lf2uSfeiyXQMRTocnKhJhBlh26jin8TRTIcWzonhF1GWGax2zjLAAAAAXRSTlMAQObYZgAAAGFJREFUeNoFwYkBgkAQBLDMISj79N+uCYADADgHALjOBThAOMAHkAAA1+d5ABDP/dwAEPcXuwlg3cwESbJ6XjMLZGf0O9MA3T31m2YTErqnunoDklU91QWgqqurAKCqC/gD7p8CzHp0JmAAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/torchflower.png"
+    },
+    {
+      "name": "warped_hyphae",
+      "translation_key": "block.minecraft.warped_hyphae",
+      "sha": "9604ee25df788ef12d51e9aab69a532f7904b63d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAABQBAMAAADiheg+AAAAGFBMVEUUlW8RgGYTbGgWYVtWLD5FLVxLJzdEITEdbfHWAAABeklEQVR42l3SO27sMAyFYTbG1PcCTFageAEB4w1oNK1EIlKbh+2px4o0248edgKkY/mB54e7XQnzFuDuMuEqAZg8j5dXBafPkJShf+DPtNDMCF9nMuKTAtEyn4k9PBnJWmiFMSXKy6TBbatQJAMWvy4i/gp49TrSmODpM8wSMIFnySpbhqRicH5BuON1slgZfHikelwAIS/FM8D4x6N+PbZ5xMPD4XlsnlEDx+LZlAGm4nHFQ9WjTglePsLMzeMkY3YCaWgetXti91C+dQ+ttnumyyvCVDxk6P/uke5hnwhE83xG9vBiXNZuWGFKCfPyqEHianFDA1I8jnfPpsbiea8e6h7KUjyFIH4huKvrJFQ9Uj2xe1TdS/pe1Dxo6Ll5cBYqHmVs97jikeqxWTMdnql5nIrUPSzHf2jqHmkePjzq8FDzHHvd6lH34gCM3p1qP9PbjwcX1T1o+MdDzcN/+uG49+PU3s9weB5aP6p4pHqcg0TNMzQP0y18A68gxKlr9lFOAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/warped_stem.png"
+    },
+    {
+      "name": "warped_stem",
+      "translation_key": "block.minecraft.warped_stem",
+      "sha": "9604ee25df788ef12d51e9aab69a532f7904b63d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAABQBAMAAADiheg+AAAAGFBMVEUUlW8RgGYTbGgWYVtWLD5FLVxLJzdEITEdbfHWAAABeklEQVR42l3SO27sMAyFYTbG1PcCTFageAEB4w1oNK1EIlKbh+2px4o0248edgKkY/mB54e7XQnzFuDuMuEqAZg8j5dXBafPkJShf+DPtNDMCF9nMuKTAtEyn4k9PBnJWmiFMSXKy6TBbatQJAMWvy4i/gp49TrSmODpM8wSMIFnySpbhqRicH5BuON1slgZfHikelwAIS/FM8D4x6N+PbZ5xMPD4XlsnlEDx+LZlAGm4nHFQ9WjTglePsLMzeMkY3YCaWgetXti91C+dQ+ttnumyyvCVDxk6P/uke5hnwhE83xG9vBiXNZuWGFKCfPyqEHianFDA1I8jnfPpsbiea8e6h7KUjyFIH4huKvrJFQ9Uj2xe1TdS/pe1Dxo6Ll5cBYqHmVs97jikeqxWTMdnql5nIrUPSzHf2jqHmkePjzq8FDzHHvd6lH34gCM3p1qP9PbjwcX1T1o+MdDzcN/+uG49+PU3s9weB5aP6p4pHqcg0TNMzQP0y18A68gxKlr9lFOAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/warped_stem.png"
+    },
+    {
+      "name": "white_tulip",
+      "translation_key": "block.minecraft.white_tulip",
+      "sha": "41de7ac6fe1b1a75b8c0727e7f61d5f714e1b212",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAAXfARKjyibvb3W6Oj39/dSmi5Vqy3OF0N+AAAAAXRSTlMAQObYZgAAAD5JREFUeNqdzjEWADAMAVDShvvfuGtkrM0fPPhO4y7oBeceLAEYQJQDRCeY1miG5bFRliUgpJgTyg5Wwnj1AFPpAMRprKq+AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/white_tulip.png"
+    },
+    {
+      "name": "wither_rose",
+      "translation_key": "block.minecraft.wither_rose",
+      "sha": "4477bf6558bee2f0ba6b91904eae29f1bfcd9436",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAAA4RRpCNS4sNRclLhIqHxkTKAshGhYPIQgaExAXEhDgp1IIAAAAAXRSTlMAQObYZgAAADhJREFUeNpjIBUwqUIZWloBEMb08AkQBmclTFEDjOFoAKENTQTBNKOYASOEweAAU5MApZmTGRgYADKiBYJVleabAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/wither_rose.png"
+    },
+    {
+      "name": "flint",
+      "translation_key": "item.minecraft.flint",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAAiICAuLS09PDxWVlZ/f3+oqKgODg6qZiS2AAAAAXRSTlMAQObYZgAAAFFJREFUeNqNzzEKwDAMBMHcnuz7/48DwgQbUljdLCqk534knTbKYbuyGVeNyuFZzr4/bZFlqGHzBaAtVVYwbY8OkQGJdhcA9kMiYbu9Ss//ky+kFgF8SKZeZwAAAABJRU5ErkJggg==",
+      "sha": "b0e6b45db89b7ca26fa793c9108265ed4a58963f"
+    },
+    {
+      "name": "melon",
+      "translation_key": "block.minecraft.melon",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAD1BMVEWnrB1vkyNSgRw0eR4yaRwEqHoGAAAATklEQVR42gXBgQHDMAwEIU7ef+T0C5d38p7c0yEY+nIMfgCH0TRrbtEQ4kRAcAAAZwwGXNPCWjgCQRxih744RorQJUDgCAI4AAy7MWMG/rU0HDgJ4AT8AAAAAElFTkSuQmCC",
+      "sha": "abbd927a2e9e23579b77fad169108fa61342788e"
+    },
+    {
+      "name": "beetroot_seeds",
+      "translation_key": "item.minecraft.beetroot_seeds",
+      "sha": "150d3a378cc13c18317152aaba483c87f32244ee",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAXElEQVQ4y2NgGBKgNd/rPwiHumr/J0vzvQ2lYEzQEHSbSNYMU4ysEMSGYbxOBSkgyiZ8BhDSDPMiXkNwGQDTjO5FggFKKIyIDlBkLxIdG9hihOjApDhGiIr7QQEAMdqTSKDthLUAAAAASUVORK5CYII=",
+      "source": "Minecraft 26.3 client assets/minecraft/textures/item/beetroot_seeds.png; client SHA-256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d"
+    }
+  ]
+}

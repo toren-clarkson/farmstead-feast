@@ -1,0 +1,32 @@
+# Local environments, upstream snapshots and generated artifacts
+.cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+/full repos/
+/upstream/
+/logs/
+*.log
+*.zip
+# Private runtime and credentials
+.env
+.env.*
+!.env.example
+server.properties
+rcon*.json
+*.sparkprofile
+*.jks
+*.pem
+*.key
+# Editor and OS state
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local acceptance screenshots and runtime logs
+/reports/client-*.png
+/reports/*.log

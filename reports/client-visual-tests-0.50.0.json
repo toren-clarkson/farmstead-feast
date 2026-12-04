@@ -1,0 +1,31 @@
+{
+  "version": "0.50.0-dev",
+  "status": "passed",
+  "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6",
+  "resource_pack_content_sha256": "69a5cb94bb0ca665e54dcb4c6dddb18918a3e374b31bb5b52d0a9e0101cd41bd",
+  "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+  "client": "Installed Minecraft Java 26.3 ARM64, isolated FFVeggieProbe client and private loopback server",
+  "checks": [
+    "Nineteen discovered seed slots and source drawings remain inside blank page margins; working tabs and navigation.",
+    "Fermenting Jar visibly stacks all six ingredient models inside the original glass model.",
+    "White progress arrow aligns with static arrow; all 24 frames also checked pixel by pixel.",
+    "Actual Overnight Oats batch completed and result reached player inventory through normal mouse clicks.",
+    "Dense bright completion cluster persists with ready output; effect clears after output collection.",
+    "Dumpling Medley item and placed seven-serving model render with original assets.",
+    "No missing model/texture messages in the client log.",
+    "Normal Egg for blue-only discovery, independent flags, exact year/quarter-year spiriting and full 1200-tick fermentation validated on both native Paper builds."
+  ],
+  "screenshots": {
+    "client-seed-margins-0.50.0.png": "f95b837698788d702e97ed4208d53e2899f4fc84513bd4772ec40db4aa4006f2",
+    "client-fermenting-jar-0.50.0.png": "48ac317babb3c2242409dc902cfd2c2d02926f5659eb394b18ee147d28eef506",
+    "client-fermenting-gui-0.50.0.png": "d76c811f255d2b53d1202862ab6163f41c9ecd6b57b7b46b584837bebffbbde3",
+    "client-fermenting-ready-0.50.0.png": "59262b19f5578aa2b86e4b16acc9a99ba5c06a97870b94a46006b856c2dc0572",
+    "client-dumpling-medley-0.50.0.png": "1a54b90beed0683a334818f03ea1b574d3e74075cca0d80f343e0988c5db7f1e"
+  },
+  "missing_asset_errors": [],
+  "limits": [
+    "No multiplayer or long-session soak test.",
+    "Not every crop stage was inspected in the rendered client; source asset coverage and native crop lifecycle checks passed.",
+    "Private visual timing was accelerated for ready-effect inspection; native tests verify the normal full fermentation duration."
+  ]
+}

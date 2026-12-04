@@ -1,0 +1,12 @@
+{
+    "id": "cornbread",
+    "name": "Cornbread",
+    "ingredients": [
+        "cnk:corn",
+        "cnk:dough"
+    ],
+    "nutrition": 7,
+    "saturation": 9.1,
+    "category": "snacks",
+    "tool": "cooking_pot"
+}

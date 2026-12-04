@@ -1,0 +1,13 @@
+{
+    "id": "popcorn",
+    "name": "Popcorn",
+    "ingredients": [
+        "cnk:corn_seeds",
+        "cnk:cooking_oil",
+        "cnk:butter"
+    ],
+    "nutrition": 8,
+    "saturation": 6.4,
+    "category": "snacks",
+    "tool": "cooking_pot"
+}

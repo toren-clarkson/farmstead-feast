@@ -1,0 +1,8 @@
+{
+  "source": "Minecraft Java 26.3 installed client assets",
+  "textures": {
+    "hay_block_top": "99b8063611a6816b67c652f2f847048cd798a9b8858c84b9f597363007153693",
+    "hay_block_side": "394115b283cf1a9b9d4b5bc8581d2678d476021d1a0da6829610c52e8a237027"
+  },
+  "transformation": "16x16 orthographic cube; vanilla top/side pixels sampled with nearest neighbor and face shading 1/.8/.6."
+}

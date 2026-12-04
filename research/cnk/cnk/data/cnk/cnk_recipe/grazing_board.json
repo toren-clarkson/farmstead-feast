@@ -1,0 +1,14 @@
+{
+    "id": "grazing_board",
+    "name": "Grazing Board",
+    "ingredients": [
+        "minecraft:bread",
+        "cnk:cheese",
+        "cnk:any_meat",
+        "cnk:any_fruit"
+    ],
+    "nutrition": 11,
+    "saturation": 14.3,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

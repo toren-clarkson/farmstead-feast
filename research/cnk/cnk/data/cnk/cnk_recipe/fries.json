@@ -1,0 +1,13 @@
+{
+    "id": "fries",
+    "name": "Fries",
+    "ingredients": [
+        "cnk:cooking_oil",
+        "minecraft:potato"
+    ],
+    "nutrition": 7,
+    "saturation": 9.1,
+    "category": "snacks",
+    "tool": "cooking_pot",
+    "plateable": true
+}

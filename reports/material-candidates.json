@@ -1,0 +1,1099 @@
+[
+  {
+    "id": "farmersdelight:cutting/acacia_log",
+    "inputs": [
+      "minecraft:acacia_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_acacia_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/acacia_wood",
+    "inputs": [
+      "minecraft:acacia_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_acacia_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/allium",
+    "inputs": [
+      "minecraft:allium"
+    ],
+    "outputs": [
+      "minecraft:magenta_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/azure_bluet",
+    "inputs": [
+      "minecraft:azure_bluet"
+    ],
+    "outputs": [
+      "minecraft:light_gray_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/birch_log",
+    "inputs": [
+      "minecraft:birch_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_birch_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/birch_wood",
+    "inputs": [
+      "minecraft:birch_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_birch_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/blue_orchid",
+    "inputs": [
+      "minecraft:blue_orchid"
+    ],
+    "outputs": [
+      "minecraft:light_blue_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/cherry_log",
+    "inputs": [
+      "minecraft:cherry_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_cherry_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/cherry_wood",
+    "inputs": [
+      "minecraft:cherry_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_cherry_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/clay",
+    "inputs": [
+      "minecraft:clay"
+    ],
+    "outputs": [
+      "minecraft:clay_ball"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "shovel_dig"
+      },
+      {
+        "tag": "minecraft:shovels"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/cornflower",
+    "inputs": [
+      "minecraft:cornflower"
+    ],
+    "outputs": [
+      "minecraft:blue_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/crimson_hyphae",
+    "inputs": [
+      "minecraft:crimson_hyphae"
+    ],
+    "outputs": [
+      "minecraft:stripped_crimson_hyphae",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/crimson_stem",
+    "inputs": [
+      "minecraft:crimson_stem"
+    ],
+    "outputs": [
+      "minecraft:stripped_crimson_stem",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/dandelion",
+    "inputs": [
+      "minecraft:dandelion"
+    ],
+    "outputs": [
+      "minecraft:yellow_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/dark_oak_log",
+    "inputs": [
+      "minecraft:dark_oak_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_dark_oak_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/dark_oak_wood",
+    "inputs": [
+      "minecraft:dark_oak_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_dark_oak_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/gravel",
+    "inputs": [
+      "minecraft:gravel"
+    ],
+    "outputs": [
+      "minecraft:gravel",
+      "minecraft:flint"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "shovel_dig"
+      },
+      {
+        "tag": "minecraft:shovels"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/ink_sac",
+    "inputs": [
+      "minecraft:ink_sac"
+    ],
+    "outputs": [
+      "minecraft:black_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/jungle_log",
+    "inputs": [
+      "minecraft:jungle_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_jungle_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/jungle_wood",
+    "inputs": [
+      "minecraft:jungle_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_jungle_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/lily_of_the_valley",
+    "inputs": [
+      "minecraft:lily_of_the_valley"
+    ],
+    "outputs": [
+      "minecraft:white_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/mangrove_log",
+    "inputs": [
+      "minecraft:mangrove_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_mangrove_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/mangrove_wood",
+    "inputs": [
+      "minecraft:mangrove_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_mangrove_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/melon",
+    "inputs": [
+      "minecraft:melon"
+    ],
+    "outputs": [
+      "minecraft:melon_slice"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/oak_log",
+    "inputs": [
+      "minecraft:oak_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_oak_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/oak_wood",
+    "inputs": [
+      "minecraft:oak_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_oak_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/orange_tulip",
+    "inputs": [
+      "minecraft:orange_tulip"
+    ],
+    "outputs": [
+      "minecraft:orange_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/oxeye_daisy",
+    "inputs": [
+      "minecraft:oxeye_daisy"
+    ],
+    "outputs": [
+      "minecraft:light_gray_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/pink_tulip",
+    "inputs": [
+      "minecraft:pink_tulip"
+    ],
+    "outputs": [
+      "minecraft:pink_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/poppy",
+    "inputs": [
+      "minecraft:poppy"
+    ],
+    "outputs": [
+      "minecraft:red_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/red_tulip",
+    "inputs": [
+      "minecraft:red_tulip"
+    ],
+    "outputs": [
+      "minecraft:red_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/spruce_log",
+    "inputs": [
+      "minecraft:spruce_log"
+    ],
+    "outputs": [
+      "minecraft:stripped_spruce_log",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/spruce_wood",
+    "inputs": [
+      "minecraft:spruce_wood"
+    ],
+    "outputs": [
+      "minecraft:stripped_spruce_wood",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/torchflower",
+    "inputs": [
+      "minecraft:torchflower"
+    ],
+    "outputs": [
+      "minecraft:orange_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/warped_hyphae",
+    "inputs": [
+      "minecraft:warped_hyphae"
+    ],
+    "outputs": [
+      "minecraft:stripped_warped_hyphae",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/warped_stem",
+    "inputs": [
+      "minecraft:warped_stem"
+    ],
+    "outputs": [
+      "minecraft:stripped_warped_stem",
+      "farmersdelight:tree_bark"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "axe_strip"
+      },
+      {
+        "tag": "minecraft:axes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/white_tulip",
+    "inputs": [
+      "minecraft:white_tulip"
+    ],
+    "outputs": [
+      "minecraft:light_gray_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:cutting/wither_rose",
+    "inputs": [
+      "minecraft:wither_rose"
+    ],
+    "outputs": [
+      "minecraft:black_dye"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "knife_dig"
+      },
+      {
+        "tag": "c:tools/knife"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/acacia_chest_boat",
+    "inputs": [
+      "minecraft:acacia_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:acacia_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/amethyst_block",
+    "inputs": [
+      "minecraft:amethyst_block"
+    ],
+    "outputs": [
+      "minecraft:amethyst_shard"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/bamboo_chest_raft",
+    "inputs": [
+      "minecraft:bamboo_chest_raft"
+    ],
+    "outputs": [
+      "minecraft:bamboo_raft",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/birch_chest_boat",
+    "inputs": [
+      "minecraft:birch_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:birch_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/bricks",
+    "inputs": [
+      "minecraft:bricks"
+    ],
+    "outputs": [
+      "minecraft:brick"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/cherry_chest_boat",
+    "inputs": [
+      "minecraft:cherry_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:cherry_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/chest_minecart",
+    "inputs": [
+      "minecraft:chest_minecart"
+    ],
+    "outputs": [
+      "minecraft:minecart",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/dark_oak_chest_boat",
+    "inputs": [
+      "minecraft:dark_oak_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:dark_oak_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/deepslate",
+    "inputs": [
+      "minecraft:deepslate"
+    ],
+    "outputs": [
+      "minecraft:cobbled_deepslate"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/furnace_minecart",
+    "inputs": [
+      "minecraft:furnace_minecart"
+    ],
+    "outputs": [
+      "minecraft:minecart",
+      "minecraft:furnace"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/hopper_minecart",
+    "inputs": [
+      "minecraft:hopper_minecart"
+    ],
+    "outputs": [
+      "minecraft:minecart",
+      "minecraft:hopper"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/jungle_chest_boat",
+    "inputs": [
+      "minecraft:jungle_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:jungle_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/leather_horse_armor",
+    "inputs": [
+      "minecraft:leather_horse_armor"
+    ],
+    "outputs": [
+      "minecraft:leather"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "shears_dig"
+      },
+      {
+        "tag": "c:tools/shear"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/mangrove_chest_boat",
+    "inputs": [
+      "minecraft:mangrove_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:mangrove_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/nether_bricks",
+    "inputs": [
+      "minecraft:nether_bricks"
+    ],
+    "outputs": [
+      "minecraft:nether_brick"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/oak_chest_boat",
+    "inputs": [
+      "minecraft:oak_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:oak_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/quartz_block",
+    "inputs": [
+      "minecraft:quartz_block"
+    ],
+    "outputs": [
+      "minecraft:quartz"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/saddle",
+    "inputs": [
+      "minecraft:saddle"
+    ],
+    "outputs": [
+      "minecraft:leather",
+      "minecraft:iron_nugget"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "shears_dig"
+      },
+      {
+        "tag": "c:tools/shear"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/spruce_chest_boat",
+    "inputs": [
+      "minecraft:spruce_chest_boat"
+    ],
+    "outputs": [
+      "minecraft:spruce_boat",
+      "minecraft:chest"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/stone",
+    "inputs": [
+      "minecraft:stone"
+    ],
+    "outputs": [
+      "minecraft:cobblestone"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "pickaxe_dig"
+      },
+      {
+        "tag": "minecraft:pickaxes"
+      }
+    ]
+  },
+  {
+    "id": "farmersdelight:salvaging/tnt_minecart",
+    "inputs": [
+      "minecraft:tnt_minecart"
+    ],
+    "outputs": [
+      "minecraft:minecart",
+      "minecraft:tnt"
+    ],
+    "tool": [
+      {
+        "type": "farmersdelight:item_ability",
+        "action": "hoe_dig"
+      },
+      {
+        "tag": "minecraft:hoes"
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+{
+    "id": "tea",
+    "name": "Tea",
+    "ingredients": [
+        "minecraft:leaf_litter",
+        "minecraft:water"
+    ],
+    "nutrition": 2,
+    "saturation": 1,
+    "category": "snacks",
+    "tool": "cooking_pot",
+    "loot_table": "cnk:food/tea"
+}

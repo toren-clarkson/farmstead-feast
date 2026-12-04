@@ -1,0 +1,1345 @@
+{
+  "adds_playable_dimension": false,
+  "source_generation": {
+    "worldgen/configured_feature": {
+      "farmersdelight:patch_brown_mushroom_colony": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:randomized_int_state_provider",
+                  "property": "age",
+                  "source": {
+                    "type": "minecraft:simple_state_provider",
+                    "state": {
+                      "Name": "farmersdelight:brown_mushroom_colony",
+                      "Properties": {
+                        "age": "0"
+                      }
+                    }
+                  },
+                  "values": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": 3,
+                    "min_inclusive": 0
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:mycelium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:brown_mushroom"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:mycelium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_red_mushroom_colony": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:randomized_int_state_provider",
+                  "property": "age",
+                  "source": {
+                    "type": "minecraft:simple_state_provider",
+                    "state": {
+                      "Name": "farmersdelight:red_mushroom_colony",
+                      "Properties": {
+                        "age": "0"
+                      }
+                    }
+                  },
+                  "values": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": 3,
+                    "min_inclusive": 0
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:mycelium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:red_mushroom"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:mycelium",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_sandy_shrub": {
+        "type": "minecraft:random_patch",
+        "config": {
+          "feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:sandy_shrub"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:sand"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 32,
+          "xz_spread": 2,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_beetroots": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_beetroots"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:sand"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:sandy_shrub"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:sand"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_cabbages": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_cabbages"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:sand"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:sandy_shrub"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:sand"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_carrots": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "floor_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:coarse_dirt"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:replaceable",
+                      "offset": [
+                        0,
+                        1,
+                        0
+                      ]
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_carrots"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:short_grass"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_onions": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_onions"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:allium"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_potatoes": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_potatoes"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:fern"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_rice": {
+        "type": "farmersdelight:wild_rice",
+        "config": {
+          "feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_rice",
+                    "Properties": {
+                      "half": "lower",
+                      "waterlogged": "true"
+                    }
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "minecraft:dirt"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 96,
+          "xz_spread": 7,
+          "y_spread": 3
+        }
+      },
+      "farmersdelight:patch_wild_tomatoes": {
+        "type": "farmersdelight:wild_crop",
+        "config": {
+          "primary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "farmersdelight:wild_tomatoes"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "farmersdelight:terrain"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "secondary_feature": {
+            "feature": {
+              "type": "minecraft:simple_block",
+              "config": {
+                "to_place": {
+                  "type": "minecraft:simple_state_provider",
+                  "state": {
+                    "Name": "minecraft:dead_bush"
+                  }
+                }
+              }
+            },
+            "placement": [
+              {
+                "type": "minecraft:block_predicate_filter",
+                "predicate": {
+                  "type": "minecraft:all_of",
+                  "predicates": [
+                    {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:air"
+                    },
+                    {
+                      "type": "minecraft:matching_block_tag",
+                      "offset": [
+                        0,
+                        -1,
+                        0
+                      ],
+                      "tag": "farmersdelight:terrain"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "tries": 64,
+          "xz_spread": 6,
+          "y_spread": 3
+        }
+      }
+    },
+    "worldgen/placed_feature": {
+      "farmersdelight:patch_brown_mushroom_colony": {
+        "feature": "farmersdelight:patch_brown_mushroom_colony",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 15
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_red_mushroom_colony": {
+        "feature": "farmersdelight:patch_red_mushroom_colony",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 15
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_beetroots": {
+        "feature": "farmersdelight:patch_wild_beetroots",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 30
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_cabbages": {
+        "feature": "farmersdelight:patch_wild_cabbages",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 30
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_carrots": {
+        "feature": "farmersdelight:patch_wild_carrots",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 120
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_onions": {
+        "feature": "farmersdelight:patch_wild_onions",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 120
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_potatoes": {
+        "feature": "farmersdelight:patch_wild_potatoes",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 100
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_rice": {
+        "feature": "farmersdelight:patch_wild_rice",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 20
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      },
+      "farmersdelight:patch_wild_tomatoes": {
+        "feature": "farmersdelight:patch_wild_tomatoes",
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 100
+          },
+          {
+            "type": "minecraft:in_square"
+          },
+          {
+            "type": "minecraft:heightmap",
+            "heightmap": "MOTION_BLOCKING"
+          },
+          {
+            "type": "minecraft:biome"
+          },
+          {
+            "type": "farmersdelight:biome_tag",
+            "tag": "minecraft:is_overworld"
+          }
+        ]
+      }
+    },
+    "neoforge/biome_modifier": {
+      "farmersdelight:brown_mushroom_colony": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#c:is_mushroom",
+        "features": "farmersdelight:patch_brown_mushroom_colony",
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:red_mushroom_colony": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#c:is_mushroom",
+        "features": "farmersdelight:patch_red_mushroom_colony",
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_beetroots": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#minecraft:is_beach",
+        "features": "farmersdelight:patch_wild_beetroots",
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_cabbages": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#minecraft:is_beach",
+        "features": "farmersdelight:patch_wild_cabbages",
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_carrots": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#minecraft:is_overworld",
+        "denied_biomes": [
+          "minecraft:lush_caves",
+          "minecraft:mushroom_fields"
+        ],
+        "features": "farmersdelight:patch_wild_carrots",
+        "max_temperature": 0.9,
+        "min_temperature": 0.4,
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_onions": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#minecraft:is_overworld",
+        "denied_biomes": [
+          "minecraft:lush_caves",
+          "minecraft:mushroom_fields"
+        ],
+        "features": "farmersdelight:patch_wild_onions",
+        "max_temperature": 0.9,
+        "min_temperature": 0.4,
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_potatoes": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#minecraft:is_overworld",
+        "denied_biomes": "#c:is_underground",
+        "features": "farmersdelight:patch_wild_potatoes",
+        "max_temperature": 0.3,
+        "min_temperature": 0.1,
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_rice": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#c:is_wet/overworld",
+        "denied_biomes": "#c:is_underground",
+        "features": "farmersdelight:patch_wild_rice",
+        "step": "vegetal_decoration"
+      },
+      "farmersdelight:wild_tomatoes": {
+        "type": "farmersdelight:add_features_by_filter",
+        "allowed_biomes": "#c:is_hot/overworld",
+        "denied_biomes": "#c:is_wet",
+        "features": "farmersdelight:patch_wild_tomatoes",
+        "step": "vegetal_decoration"
+      }
+    }
+  },
+  "village_pools": [
+    {
+      "pool": "minecraft:village/plains/houses",
+      "structure": "farmersdelight:village/houses/plains_compost_pile",
+      "weight": 5,
+      "status": "native_validated"
+    },
+    {
+      "pool": "minecraft:village/snowy/houses",
+      "structure": "farmersdelight:village/houses/snowy_compost_pile",
+      "weight": 3,
+      "status": "native_validated"
+    },
+    {
+      "pool": "minecraft:village/savanna/houses",
+      "structure": "farmersdelight:village/houses/savanna_compost_pile",
+      "weight": 4,
+      "status": "native_validated"
+    },
+    {
+      "pool": "minecraft:village/desert/houses",
+      "structure": "farmersdelight:village/houses/desert_compost_pile",
+      "weight": 3,
+      "status": "native_validated"
+    },
+    {
+      "pool": "minecraft:village/taiga/houses",
+      "structure": "farmersdelight:village/houses/taiga_compost_pile",
+      "weight": 4,
+      "status": "native_validated"
+    }
+  ],
+  "structures": [
+    {
+      "path": "src/main/resources/data/farmersdelight/structure/village/houses/desert_compost_pile.nbt",
+      "sha256": "4e8dbe80ba8c8c238609052d4303b44393360f2878c15d904927cf1e097e1970",
+      "blocks": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "minecraft:air",
+        "minecraft:cut_sandstone",
+        "minecraft:dirt",
+        "minecraft:dirt_path",
+        "minecraft:jigsaw",
+        "minecraft:sandstone_wall",
+        "minecraft:smooth_sandstone",
+        "minecraft:smooth_sandstone_slab",
+        "minecraft:torch",
+        "minecraft:water"
+      ],
+      "required_mod_blocks": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil"
+      ],
+      "status": "native_validated"
+    },
+    {
+      "path": "src/main/resources/data/farmersdelight/structure/village/houses/plains_compost_pile.nbt",
+      "sha256": "a9b383bbcf571e2338bb7936dbcad488811a41b65928ace13be95d4bd3baf967",
+      "blocks": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "minecraft:air",
+        "minecraft:coarse_dirt",
+        "minecraft:cobblestone",
+        "minecraft:dirt",
+        "minecraft:dirt_path",
+        "minecraft:glass_pane",
+        "minecraft:grass_block",
+        "minecraft:jigsaw",
+        "minecraft:oak_door",
+        "minecraft:oak_fence",
+        "minecraft:oak_fence_gate",
+        "minecraft:oak_log",
+        "minecraft:oak_planks",
+        "minecraft:oak_slab",
+        "minecraft:red_mushroom",
+        "minecraft:torch",
+        "minecraft:water"
+      ],
+      "required_mod_blocks": [
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil"
+      ],
+      "status": "native_validated"
+    },
+    {
+      "path": "src/main/resources/data/farmersdelight/structure/village/houses/savanna_compost_pile.nbt",
+      "sha256": "43900beaca65b0756bf3beedd01605a9aa921f8f0f6d55eaed3d82c74d53a754",
+      "blocks": [
+        "farmersdelight:cabbages",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "farmersdelight:rich_soil_farmland",
+        "farmersdelight:tomatoes",
+        "minecraft:acacia_fence",
+        "minecraft:acacia_log",
+        "minecraft:acacia_slab",
+        "minecraft:acacia_stairs",
+        "minecraft:acacia_wood",
+        "minecraft:air",
+        "minecraft:brown_wall_banner",
+        "minecraft:dirt",
+        "minecraft:dirt_path",
+        "minecraft:farmland",
+        "minecraft:grass_block",
+        "minecraft:jigsaw",
+        "minecraft:torch",
+        "minecraft:water"
+      ],
+      "required_mod_blocks": [
+        "farmersdelight:cabbages",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "farmersdelight:rich_soil_farmland",
+        "farmersdelight:tomatoes"
+      ],
+      "status": "native_validated"
+    },
+    {
+      "path": "src/main/resources/data/farmersdelight/structure/village/houses/snowy_compost_pile.nbt",
+      "sha256": "1176b541f6ca27ab7245d1aecb86c19b4b1690c22643b8d61f2ff4d2b0cc0361",
+      "blocks": [
+        "farmersdelight:onions",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil_farmland",
+        "minecraft:air",
+        "minecraft:brown_mushroom",
+        "minecraft:farmland",
+        "minecraft:jigsaw",
+        "minecraft:lantern",
+        "minecraft:podzol",
+        "minecraft:potatoes",
+        "minecraft:spruce_fence",
+        "minecraft:spruce_stairs",
+        "minecraft:stripped_spruce_log",
+        "minecraft:water"
+      ],
+      "required_mod_blocks": [
+        "farmersdelight:onions",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil_farmland"
+      ],
+      "status": "native_validated"
+    },
+    {
+      "path": "src/main/resources/data/farmersdelight/structure/village/houses/taiga_compost_pile.nbt",
+      "sha256": "ae81cccc6e1133ffa8a79444cdd9189c615169ef238c6ff949b1c09d1f10ed13",
+      "blocks": [
+        "farmersdelight:brown_mushroom_colony",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil",
+        "minecraft:air",
+        "minecraft:brown_mushroom",
+        "minecraft:cobblestone",
+        "minecraft:cobblestone_wall",
+        "minecraft:dirt",
+        "minecraft:jigsaw",
+        "minecraft:podzol",
+        "minecraft:red_mushroom",
+        "minecraft:spruce_fence",
+        "minecraft:spruce_log",
+        "minecraft:spruce_trapdoor",
+        "minecraft:torch"
+      ],
+      "required_mod_blocks": [
+        "farmersdelight:brown_mushroom_colony",
+        "farmersdelight:organic_compost",
+        "farmersdelight:rich_soil"
+      ],
+      "status": "native_validated"
+    }
+  ],
+  "village_source_sha256": "3ee8a361aa8d2f5a3c91fa11c9118a6191852fd9e48dc109a6069c4ce78c5f3d",
+  "village_projection": "rigid",
+  "village_processors": "minecraft:empty",
+  "village_crop_rules": {
+    "temperateCropProcessor": [
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "cabbage_crop"
+      },
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "tomato_crop"
+      },
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "onion_crop"
+      }
+    ],
+    "coldCropProcessor": [
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "cabbage_crop"
+      },
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "onion_crop"
+      },
+      {
+        "input": "potatoes",
+        "chance": 0.2,
+        "output": "cabbage_crop"
+      },
+      {
+        "input": "potatoes",
+        "chance": 0.2,
+        "output": "onion_crop"
+      }
+    ],
+    "aridCropProcessor": [
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "cabbage_crop"
+      },
+      {
+        "input": "wheat",
+        "chance": 0.3,
+        "output": "tomato_crop"
+      }
+    ]
+  },
+  "village_crop_processor_targets": {
+    "minecraft:farm_plains": "temperateCropProcessor",
+    "minecraft:farm_savanna": "aridCropProcessor",
+    "minecraft:farm_snowy": "coldCropProcessor",
+    "minecraft:farm_taiga": "temperateCropProcessor",
+    "minecraft:farm_desert": "aridCropProcessor"
+  },
+  "village_defaults": {
+    "generateVillageCompostHeaps": true,
+    "generateFDCropsOnVillageFarms": true
+  },
+  "rule_order": "Preserve ordered first-match crop rules. Do not interpret repeated 30% tests as equal unconditional chances.",
+  "status": "Wild patches and original village compost structures/crop processors implemented; matching native validation is recorded separately for both systems.",
+  "wild_patch_runtime": {
+    "status": "native_validated",
+    "features": [
+      "farmersdelight:patch_brown_mushroom_colony",
+      "farmersdelight:patch_red_mushroom_colony",
+      "farmersdelight:patch_wild_beetroots",
+      "farmersdelight:patch_wild_cabbages",
+      "farmersdelight:patch_wild_carrots",
+      "farmersdelight:patch_wild_onions",
+      "farmersdelight:patch_wild_potatoes",
+      "farmersdelight:patch_wild_rice",
+      "farmersdelight:patch_wild_tomatoes"
+    ],
+    "population": "Paper bounded population after native decoration, using original source filters and patch geometry; cross-version chunk RNG/order is an explicit adaptation.",
+    "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+    "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6"
+  },
+  "village_runtime": {
+    "status": "native_validated",
+    "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+    "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6",
+    "checks": "Five native house pools and original compost-pile structures in four rotations; ordered crop rules; canonical crop setup; original compost stages. STARTUP loading installs rules before first world generation."
+  }
+}

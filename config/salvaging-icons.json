@@ -1,0 +1,307 @@
+{
+  "repository": "InventivetalentDev/minecraft-assets",
+  "ref": "da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
+  "icons": [
+    {
+      "name": "acacia_boat",
+      "translation_key": "item.minecraft.acacia_boat",
+      "sha": "6d0474f30c6cc9ce32f094bda372277a8d34dd70",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABIJBO6aDtfMBqtXTKNTSzLekQ2IBZ1PSL+7zyHAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/acacia_boat.png"
+    },
+    {
+      "name": "acacia_chest_boat",
+      "translation_key": "item.minecraft.acacia_chest_boat",
+      "sha": "126d00938330c6deb3b284aaa5b3c1df6f30d7e9",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAABfMBq6aDutXTLLekSNTSwoHgtoTh5HNyVCLwt/XyKreS2nbh+PaR11PSI3MSc2IBZIJBN1cbjzAAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyEkOAyEMRFEPYOjGBnz/y8YMUpSUavMfnI0Bdzffd/ykmepAvG3a1OKj4wHR1tavdCmiZogmQgtQahHzhFKEPMDTE+JOWC/wlhLCODdQiNQnhPBAiCTqnnnLpJDE7MRfie5zScASTnlOACfKCFsi1zwG//sAL0UFrzMjTGwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/acacia_chest_boat.png"
+    },
+    {
+      "name": "amethyst_block",
+      "translation_key": "block.minecraft.amethyst_block",
+      "sha": "4a0e0534e91486f6d8ca1225c1e9585ee934d3b6",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAFVBMVEX+y+bIkPCmePGNasx6W7VkR55dOppI3xRrAAAAeklEQVR42g3LwRGDIBAF0D+mASdkvBuhAbKbuy5rAfLpQOi/hOTdHyi+Y+MXtlHyMEX1Gq8eHdThvEKBvXoz6o388LLK2TBP0Y2twhKjmCuYcnDWhGJRhx0BJYeTWRT2fqqtm+P6t3b0CH6WdhcGuCXffZ/QKWWWe/kBljEdyt/kygIAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/amethyst_block.png"
+    },
+    {
+      "name": "bamboo_chest_raft",
+      "translation_key": "item.minecraft.bamboo_chest_raft",
+      "sha": "525b982ced154450bdf7e6147be3a94995f236ad",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAP1BMVEUAAADv2X7jzGrZwl7Cq0ireS2SgDunbh+PaR11ZTR/XyJcZitoTh5ZSC0+Rx1HOiRHNyU3MSdCLws0KhkoHgtYwrDUAAAAAXRSTlMAQObYZgAAAIhJREFUeNpVyAsOwyAMA1DWUCDQ8Ivvf9aRsk6qZcnycztj7P3fnMfrphTj4OeneMa0+shAPE/rI8iIyQLQLZgZSQTo8CYB1xI9pHcUWsJ03fKRiVLCAm+CrodAKjfXvAn6XEKyYAtmYQ2+iHNbPFclXyr9JDDXpqUGA5PArTmnREHdlnaPquoXHv0IZdhjnlUAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/bamboo_chest_raft.png"
+    },
+    {
+      "name": "bamboo_raft",
+      "translation_key": "item.minecraft.bamboo_raft",
+      "sha": "83c2cd6356a95ce1342bb89427e23cdcf5e4caeb",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAMFBMVEUAAADv2X7u1nDjzGrZwl7Tu1DCq0i7qEySgDt1ZTRcZitgTzJZSC0+Rx1HOiQ0KhkaT0CNAAAAAXRSTlMAQObYZgAAAHtJREFUeNpjQALcu2EMO44JYMbWF1c8wQIVLatSQEIcLW5ZSzyB9C2XMy4goSatJZ+PgYQmqazyl3FZ1ckwzclryecjZ+cxPEtSWZVv4zOPgS/NSWvlj6wDDEChzPtua30YGPgyZt77dQPIYHgx7wG/Sz8DUOgBA8P//wC1Mi7y6omYGAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/bamboo_raft.png"
+    },
+    {
+      "name": "birch_boat",
+      "translation_key": "item.minecraft.birch_boat",
+      "sha": "abceea3421dfc852fef71ed120571d89bfc9035a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABbUDjXy42BcE/It3qvn2fl2Z9GMyucj2Czj45JAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/birch_boat.png"
+    },
+    {
+      "name": "birch_chest_boat",
+      "translation_key": "item.minecraft.birch_chest_boat",
+      "sha": "bef1c4ff0887d46487a00ac86ca1520459f5fe0d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAACBcE/Xy43It3rl2Z+vn2coHgtoTh5HNyVCLwt/XyKreS2nbh+PaR2cj2A3MSdGMytbUDgt45sgAAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyEkOAyEMRFEPYOjGBnz/y8YMUpSUavMfnI0Bdzffd/ykmepAvG3a1OKj4wHR1tavdCmiZogmQgtQahHzhFKEPMDTE+JOWC/wlhLCODdQiNQnhPBAiCTqnnnLpJDE7MRfie5zScASTnlOACfKCFsi1zwG//sAL0UFrzMjTGwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/birch_chest_boat.png"
+    },
+    {
+      "name": "bricks",
+      "translation_key": "block.minecraft.bricks",
+      "sha": "e1b2323c44aea2f7228f5f6f8f40674fc8087fe0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEV8RTaplI2ihn3GaFGxYk2LbmebVkOPUD9zPzGgdN/HAAAAbklEQVR42k2OQRLEIAzDRCBO/v/iHaelszkgLrLNOcq99zlH4RepgpKGkqB7dVfRHV1AZqzIzIyHWNf4w4TRCcpHQAlwDg4KPv/5LNzvHRq+O0o+hmDPOr1w7O2/e9Dbvx8GSPrPoQH7l3x+DNYPOiAEBGQstBIAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/bricks.png"
+    },
+    {
+      "name": "cherry_boat",
+      "translation_key": "item.minecraft.cherry_boat",
+      "sha": "2d1bfaea5a57da47caa773c64da5819a329eaa1e",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAADx0sznwrvnurTms63hqKHdnZfNhYCwX2OOOEQA2M3nAAAAAXRSTlMAQObYZgAAAGtJREFUeNptz0EKA0EIRFEtW6u8/4WDdphAEjfy30LQ/k6VvsDFmadBRgDFd09K0siTZBUxcFPOzMLc1h6UwMwL4aysEhjsBXjmFfDCiKOUZ6UBuEcI5yMekT2yYB1+us0EJG2le7ck/Xz+AsHFA2uSXO/dAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/cherry_boat.png"
+    },
+    {
+      "name": "cherry_chest_boat",
+      "translation_key": "item.minecraft.cherry_chest_boat",
+      "sha": "746504e2290b3729ed127626f86b0c1c292156a8",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAADx0sznwrvnurTms63hqKHdnZfNhYCreS2wX2Onbh+PaR1/XyKOOERoTh5HNyU3MSdCLwsoHgunZ/yFAAAAAXRSTlMAQObYZgAAAH1JREFUeNpdyIsOwyAIhWHFCwLFWt7/YUdx67KdkJD/S3tr7f/kcayfFGFeiO8WHix+q+MG4zF4PNJtGosgihncgHZOE8po04AcKF8uRIAfKCHTpaAGgIudlwvgBhfL0KnVEAWXXApB/Yp301sCkpZcVVMigIYpRDU++dL/XpXXBh5rcVK2AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/cherry_chest_boat.png"
+    },
+    {
+      "name": "chest_minecart",
+      "translation_key": "item.minecraft.chest_minecart",
+      "sha": "54a1f744688bff20d6043c9f0da26c1cd92bebd5",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAPFBMVEUAAADNzc2prq+lpaWepKaUl5iAg4mreS2nbh92dnZrbnJnb3OPaR1/XyJoTh4/QkM3MScjLC8oHgsJCQpx8x+aAAAAAXRSTlMAQObYZgAAAHtJREFUeNptylESwyAIRVFLEn0qETD732sV40dnygwf50J4R1WDz+aNW3/IDOg2IwGcwPqGjpQwl/u09JYBBoa7zSDtc4B5sJmHS/LRF6OHSpKbk8r6iCSDFKn6h1WKl5RzulpYpRqVs0Z5Br1cVmIxeyzsYvu6i1//zxcH+QdXdJaL2AAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/chest_minecart.png"
+    },
+    {
+      "name": "cobbled_deepslate",
+      "translation_key": "block.minecraft.cobbled_deepslate",
+      "sha": "0f4035050b95c61d5e490dcc282b452e69742fac",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEV6enppaWlaWlpKSk8/P0U1NTnf4I6sAAAAdUlEQVR42gVAQRLCIAzc2j7AIT6AAXpXSO7WkLul4f9f6aCdeqB+Enjwn/TImG4n++jQJVUxdyA0txlXBOIrEgoC27kWYvC0I0sW4FUrSzeE0pLaTCBR5UgV2ab3VRoK23PLwjAtDxI32HsLVX4N+3e/+ojLDSfPGK0cTn8xAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/cobbled_deepslate.png"
+    },
+    {
+      "name": "cobblestone",
+      "translation_key": "block.minecraft.cobblestone",
+      "sha": "435a7afce8e98f7113ac1b491363b552ed342a48",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEW1tbWmpqaIh4hubW1hYWFSUlLm8qFQAAAAcUlEQVR42gVAARGDMAz8MAMjh4CSLwIWIgDSIGAD/1p2iPk5pTfFOW3QLR3nGrrGQxSLTL1wp2TJ3PF6W/yaOjSV9eEB2y3a4omQPSerG4f6biMXkP0a8X2DMdpytQkuIWuY49CuziJmclhoIcsjUvgH41gVHD61kt4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/cobblestone.png"
+    },
+    {
+      "name": "dark_oak_boat",
+      "translation_key": "item.minecraft.dark_oak_boat",
+      "sha": "b1c4c31951986ec6c7256e4dd0a746e2d6280c2b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAArFw5kQSA0IAtXORpLMBWBUiYdEwk/Jw8rQpCqAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/dark_oak_boat.png"
+    },
+    {
+      "name": "dark_oak_chest_boat",
+      "translation_key": "item.minecraft.dark_oak_chest_boat",
+      "sha": "7d7ca83812b61ad7dec0e30379d090a1e592688a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAAArFw4dEwk/Jw83MScoHguPaR2nbh+reS1oTh5HNyVCLwt/XyJLMBWBUiZXORpkQSA0IAuZuorIAAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyIEOwyAIRVFBAW2rwP//7Cg2XbYXEnJP2Wtt/zevq/0ks0hzf5qlC8e16htIepf+SqVBwuzORHaD0zGIYTkNMgiAdYYAmB8PaMoIUccEC6HjDDHfEELLKkxNQQtZqmD6leiKtyQU1DURSwGz6SUFMT/Eyv8+Jf0GV+IEW3QAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/dark_oak_chest_boat.png"
+    },
+    {
+      "name": "deepslate",
+      "translation_key": "block.minecraft.deepslate",
+      "sha": "bb7dc9ced1943d1dc86ab0cded598e8541fd280a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEVkZGR5eXlRUVE9PUMvLzdi5EnwAAAAYUlEQVR42gXBAQHEIAwEweUUgIM0qYHPoaDgX9PPMDONKqlrR7pg6r1nm1Y5FuKkm0GxIj8ig6nX6dvIHtRJqvxIbnwzsvdB6tonF9RYVT2RH+QG74861yxq/xSDJb0PyR+e6w/hsG/r7QAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/deepslate.png"
+    },
+    {
+      "name": "furnace",
+      "translation_key": "block.minecraft.furnace",
+      "sha": "db854a715a9ab076946d274b30c2fb70a561c2da",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEXFxcWwsLCoqKidnZ2RkZGFhYV3d3doaGhdW1tQTk48OzshISERERGSYbg8AAAAdElEQVR42gXBwQHCMAwEMJ1jHt1/XGgOKQ9SQqPWVWkqTSeT9Lpp773NtW2zAf2KVZ8B8vklEzO0LXPZwoUOuvF+FcTcXbLJTdo06hEAzLNGmoO3abLS2RP0/V1dyeeAbN7XGIe25bwxuaOF1mnWOVdBuvEHfptGY6k/wX4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/block/furnace_front.png"
+    },
+    {
+      "name": "furnace_minecart",
+      "translation_key": "item.minecraft.furnace_minecart",
+      "sha": "1cc00869a9e9bb5106003bd00987d08680195590",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAOVBMVEUAAACprq+epKaUl5iRkZGFhYWAg4l3d3drbnJnb3NoaGhdW1tQTk4/QkM8Ozs6OjojLC8oHgsJCQpxP/RwAAAAAXRSTlMAQObYZgAAAHlJREFUeNptyUkSwzAIRFFjCTQBBt//sAmKVPHCbKj/+ljn7vH+iTj8kVzyQ5wzjlJGYV+gvQ8eGZeIszL2njOrWoAwKyJ/87IJSS7WX9KEBiGRUCckAmEzIGgUYA0oST2jW0BIM6hnI7mjQ5JVqma3HVtsr1vm+n4fyTgG07wzFlEAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/furnace_minecart.png"
+    },
+    {
+      "name": "hopper",
+      "translation_key": "block.minecraft.hopper",
+      "sha": "88a1dc48a93c815f91f9cc47268a2aee8fe8eac6",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAABiYWJSVVJKTEpBREE+Pj44ODgwMDAGhTNBAAAAAXRSTlMAQObYZgAAAFVJREFUeNqNj0sKwFAIA2M05v43LpXXz1sUOrsZJCD+kYulyl5kjbPbQzcNQCLHi5QwpeKEZV0jGsq4Z8msxyFGRL4CFME0sJ2U8S6Rm0MsYy/+evQAGRYBzooBnPsAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/hopper.png"
+    },
+    {
+      "name": "hopper_minecart",
+      "translation_key": "item.minecraft.hopper_minecart",
+      "sha": "e9bd2c64ebb9f1e1c93886638e7de4acb8dabda0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAALVBMVEUAAACprq+epKaUl5iAg4lrbnJnb3NiYWJKTEo/QkM+Pj44ODgwMDAjLC8JCQrLL2asAAAAAXRSTlMAQObYZgAAAGtJREFUeNptylEOxCAIRVGoyAOV7n+5E3FI06Tv7x6g/wBQrtLM8M75SOZajwBz7ZU4DAeAERt8GOZOG57QtmS6JCj7sEzuCU3YhzsLa36EsjTv124NOqLB/VLxm+hIiy494g4qibqW5PV7P9ZPBR4+XVFLAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/hopper_minecart.png"
+    },
+    {
+      "name": "iron_nugget",
+      "translation_key": "item.minecraft.iron_nugget",
+      "sha": "d8eb0cd197b22c5fdf7a91aeb2d059e9d6e7758f",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAG1BMVEUAAADy8vLZ3+e9ytu6yNqisL5zjY1YX2g5PEAIlRcXAAAAAXRSTlMAQObYZgAAAClJREFUeNpjIBWUQ2l2p/ICMKNIUDUCzChUCssAM4pdOhrADI4Oko0HALkcBkhklzgTAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/iron_nugget.png"
+    },
+    {
+      "name": "jungle_boat",
+      "translation_key": "item.minecraft.jungle_boat",
+      "sha": "c44ee1a399db4768b8f9467e78394d1294fcfd14",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABHLx+4h2RWOyiUaEV9VDnBlXU2IBZmRCywd03KAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/jungle_boat.png"
+    },
+    {
+      "name": "jungle_chest_boat",
+      "translation_key": "item.minecraft.jungle_chest_boat",
+      "sha": "3acf8ec5b22f1d163a10e2f3a3a88a4d7bc77854",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAABWOyi4h2SUaEXBlXV9VDkoHgtoTh5HNyVCLwt/XyKreS2nbh+PaR1mRCw3MSc2IBZHLx8TDbk6AAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyEkOAyEMRFEPYOjGBnz/y8YMUpSUavMfnI0Bdzffd/ykmepAvG3a1OKj4wHR1tavdCmiZogmQgtQahHzhFKEPMDTE+JOWC/wlhLCODdQiNQnhPBAiCTqnnnLpJDE7MRfie5zScASTnlOACfKCFsi1zwG//sAL0UFrzMjTGwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/jungle_chest_boat.png"
+    },
+    {
+      "name": "leather",
+      "translation_key": "item.minecraft.leather",
+      "sha": "8cecc3e10b5f2d4eadd0d82567d3c0535fdad290",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUAAADXa0PGXDWeSSqJOyVUJxY9HBAAIhqkAAAAAXRSTlMAQObYZgAAAFhJREFUeNp1j0sKxAAMQqMvev8jz6IfytAKWfjQgPOhJHmYCfJmThhiSTj0jNhI8uUnCAlv7y9aPwIzwX/ARvY3yGIM2ztw6AGAxfRutLvt1Uk7c1xfdv8A3EABwWVEaPMAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/leather.png"
+    },
+    {
+      "name": "leather_boots",
+      "translation_key": "item.minecraft.leather_boots",
+      "sha": "fb847ebde4b4e3ff69a848e69439abb0a818cc39",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAQAAAC1+jfqAAAANUlEQVR42mOgIwj+D4IIFob0eSA0/Y/MxqtgMzYFm+EKNmNTsJmwgmn4FICEkPkg5QzDCAAA5PRKf6kZF1cAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/leather_boots.png"
+    },
+    {
+      "name": "leather_chestplate",
+      "translation_key": "item.minecraft.leather_chestplate",
+      "sha": "8a1edc532411668292bcfef8e6bda682ae5d3a3d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABfSURBVHjajc+xDQNBCERRmqISSpleppFfyLRk4bO0Gzi4LwJ4GfWi2e5lEqauZQKeqnF4AIhnDD+QSRzAWuhWEgOou7ZO0ErXUxMM+ADINxh2DsiWbXUd0XWvfPv/6wdiKEiWJDy7OgAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/leather_chestplate.png"
+    },
+    {
+      "name": "leather_helmet",
+      "translation_key": "item.minecraft.leather_helmet",
+      "sha": "7e66cc1a4084fa1daf68fb64410b8d9e18d65068",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAAA8SURBVHjaYyAXBAeDMYI/DUQWmyL450HUNLhI8GaIwDSEwGagftNiJAGweaYYAggzIFKmSNZABEwZqAQAgscUBcPdrAwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/leather_helmet.png"
+    },
+    {
+      "name": "leather_horse_armor",
+      "translation_key": "item.minecraft.leather_horse_armor",
+      "sha": "35492ebb868b801332ad45ba6b8365dfe8f959af",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAAA9SURBVHjaY6AMnMMQODcLlf+SAUXk6MuX517Owqrh5k2waQj+0aNoZsH4R88dBdNw+VlQ1iwggDKOkuchALj0IGU7F5YWAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/leather_horse_armor.png"
+    },
+    {
+      "name": "leather_leggings",
+      "translation_key": "item.minecraft.leather_leggings",
+      "sha": "a0b8d7121d5c6cd34ea01a6b6d4a1534a996f86a",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAAAAAA6mKC9AAAAAnRSTlMAAHaTzTgAAABGSURBVHjaYyAOBEOAKZx/HgQ2by42RQhsBoFpCAEgZxqKAJBtWowkwMBgCkUEAS4twdOKQTwQCQGmxWCBYoQAEIBJ4mwBACOFIv0PkyHOAAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/item/leather_leggings.png"
+    },
+    {
+      "name": "mangrove_boat",
+      "translation_key": "item.minecraft.mangrove_boat",
+      "sha": "095e88aa62edf3e528177dc62b30b29ada02a5d6",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABHEhN/QjRTGx13NzFrKy+aV0IzExJcISAeB9pEAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/mangrove_boat.png"
+    },
+    {
+      "name": "mangrove_chest_boat",
+      "translation_key": "item.minecraft.mangrove_chest_boat",
+      "sha": "abc11957bca7880eff4a7da27ef31e077202322d",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAABTGx1/QjR3NzGaV0JrKy8oHgtoTh5HNyVCLwt/XyKreS2nbh+PaR1cISA3MSczExJHEhOBGJkrAAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyEkOAyEMRFEPYOjGBnz/y8YMUpSUavMfnI0Bdzffd/ykmepAvG3a1OKj4wHR1tavdCmiZogmQgtQahHzhFKEPMDTE+JOWC/wlhLCODdQiNQnhPBAiCTqnnnLpJDE7MRfie5zScASTnlOACfKCFsi1zwG//sAL0UFrzMjTGwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/mangrove_chest_boat.png"
+    },
+    {
+      "name": "minecart",
+      "translation_key": "item.minecraft.minecart",
+      "sha": "445d4d4259610998f534daa5094bb0db5e6c835b",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEUAAACprq+epKaUl5iAg4lrbnJnb3NCT1U/QkMuNj0lKzAjLC8JCQoQwjN+AAAAAXRSTlMAQObYZgAAAGBJREFUeNp1zzESgDAIRFExgBvX+5/XrJEZLUL3HzRsywH5S/R+8JcDJJUTpigLOj8H5xA80KAcA/gDaXjTYl74EMDc0gVM84bY1SmQJC32dFxqSWN4kBe3Eta2RNvF1zdjTAR2gm3i7gAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/minecart.png"
+    },
+    {
+      "name": "nether_brick",
+      "translation_key": "item.minecraft.nether_brick",
+      "sha": "5034da6e08bc8f4da44a5fa1b9292e3def490e81",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABVLjRLKi5GJixJJCo+HiQ3GSAwGBweEBO5ShIjAAAAAXRSTlMAQObYZgAAAFVJREFUeNqVzzEOxEAIQ1GMMeb+J14Ns4qUMu7e7xxfZr9l0S8xST+622IkM0kmE5DDBZI8gqQJV2HVkvqGAvRfT1hVUPflRJyCg57lFmj1zJ75cPEHN6QCcX+9yucAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/nether_brick.png"
+    },
+    {
+      "name": "nether_bricks",
+      "translation_key": "block.minecraft.nether_bricks",
+      "sha": "13afd1a5d15f47dd5b0f2874399ea43f00821640",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEUwGBxEJCo+HiQ4GB4pFRkhERQZDRCSXrt5AAAAZElEQVR42l2LUQpEQQjDYmu9/5GXkRlYnhDTn6BSVFWSch6NxwB4tKID3ayBmSQz88z2diRZcpABmLpm3R1Dmw6vf8apcspebJhDrRfipbO7OfU/bFlVx+fBLW2Gve47WDOf+wF11gLnBCajwgAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/nether_bricks.png"
+    },
+    {
+      "name": "oak_boat",
+      "translation_key": "item.minecraft.oak_boat",
+      "sha": "72f005bfe12ecc930aa1ae36634d300e56c23f83",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAABHOiS8mGJZSC2fhE2DbD3Fpng5JBtvWji00CDNAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/oak_boat.png"
+    },
+    {
+      "name": "oak_chest_boat",
+      "translation_key": "item.minecraft.oak_chest_boat",
+      "sha": "15c4e55bf05ce42900ac64d5ee9edcbb7bc228b0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAANlBMVEUAAABZSC28mGKfhE3FpniDbD0oHgtoTh5HNyVCLwt/XyKreS2nbh+PaR1vWjg3MSc5JBtHOiR2cu/qAAAAAXRSTlMAQObYZgAAAHxJREFUeNpdyEkOAyEMRFEPYOjGBnz/y8YMUpSUavMfnI0Bdzffd/ykmepAvG3a1OKj4wHR1tavdCmiZogmQgtQahHzhFKEPMDTE+JOWC/wlhLCODdQiNQnhPBAiCTqnnnLpJDE7MRfie5zScASTnlOACfKCFsi1zwG//sAL0UFrzMjTGwAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/oak_chest_boat.png"
+    },
+    {
+      "name": "quartz",
+      "translation_key": "item.minecraft.quartz",
+      "sha": "45854571c5b7a103f3e926dfcfd3d3d691aeb067",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAHlBMVEUAAAD39fLq5d7l39bd1MbUyrq2pI6zoJGJe3NvXVoXLlaWAAAAAXRSTlMAQObYZgAAAG9JREFUeNptTlsKA0EMmjw0ev8Ll84M2/2oJBAVNOvBzKw3JnPezmSGHkub908ITUThCvueqqZurKo4XVDFjRWmuyiUTos43U3DN3Q0aNA8HyhSRH951RYQKYAWYjcbgEGa4AkxaJPfWQf2Xnv9wwepwwNzXcvsxAAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/quartz.png"
+    },
+    {
+      "name": "quartz_block",
+      "translation_key": "block.minecraft.quartz_block",
+      "sha": "912aac2a8920f004e065e45d7d6c329e1b3c3024",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAElBMVEXy7+3u6ubu5t7q4tri3tDd2csPbMi3AAAATklEQVR42gXBgQHAIADDIKL+f/I6AACQQvDh5ghs6L6CGUGdISaUI5igHIaDcRMIcB8SM/AkGyAJoFCCBL73IG3NkENmoFtnzSCcnhgQfs6bGU9ppJq1AAAAAElFTkSuQmCC",
+      "source_path": "assets/minecraft/textures/block/quartz_block_side.png"
+    },
+    {
+      "name": "saddle",
+      "translation_key": "item.minecraft.saddle",
+      "sha": "422dafe46f0b05b24006aca6349bf8558ae09e3f",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEUAAADxi1ywmYjaZix/b2OnTiFVSEN/ORlRIQw1Fwoj1JBHAAAAAXRSTlMAQObYZgAAAE9JREFUeNpjIBZwlBdAGO2C5mC6o9hUFCjEXh5sbBwMZBQKlxobl04ASgRaBJtWABntraatoZ0MQDUV4a2VDRDdlRMgjJkTGFpgZqshrAEATKgTThuNjaAAAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/saddle.png"
+    },
+    {
+      "name": "spruce_boat",
+      "translation_key": "item.minecraft.spruce_boat",
+      "sha": "aca83422e9cd72d832422d6bbad9f6930ba33fd0",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAG1BMVEUAAAA0KBuHYTRHNyV2Vy1jTCybbzspFw9UQCwZ8E+SAAAAAXRSTlMAQObYZgAAAGpJREFUeNptz0sKQ0EIRNGuKj+1/xUH7ZAHSZzIPQPB83dsfEFBM5+mFEFa754EAFpPSrY4cBOlTHNuYw8CVOaFKDltUKFeYGVeoS6MFI2MlSZZFQHGIxXhHlk4HZXd54BMnZXu3QDw8/kLN68Cb365Uc4AAAAASUVORK5CYII=",
+      "source_path": "assets/minecraft/textures/item/spruce_boat.png"
+    },
+    {
+      "name": "spruce_chest_boat",
+      "translation_key": "item.minecraft.spruce_chest_boat",
+      "sha": "7879a5221dd84b81273ff371666dc0163eacb441",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAAA0KBspFw8oHgtoTh43MSdUQCyPaR2nbh+reS1/XyJCLwtjTCybbzt2Vy2HYTRHNyXthfnGAAAAAXRSTlMAQObYZgAAAHtJREFUeNpdyAsOwyAMA1CSAKEtJL7/aRc+2rRaliy/tFPK3u+97/J3VVsrwPnarqbRUrFB2nXNHqmSpakCKuITIMiiNCBZnAJoPCFEDhywJTnEwAs8RPCEODaEyPBK3ZawhwwzcvtJ/MpTAqbY6MwpkXtHWsK8liLpnQ8cDgYqXPezvwAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/spruce_chest_boat.png"
+    },
+    {
+      "name": "tnt",
+      "translation_key": "block.minecraft.tnt",
+      "sha": "7cff0efee82057f1a81ef4dc8efde9bc54443141",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAHlBMVEWRLRH////d2dnOzs6+srPqQxjbLxqxFSc3NlYbGjzJVtJDAAAATElEQVR42mMITYdAhrQCCMTHEFYyVlI2UlJkEOqY1Gyp0WnIoGJp3GFh1KTEIKyh1NRhPNmJQcjSqNnSeJIhgwsUMJRDIT6TywsgEAB9NCyhE+tOxQAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/block/tnt_side.png"
+    },
+    {
+      "name": "tnt_minecart",
+      "translation_key": "item.minecraft.tnt_minecart",
+      "sha": "601335fe26b45890e2e3582d1a28eefb8d130077",
+      "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAM1BMVEUAAADpno6prq+epKbZg3iUl5iAg4lrbnJnb3PbRBqRLRE/QkNhHwwjLC8bJjIoHgsJCQp+OaXPAAAAAXRSTlMAQObYZgAAAHJJREFUeNptilEOxSAIBJUqgrja+5/2BXw2adL9m9lJ/621Uuyglr5eOGfRY/zNRWc0W2QPnsaWdg3sY8CFadfs2AdCVBt+OnIIIYsaTG0XTDYAYpIoIMTV2uUsSNsIqF3Cdju7qWjcgBvpGJz3mHi/9wNc2AYBWDmsmQAAAABJRU5ErkJggg==",
+      "source_path": "assets/minecraft/textures/item/tnt_minecart.png"
+    }
+  ]
+}

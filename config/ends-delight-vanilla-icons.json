@@ -1,0 +1,93 @@
+[
+  {
+    "name": "bamboo",
+    "key": "block.minecraft.bamboo",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAbUlEQVR42mOgOwhrFPoPwgGlYv/J0hzXpQLW7Jos/p9+mrvWJVBu8/QjyWRpBtkKxrZR8mC6YoHB/8wJSoQNAirG6myQ2JTd/v/J0IwAIBfQJsCAmsgPMGhgUWQzLLRJT6JATWRqRhgA0TwQAABmqXC52HJWrgAAAABJRU5ErkJggg==",
+    "sha256": "83252d1d0dbe5ac3912cd8be5add648dd0fa8ecddfb666f094dbf7fd03b8d055",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/bamboo.png"
+  },
+  {
+    "name": "chorus_flower",
+    "key": "block.minecraft.chorus_flower",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJ1BMVEVbNFtWLlaZfJlHIUfu1u778/7Wu9ariquheKE6FDpAGkBjRWF8W3wUoW6cAAAAh0lEQVR42gXBgQEDMQgDsTOxIf2w/7yVWHQk9i1U1cJKtRKAJKD4viObLfQJit/vOvHU+T5YTTxJMo7OIiXuJGknLMiZduKeWPAk91z7ThseiHHPnWkPD1aTpO/tJAOgTuK5TtI80Ca+3dfJAtIZtxO3BwkkndNJCwQAVYjHkaCoWmlLCwLqD0PDBAgQWuI1AAAAAElFTkSuQmCC",
+    "sha256": "1513916d623ea4d40b351da2524b247b84f3da6ab62d9feb80c93edef3cca7dd",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/block/chorus_flower.png"
+  },
+  {
+    "name": "dragon_breath",
+    "key": "item.minecraft.dragon_breath",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAKlBMVEUAAAD26u7U5ffu0uazz+zMr6XencXNdaTUbUldj8LFSIOpRyWsLHuXNxZfoybVAAAAAXRSTlMAQObYZgAAAEpJREFUeNpjwAo4uqEM1VAHCMN7L5TBspIByjgJZeicmQCmmUpqIHLqXmnmE8AMN2NjMMM92RDCmGYsKAZmcCYKZkK0z5w5AclmALhAD/gCXSQKAAAAAElFTkSuQmCC",
+    "sha256": "001fae774fa420a56040d16b7df09ff8e875c129250e422b4caee3d64584af61",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/dragon_breath.png"
+  },
+  {
+    "name": "end_crystal",
+    "key": "item.minecraft.end_crystal",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAJFBMVEUAAAD5/f7cx+az2N3Pst2cvcG+ldSVTbviBifOBiRfJ323BSAEcNtzAAAAAXRSTlMAQObYZgAAAGVJREFUeNptjwEKwCAMA52ticv+/9+tnYqwBQz0pActP7FjS4Cswuy2ACs3IBEVlBYg4ABV7AUx9yAD5Hy5A8oVQ6294+zuVJrTEI9qm+MEOaUi459aQKSTmiBK6Rug2ZOWbd/bb3DuAvxs3stdAAAAAElFTkSuQmCC",
+    "sha256": "e91e697f2ec866835bf63fc4062bf69cc396c8048e1141b5c7dcb5de1a238d73",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/end_crystal.png"
+  },
+  {
+    "name": "end_stone",
+    "key": "block.minecraft.end_stone",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAElBMVEXV2pT2+r3u9rTe5qTNxovFvouon65CAAAAc0lEQVR42gXBQQ6DMAwEwCVL7hX0AcaBu2X6ACsK90h1//+VzsCovKIE4KGDbHBJipojSw0f24lYxM65/LD6xnP1ACUOpRKao+ySglcN+z5w6IdXSBC1m+CGY0J3z1uAJv0Ku9H8/ZDlQD/qpLeK1WGWnn8dRxJ526YuMQAAAABJRU5ErkJggg==",
+    "sha256": "1fd05dbb86e8f49c518cabb82f706b71db6e94f03d9fd2b18f053f8e7a01e498",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/block/end_stone.png"
+  },
+  {
+    "name": "end_stone_bricks",
+    "key": "block.minecraft.end_stone_bricks",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEXo9LLd5KXW1pXCu4iponTOzpbu9sns+68yyaYcAAAAaklEQVR42gXBgW3DQAwAMd47tvYfNwVilez6eSCr75UMZgLdRszAyJ1aNg++fZQZJaOualey4HQtsEJ9cl7COm96svxd7W8WMOgKAM24BjPIjLrVjDQ6p3OXozqrXadXKyWoXdBnHa+w4h/hGB4BJihlcgAAAABJRU5ErkJggg==",
+    "sha256": "901e935159b9be141d5c3dc8c4f8db26f45db2efd784b9aa3414e5b356f14eb8",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/block/end_stone_bricks.png"
+  },
+  {
+    "name": "ender_pearl",
+    "key": "item.minecraft.ender_pearl",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAIVBMVEUAAACM9OIszbE0mYglhHQbe2sQXlELTUIMNzAGOTEDJiC5a2thAAAAAXRSTlMAQObYZgAAAFtJREFUeNpjwAo4OqB0swmE1WyS5rIAJGAiVJ7mBWIYas4szwLJOM1aNb0MKLc4HchwAzKWgBhmQAaXe+XMIisGIMOtvFwRpJhhabozUAYktCxtFZACsVYh2wwA2BYa2KT1S0MAAAAASUVORK5CYII=",
+    "sha256": "ff40529856c82317ce24cec4ba384971f56aec0f8ce3756e059d2eb17f3b310a",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/ender_pearl.png"
+  },
+  {
+    "name": "ghast_tear",
+    "key": "item.minecraft.ghast_tear",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAATUlEQVQ4y2NgGAV4gUVExH9zL6//ZGveevv2//mHD5NnCMiA8x8/gg0h2QCY7SADQJhkV8BsBwGyDQC5AATIDgeQBooCEWYI2ZpHEAAALQlb55AbNLUAAAAASUVORK5CYII=",
+    "sha256": "6f13587b4de52bb1d27d2b7e52ee0787984e30af86fb301615006395b934db06",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/ghast_tear.png"
+  },
+  {
+    "name": "obsidian",
+    "key": "block.minecraft.obsidian",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAAD1BMVEU7J1QnHj0QDBwGAwsAAAFbDTSxAAAAaUlEQVR42gVAARGAMAj8mUA3AzhYAOUJoED/TB68Ut/xNLiFb9wVhfPpaybePs3KHJ+sqmRCVpCNBbG9+ekJvySq3hPVZI7qgl56aBihTmPph+Cyu4ng3kJ2vRSHMoQ+8FGHLU9o5FwkfyEoFb7iY82bAAAAAElFTkSuQmCC",
+    "sha256": "d9c7dc812d8e8b995e22caff2b10c1fc663b5e127a94c20a7476cfd88af2cd82",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/block/obsidian.png"
+  },
+  {
+    "name": "popped_chorus_fruit",
+    "key": "item.minecraft.popped_chorus_fruit",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAAC3jbekfKSPZI93TXdkPGRSLFJPKk9UivTWAAAAAXRSTlMAQObYZgAAAFpJREFUeNqNy0EKw0AUw9DUkjP3v3GZn1C6CcQ7PfDxsO79Jwn5UWMkib07iEA6TfCTCF4QTIC2I9UGoJZzIHYaB+bTVqhrwIAFbziWaKc3jFh1TV9yrl3v9gU1AQJPzCTT5wAAAABJRU5ErkJggg==",
+    "sha256": "0c968a0de06fd108c37e20adb98964d0db60431ea8c5e7e57cbdf1ecce946b59",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/popped_chorus_fruit.png"
+  },
+  {
+    "name": "purpur_block",
+    "key": "block.minecraft.purpur_block",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAFVBMVEXHqMe6lbqyhrKse6ykcqOdb5yQZZD/TDgUAAAATklEQVR42gXBgQ3AMAwEIc6qsv/GXyDSU+F9FVkRTghCbkQW4SAFypeCRJyCSaE3WqwRpDxFva/EKcFNGBCnUpOUKwpIDpEpOIhC6AEAfhtwDIqRwLDuAAAAAElFTkSuQmCC",
+    "sha256": "3e6a2fe3f74a47f110e7870ad2a55814129bd0c1908391c4e5465345a8402dbd",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/block/purpur_block.png"
+  },
+  {
+    "name": "shulker_shell",
+    "key": "item.minecraft.shulker_shell",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAGFBMVEUAAACrhKqXaZePY4+EUolsSGtSNGBDJlB0NhDwAAAAAXRSTlMAQObYZgAAAFJJREFUeNp1zzkOADEMQlFvwP1vPJJtRZMiv+N12DOS93L3I70iAit0jwkaqIaRgRVgIVqAAxVVBJC5QEURmeKCjClQtmADsoaJaJDsgn+UXq8/J2ECTZx+ohQAAAAASUVORK5CYII=",
+    "sha256": "b39fa843deb1dbd9774e2d39c80f6ae602f2945e2129e2c0c86741b8d4e1be63",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/shulker_shell.png"
+  },
+  {
+    "name": "suspicious_stew",
+    "key": "item.minecraft.suspicious_stew",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQBAMAAADt3eJSAAAALVBMVEUAAACo1HVb81TFpF7MmXjNjG+YalaOX6VxTw9TOQlFMg0/Kws6JwYwIQkfFQL5qkcoAAAAAXRSTlMAQObYZgAAAEJJREFUeNpjIBFw7969AUxvLxauBrE2K5q4BssBGbuKQ43E1gEZO2alrVp2Dsjg7cjomPMApPrdjM53EP3v3uE3HwDzGBSLNIc1RQAAAABJRU5ErkJggg==",
+    "sha256": "a6a76a9b545e338244f974aa2e537f2aa761e6bad31feda53dbd3878e6aaf5cf",
+    "source": "Minecraft Java 26.3 client assets/minecraft/textures/item/suspicious_stew.png"
+  }
+]

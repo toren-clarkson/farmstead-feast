@@ -1,0 +1,12 @@
+{
+    "id": "tortilla",
+    "name": "Tortilla",
+    "ingredients": [
+        "cnk:corn",
+        "minecraft:water"
+    ],
+    "nutrition": 3,
+    "saturation": 1.8,
+    "category": "snacks",
+    "tool": "cooking_pot"
+}

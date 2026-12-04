@@ -1,0 +1,3470 @@
+{
+  "companion_source_recipe_definitions": 498,
+  "companion_validated_source_recipes": 498,
+  "companion_validation": "Only source IDs from a passed Paper run matching the current JAR and datapack are promoted. Full rendered-client and feature parity remain separate.",
+  "scope": "All 333 unique FD source recipes. Canonical aliases and item definitions do not count as implemented recipes. Implemented methods can include documented CNK adaptations; this is not a claim of complete item, effect, discovery, structure or client parity.",
+  "counts": {
+    "implemented_recipe": 304,
+    "not_applicable_optional_integration": 29
+  },
+  "applicable_core_recipes": 304,
+  "remaining_applicable_recipes": 0,
+  "recipes": [
+    {
+      "source_recipe": "farmersdelight:acacia_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:apple_pie",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:apple_pie_from_slices",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bacon_and_eggs",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bacon_sandwich",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bamboo_basket",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bamboo_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:barbecue_stick",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:beef_patty",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:beef_patty_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:beef_patty_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:beetroot_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:beetroot_from_crate",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:birch_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:black_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:black_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:blue_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:blue_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:book_from_canvas",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bread_from_smelting",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:bread_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:brown_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:brown_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cabbage",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cabbage_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cabbage_from_leaves",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cake_from_milk_bottle",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cake_from_slices",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:canvas",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:canvas_from_canvas_rug",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:canvas_rug",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:canvas_sign",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:carrot_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:carrot_from_crate",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cherry_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:chicken_sandwich",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:chocolate_pie",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:chocolate_pie_from_slices",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cod_roll",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_bacon",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_bacon_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_bacon_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_chicken_cuts",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_chicken_cuts_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_chicken_cuts_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_cod_slice",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_cod_slice_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_cod_slice_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_mutton_chops",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_mutton_chops_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_mutton_chops_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_salmon_slice",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_salmon_slice_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooked_salmon_slice_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/apple_cider",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/baked_cod_stew",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/beef_stew",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/beetroot_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/bone_broth",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/cabbage_rolls",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/chicken_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/cooked_rice",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/dog_food",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/dumplings",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/fish_stew",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/fried_rice",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/glow_berry_custard",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/hot_cocoa",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/mushroom_rice",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/mushroom_stew",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/noodle_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/onion_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/pasta_with_meatballs",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/pasta_with_mutton_chop",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/pumpkin_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/rabbit_stew",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/ratatouille",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/squid_ink_pasta",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/stuffed_pumpkin_block",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/tomato_sauce",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/vegetable_noodles",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cooking pot",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking/vegetable_soup",
+      "source_type": "farmersdelight:cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "FD alternative for canonical CNK dish",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cooking_pot",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Native crafting of canonical CNK station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:crimson_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/acacia_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/acacia_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/allium",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/apple_pie",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/azure_bluet",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/bamboo_basket",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/bamboo_block",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/beef",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/birch_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/birch_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/blue_orchid",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/brown_mushroom_colony",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cabbage",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cake",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cherry_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cherry_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/chicken",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/chocolate_pie",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/clay",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cod",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cooked_chicken",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cooked_cod",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cooked_mutton",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cooked_salmon",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/cornflower",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/crimson_hyphae",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/crimson_stem",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/dandelion",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/dark_oak_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/dark_oak_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/gravel",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/ham",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/ink_sac",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/jungle_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/jungle_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/kelp_roll",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/lily_of_the_valley",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/mangrove_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/mangrove_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/melon",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/mutton",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/oak_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/oak_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/orange_tulip",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/oxeye_daisy",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/pink_tulip",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/poppy",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/porkchop",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/pumpkin",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/pumpkin_pie",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/red_mushroom_colony",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/red_tulip",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/rice_panicle",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/salmon",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/smoked_ham",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/spruce_log",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/spruce_wood",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/sweet_berry_cheesecake",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/tag_dough",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK cut with FD byproducts"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/torchflower",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/warped_hyphae",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/warped_stem",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/white_tulip",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_beetroots",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_cabbages",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_carrots",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_onions",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_potatoes",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_rice",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wild_tomatoes",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wither_rose",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting/wooden_basket",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cutting_board",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Native crafting of canonical CNK station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cyan_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:cyan_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:dark_oak_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:diamond_knife",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK tool native crafting"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:egg_sandwich",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:flint_knife",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK tool native crafting"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:food_serving",
+      "source_type": "farmersdelight:food_serving",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:fried_egg",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:fried_egg_from_campfire_cooking",
+      "source_type": "minecraft:campfire_cooking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan and attached stove skillet",
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:fried_egg_from_smoking",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:fruit_salad",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:full_tatami_mat",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:full_tatami_mat_from_halves",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:gleaming_salad_block",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:gold_nugget_from_blasting_knife",
+      "source_type": "minecraft:blasting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:gold_nugget_from_smelting_knife",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:golden_knife",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK tool native crafting"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:gray_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:gray_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:green_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:green_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:grilled_salmon",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:half_tatami_mat",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:hamburger",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:honey_cookie",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:honey_glazed_ham_block",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:horse_feed",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/filling/chocolate_pie",
+      "source_type": "create:filling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/rice_panicle",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_beetroots",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_cabbages",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_carrots",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_onions",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_potatoes",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_rice",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/milling/wild_tomatoes",
+      "source_type": "create:milling",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/mixing/cabbage_slice_from_mixing",
+      "source_type": "create:mixing",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/mixing/pie_crust_from_mixing",
+      "source_type": "create:mixing",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/create/mixing/tomato_sauce_from_mixing",
+      "source_type": "create:mixing",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "create"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with create. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/cloche/cabbage",
+      "source_type": "immersiveengineering:cloche",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/cloche/onion",
+      "source_type": "immersiveengineering:cloche",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/cloche/rice",
+      "source_type": "immersiveengineering:cloche",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/cloche/tomato",
+      "source_type": "immersiveengineering:cloche",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/rice_panicle",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_beetroots",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_cabbages",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_carrots",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_onions",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_potatoes",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_rice",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/crusher/wild_tomatoes",
+      "source_type": "immersiveengineering:crusher",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/fermenter/tomato",
+      "source_type": "immersiveengineering:fermenter",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/metalpress/pumpkin",
+      "source_type": "immersiveengineering:metal_press",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/squeezer/cabbage_seeds",
+      "source_type": "immersiveengineering:squeezer",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/immersiveengineering/squeezer/tomato_seeds",
+      "source_type": "immersiveengineering:squeezer",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "immersiveengineering"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with immersiveengineering. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:integration/silentgear/cutting/netherwood",
+      "source_type": "farmersdelight:cutting",
+      "status": "not_applicable_optional_integration",
+      "required_external_mods": [
+        "silentgear"
+      ],
+      "methods": [],
+      "remaining": [
+        "Source recipe loads only with silentgear. These loader mods and their machines/materials are absent from the Paper target; retain the original conditional recipe as provenance."
+      ]
+    },
+    {
+      "source_recipe": "farmersdelight:iron_knife",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK tool native crafting"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:iron_nugget_from_blasting_knife",
+      "source_type": "minecraft:blasting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:iron_nugget_from_smelting_knife",
+      "source_type": "minecraft:smelting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:jungle_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:kelp_roll",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:lead_from_straw",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:light_blue_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:light_blue_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:light_gray_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:light_gray_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:lime_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:lime_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:magenta_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:magenta_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:mangrove_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:melon_juice",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:melon_popsicle",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:milk_bottle",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:milk_bucket_from_bottles",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:mixed_salad",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:mutton_wrap",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:nether_salad",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:netherite_knife_smithing",
+      "source_type": "minecraft:smithing_transform",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:oak_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:onion",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:onion_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:orange_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:orange_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:organic_compost_from_rotten_flesh",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:organic_compost_from_tree_bark",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:packed_mud_from_straw",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:painting_from_canvas",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:paper_from_tree_bark",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pie_crust",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pink_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pink_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:potato_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:potato_from_crate",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pumpkin_from_slices",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pumpkin_pie_from_pie_crust",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pumpkin_pie_from_slices",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:pumpkin_seeds_from_slice",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:purple_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:purple_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:red_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:red_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice_bag",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice_bale",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice_from_bag",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice_panicle",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rice_roll_medley_block",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:roast_chicken_block",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:roasted_mutton_chops",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rope",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rope_fence",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rope_fence_gate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:rope_from_safety_net",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:safety_net",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salmon_roll",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/acacia_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/acacia_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/amethyst_block",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/bamboo_chest_raft",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/bamboo_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/birch_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/birch_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/bricks",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/cherry_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/cherry_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/chest_minecart",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/crimson_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/dark_oak_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/dark_oak_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/deepslate",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/furnace_minecart",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/hopper_minecart",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/jungle_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/jungle_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/leather_armor",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/leather_horse_armor",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/mangrove_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/mangrove_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/nether_bricks",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/oak_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/oak_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/quartz_block",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/saddle",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/spruce_chest_boat",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/spruce_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/stone",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/tnt_minecart",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:salvaging/warped_furniture",
+      "source_type": "farmersdelight:cutting",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK cutting board: material processing"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:scaffolding_from_canvas",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:shepherds_pie_block",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:skillet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Canonical CNK Pan native crafting"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:smoked_ham",
+      "source_type": "minecraft:smoking",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:spruce_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:steak_and_potatoes",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:stove",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Native crafting of canonical CNK station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:straw",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:straw_bale",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:stuffed_potato",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:sweet_berry_cheesecake",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:sweet_berry_cheesecake_from_slices",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:sweet_berry_cookie",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:tatami",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:tatami_block_from_full",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:tomato",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:tomato_crate",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:tomato_seeds",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:warped_cabinet",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:wheat_dough_from_egg",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "CNK mixing bowl",
+        "Native Java station"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:wheat_dough_from_water",
+      "source_type": "farmersdelight:dough",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:white_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:white_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:wooden_basket",
+      "source_type": "minecraft:crafting_shaped",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:yellow_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    },
+    {
+      "source_recipe": "farmersdelight:yellow_hanging_canvas_sign",
+      "source_type": "minecraft:crafting_shapeless",
+      "status": "implemented_recipe",
+      "required_external_mods": [],
+      "methods": [
+        "Paper native route / Camp Oven; matching runtime artifact verified"
+      ],
+      "remaining": []
+    }
+  ],
+  "complete_port": false
+}

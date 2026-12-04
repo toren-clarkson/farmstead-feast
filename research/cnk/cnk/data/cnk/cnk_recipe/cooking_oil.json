@@ -1,0 +1,12 @@
+{
+    "id": "cooking_oil",
+    "name": "Cooking Oil",
+    "ingredients": [
+        "minecraft:glass_bottle",
+        "minecraft:sunflower"
+    ],
+    "nutrition": 3,
+    "saturation": 3.6,
+    "category": "staple",
+    "tool": "mixing_bowl"
+}

@@ -1,0 +1,983 @@
+# Player-facing changes
+
+The user requested generated station art, FARMSTEAD FEAST item branding and a separate Farmstead Feast advancement tab. These exceptions appear below. Other item names and milestone wording reuse upstream translations; ingredient/result icons reuse upstream pixels.
+
+The station drawings use image generation referenced to the original CNK pot, board and bowl illustrations. Import creates transparent 64Ã—64 nearest-neighbor pixels in the original palette. Seed tabs retain their original advances. Repeated ingredients add derived xN hover quantities.
+
+- `plugin/src/main/java/io/farmsteadfeast/BookInteractions.java`
+  - Source: Original CNK cookbook/check and per-book dialog/discovery functions.
+  - Change: Route native right-clicks to the existing renderer, including repeat opens. No new book text, layout or textures.
+- `assets/minecraft/blockstates/petrified_oak_slab.json`
+  - Source: Native 26.3 barrier/slab collision and original vine multipart rules; user-reported basket/fence/net jitter and rope overlay.
+  - Change: Owned baskets use an invisible full-cube client collision envelope. Closed fences/gates use that envelope plus a hidden half-slab above when the space is empty; open gates clear both. Nets retain matching native half-slab collision. Petrified Oak Slab is reserved as a client-only invisible technical collider; ordinary oak slabs are unchanged. Remove only the unattached all-false vine fallback, preserving every attached vanilla vine rule. Exact hollow basket/thin fence voxel shapes still require client block support.
+- `assets/farmstead_feast/textures/book/onion.png`
+  - Source: Farmer's Delight onion texture
+  - Change: Add alpha=1 only to fully transparent pixels, following the Crop & Kettle icon convention; preserve visible source pixels.
+- `assets/farmstead_feast/lang/en_us.json` â€” `book.farmstead_feast.crop_seeds`
+  - Source: Crop & Kettle crop-seed glyph template
+  - Change: Reuse the frame, grass illustration, title, tabs and navigation; omit the six unused icons and unrelated seed-source illustrations. No new prose or drawn pixels.
+- `assets/farmstead_feast/textures/book/onion_soup.png`
+  - Source: Farmer's Delight onion soup texture
+  - Change: Add alpha=1 only to fully transparent background pixels; preserve the source item image.
+- `assets/farmstead_feast/textures/book/apple_pie_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\apple_pie_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/baked_cod_stew.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\baked_cod_stew.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/beef_patty.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\beef_patty.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cabbage.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cabbage.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cabbage_leaf.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cabbage_leaf.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cabbage_rolls.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cabbage_rolls.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cake_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cake_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/chicken_soup.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\chicken_soup.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/chocolate_pie_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\chocolate_pie_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_bacon.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_bacon.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_chicken_cuts.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_chicken_cuts.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_cod_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_cod_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_mutton_chops.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_mutton_chops.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_rice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_rice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cooked_salmon_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooked_salmon_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/dog_food.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\dog_food.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/dumplings.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\dumplings.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/egg_sandwich.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\egg_sandwich.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/fish_stew.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\fish_stew.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/fruit_salad.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\fruit_salad.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/gleaming_salad.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\gleaming_salad.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/glow_berry_custard.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\glow_berry_custard.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/grilled_salmon.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\grilled_salmon.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/ham.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\ham.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/honey_cookie.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\honey_cookie.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/kelp_roll.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\kelp_roll.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/kelp_roll_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\kelp_roll_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/melon_juice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\melon_juice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/melon_popsicle.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\melon_popsicle.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/nether_salad.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\nether_salad.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/noodle_soup.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\noodle_soup.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pasta_with_meatballs.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pasta_with_meatballs.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pasta_with_mutton_chop.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pasta_with_mutton_chop.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pie_crust.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pie_crust.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pumpkin_pie_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pumpkin_pie_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pumpkin_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pumpkin_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/pumpkin_soup.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\pumpkin_soup.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/roasted_mutton_chops.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\roasted_mutton_chops.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/smoked_ham.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\smoked_ham.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/squid_ink_pasta.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\squid_ink_pasta.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/steak_and_potatoes.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\steak_and_potatoes.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/stuffed_potato.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\stuffed_potato.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/sweet_berry_cheesecake_slice.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\sweet_berry_cheesecake_slice.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/sweet_berry_cookie.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\sweet_berry_cookie.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/tomato_sauce.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\tomato_sauce.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/vegetable_noodles.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\vegetable_noodles.png
+  - Change: Alpha=1 on fully transparent pixels only; visible source pixels and item texture remain unchanged.
+- `assets/farmstead_feast/textures/book/cabbage_seeds.png`
+  - Source: Farmer's Delight cabbage seed icon
+  - Change: Original visible pixels with the CNK alpha=1 alignment background; the seed page reuses the repaired CNK seed template.
+- `plugin/src/main/java/io/farmsteadfeast/VanillaFoods.java`
+  - Source: FD CommonModBusEvents default-component overrides, Configuration default soupItemList and FoodValues.RABBIT_STEW_BUFF.
+  - Change: Vanilla mushroom, beetroot and rabbit soups stack to sixteen; Rabbit Stew supplies fourteen nutrition and twenty-one saturation (.75 modifier). Apply per-stack components at crafting, item spawn/pickup/load, inventory open/transfer and player inventory refresh because Paper cannot add client item registrations. Retain names, counts, bowls and other packs custom item models. Source Nourishment remains in the existing consumption bridge. No new assets or wording.
+- `assets/farmstead_feast/textures/book/hay_block.png`
+  - Source: Installed Minecraft Java 26.3 hay_block_top/side textures; hashes and transformation in artwork/source/hay-block/provenance.json.
+  - Change: 16x16 orthographic cube, nearest-neighbor native textures and standard face shading 1/.8/.6; one-alpha transparent background follows CNK book icon advance. Ordinary ingredient icon, not station artwork.
+- `data/farmstead_feast/loot_table/food/dog_food.json`
+  - Source: FD DogFoodItem.appendHoverText and original tooltip.farmersdelight.dog_food.when_feeding translations; vanilla effect names
+  - Change: Reuse the source feeding heading, three effect names and 6000-tick (5:00) duration format below the existing brand lore. No authored prose or textures.
+- `plugin/src/main/java/io/farmsteadfeast/ConsumerEffects.java`
+  - Source: FD DogFoodItem five STAR particles and source sound/effect constants
+  - Change: Use five native happy-villager particles for feeding feedback because a resource pack cannot register the FD client-only STAR particle type. Full healing, three 6000-tick amplifier-zero buffs, target/taming rules, sound and survival/creative consumption are preserved. Overflow bowls drop safely instead of disappearing.
+- `plugin/src/main/java/io/farmsteadfeast/Nourishment.java`
+  - Source: FD NourishmentEffect, NourishmentAlwaysEatMixin, MilkBottleItem, HotCocoaItem, MelonJuiceItem, HorseFeedItem and FoodValues.
+  - Change: Replace the old Saturation substitution with exhaustion protection that pauses during saturation healing, plus always-eat eligibility. Timers persist offline, clear on death/milk, and never shorten a longer active duration. Vanilla clients cannot register FD effect/HUD types; source effect name/description are reused in food tooltips. Canonical CNK nutrition, alcohol and existing feast effects remain intact.
+- `data/farmstead_feast/loot_table/food/horse_feed.json`
+  - Source: FD HorseFeedItem.appendHoverText and original feeding/effect translations.
+  - Change: Source Speed II and Jump Boost I durations, feeding heading, original texture and stack limit 16; existing FARMSTEAD FEAST brand style. The hay-bale recipe preserves source count and golden-carrot unlock; Rice Bale alternative remains pending.
+- `assets/farmstead_feast/models/block/*feast*`
+  - Source: FD FeastBlock, PieBlock, RiceRollMedleyBlock, original blockstates/models/textures and blocks loot tables.
+  - Change: Reuse original FD model stages, portion order, whole-item textures and break drops. Whole feasts are marked preparation states of their canonical dish family; an ordinary single portion never matches a whole feast. Native invisible head carrier/display geometry follows the existing Camp Oven pattern; head collision differs from FD, custom comparator output and world light emission remain pending.
+- `plugin/src/main/java/io/farmsteadfeast/Feasts.java`
+  - Source: FD FeastBlock/PieBlock serving crumbs and GleamingSaladBlock sparkle probability.
+  - Change: Use the original whole-item texture for vanilla item crumb particles and native end-rod sparkles in place of unregistered FD block/custom particle types. Serving sounds reuse FD event aliases. Gleaming Salad display brightness follows servings x3; actual world light and comparator output remain pending. Head collision and interaction bounding box are native-client adaptations.
+- `data/farmstead_feast/advancement/cookbook/*/item.json`
+  - Source: Whole feast item prototypes and original CNK inventory discovery/reward functions.
+  - Change: Match the actual whole-feast carrier in discovery and toast icons, preserving exact custom identity and separate whole/portion flags. No reset of existing discoveries.
+- `assets/farmstead_feast/items/fried_egg.json`
+  - Source: Actual CNK native fried_egg/smelt.json, smoke.json, campfire.json and cnk:item/fried_egg model
+  - Change: Remove the duplicate FF Fried Egg definition. All routes use canonical CNK identity, name, model and baked-potato food properties. Keep an old-model alias and inventory migration without replacing custom names. Native CNK egg variants remain accepted; source FD station durations are restored.
+- `assets\farmstead_feast\textures\book\vanilla\bowl.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\ink_sac.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cake.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_chicken.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_cod.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_mutton.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_salmon.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\pumpkin_pie.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_beef.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_porkchop.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\brick.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\baked_potato.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cooked_rabbit.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\blue_egg.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\bone.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\brown_egg.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\glow_lichen.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\milk_bucket.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\rotten_flesh.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\red_mushroom.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\brown_mushroom.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\kelp.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\crimson_fungus.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\warped_fungus.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\diamond.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\gold_ingot.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\wooden_shovel.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\water_bucket.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\beetroot_soup.png`
+  - Source: Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/beetroot_soup.png
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\mushroom_stew.png`
+  - Source: Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/mushroom_stew.png
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\rabbit_stew.png`
+  - Source: Minecraft 26.3 client.jar SHA256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d, assets/minecraft/textures/item/rabbit_stew.png
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\sugar_cane.png`
+  - Source: Minecraft 26.3 installed client assets/minecraft/textures/block/sugar_cane.png
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\acacia_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\allium.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\azure_bluet.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\birch_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\birch_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\black_dye.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\blue_orchid.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cherry_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cherry_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\clay.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\clay_ball.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cornflower.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\crimson_hyphae.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\crimson_stem.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\dandelion.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\dark_oak_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\dark_oak_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\gravel.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\jungle_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\jungle_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\light_gray_dye.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\lily_of_the_valley.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\magenta_dye.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\mangrove_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\mangrove_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\oak_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\oak_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\orange_dye.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\orange_tulip.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\oxeye_daisy.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\pink_tulip.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\poppy.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\red_tulip.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\spruce_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\spruce_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_acacia_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_acacia_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_birch_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_birch_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_cherry_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_cherry_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_crimson_hyphae.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_crimson_stem.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_dark_oak_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_dark_oak_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_jungle_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_jungle_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_mangrove_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_mangrove_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_oak_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_oak_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_spruce_log.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_spruce_wood.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_warped_hyphae.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\stripped_warped_stem.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\torchflower.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\warped_hyphae.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\warped_stem.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Extract the first 16x16 animation frame without changing its pixels. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\white_tulip.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\wither_rose.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\flint.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\melon.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\beetroot_seeds.png`
+  - Source: Minecraft 26.3 client assets/minecraft/textures/item/beetroot_seeds.png; client SHA-256 4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\acacia_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\acacia_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\amethyst_block.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\bamboo_chest_raft.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\bamboo_raft.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\birch_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\birch_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\bricks.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cherry_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cherry_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\chest_minecart.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cobbled_deepslate.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\cobblestone.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\dark_oak_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\dark_oak_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\deepslate.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\furnace.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\furnace_minecart.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\hopper.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\hopper_minecart.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\iron_nugget.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\jungle_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\jungle_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather_boots.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather_chestplate.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather_helmet.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather_horse_armor.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\leather_leggings.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\mangrove_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\mangrove_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\minecart.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\nether_brick.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\nether_bricks.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\oak_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\oak_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\quartz.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\quartz_block.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\saddle.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\spruce_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\spruce_chest_boat.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\tnt.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `assets\farmstead_feast\textures\book\vanilla\tnt_minecart.png`
+  - Source: InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b
+  - Change: Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance.
+- `data/cnk/function/cooking_pot/crafting/generic/mushroom.mcfunction`
+  - Source: Minecraft Java Edition 26.3 official release notes; native minecraft:shelf_mushroom item; CNK mushroom/vegetable generic counters and discovery criteria.
+  - Change: Accept Shelf Mushroom in Any Mushroom and the existing mushroom-as-vegetable convention across FD ingredient tags, CNK pot/mixing categories and Camp Oven compatibility recipes. Preserve original category rewards, distinct-identity counting, exact-color mushroom requirements and multiset consumption. No new textures or player-facing prose.
+- `assets/farmstead_feast/lang/en_us.json` â€” `book.cnk.7_recipe`
+  - Source: Original CNK ingredient frames, result arrows, station illustrations and navigation glyphs.
+  - Change: Three-column grid for six to nine ingredient groups; original tabs at x162, original discovery and quantity hovers; no new pixels or prose.
+- `data/cnk/function/cookbook/incomplete_recipe`
+  - Source: Original CNK navigation links and directional discovery loops.
+  - Change: Always retain previous/next undiscovered-recipe trigger links. Scan the requested direction on every click so completed-book caches cannot hide newly added recipes. No result returns zero without changing the page, opening a dialog or issuing feedback; avoid the mutually recursive cached main functions.
+- `assets/farmstead_feast/lang/en_us.json`
+  - Source: Target Minecraft block/item localization keys and original CNK icon glyphs.
+  - Change: Use actual block.* keys for placeable vanilla food/item names; reuse original icon pixels/font and built-in translations.
+- `assets/farmstead_feast/font/book_source.json`
+  - Source: Existing generated CNK-style Pan station drawing, original CNK 9px source-marker advance and user-provided Farmstead Feast name.
+  - Change: Show a small Pan marker and Farmstead Feast hover on every extension recipe page. Scale the existing drawing through its font provider; preserve navigation width and original CNK page attribution. Use default text font for the source hover.
+- `assets/farmstead_feast/textures/book/rice_panicle.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\rice_panicle.png
+  - Change: Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets.
+- `data/cnk/loot_table/drops/crop/rice/break.json`
+  - Source: FD rice_panicles block loot, rice and cutting/rice_panicle recipes, original panicle texture/name; canonical CNK rice harvest/replant callbacks.
+  - Change: Mature bare-hand harvests produce unthreshed Rice Panicles; knife/scythe harvests still produce canonical rice plus Straw. Panicles craft into rice or cut into rice plus Straw. Preserve CNK seed drops, mature 3..5 harvest quantity, scythe bulk replanting and water lifecycle rather than creating a duplicate rice crop. Panicle processing is a distinct state; no self-conversion or multiplication. Rice Bales pack nine panicles, retain six face directions and native hay fall/fire behavior. All source pixels/names are reused.
+- `assets/farmstead_feast/textures/book/canonical_fried_egg.png`
+  - Source: Original CNK fried_egg.png, existing CNK item name and discovery templates
+  - Change: Use the existing canonical item sprite as a small book result icon with alpha=1 padding. Preserve per-player discovery and page geometry; no new prose or item artwork.
+- `data/cnk/advancement/visible/pan.json`
+  - Source: Original CNK visible/pan inventory criterion, challenge text and recipes/cooking_pot/pan explosion route; user request.
+  - Change: Preserve upstream challenge wording/appearance and ordinary Pan crafting. Require explosive-recipe provenance on the obtained Pan; normal crafting and place/break cannot earn the challenge. Existing completed progress is preserved.
+- `assets/farmstead_feast/items/pan_feedback.json`
+  - Source: CNK original Pan item/block artwork; FD SkilletItem.getBarWidth/getBarColor, FLIP_TIME=12, SkilletItemRenderer pan wobble equations.
+  - Change: Orange #FF8B4F bar rendered onto client-only Pan GUI models, preserving real durability. Twelve-tick model frames apply FD first-person pan wobble on attack. Vanilla clients cannot reproduce FD custom arm pose or render a freely rotating ingredient inside the held model; those remain pending. No persistent item/model changes.
+- `plugin/src/main/java/io/farmsteadfeast/PanFeedback.java`
+  - Source: FD SkilletItem.onUseTick and finishUsingItem; existing block.skillet.sizzle sound.
+  - Change: Send FD sizzle from the authoritative held session, independently of the native use-pose state, with source 1/50 chance, .4 volume and .9..1.1 pitch. Nearby players hear the original OGG events. Native pose end, orange bar and optional attack-key wobble remain separate feedback.
+- `assets\farmstead_feast\textures\book\stations\pan.png`
+  - Source: Image generation using the original CNK cooking pot, cutting board and mixing bowl illustrations for style. Pan: artwork/source/station-atlas.png. Crafting-table cube: artwork/source/crafting-table-cube.png, with the actual Minecraft cube as the object reference.
+  - Change: Dedicated illustrated station, not an item sprite/model. Nearest-neighbor import to transparent 64x64, fit within 56x56, quantize to the original book palette, preserve empty margins and the standard station advance.
+- `assets\farmstead_feast\textures\book\stations\crafting_table.png`
+  - Source: Image generation using the original CNK cooking pot, cutting board and mixing bowl illustrations for style. Pan: artwork/source/station-atlas.png. Crafting-table cube: artwork/source/crafting-table-cube.png, with the actual Minecraft cube as the object reference.
+  - Change: Dedicated illustrated station, not an item sprite/model. Nearest-neighbor import to transparent 64x64, fit within 56x56, quantize to the original book palette, preserve empty margins and the standard station advance.
+- `assets/farmstead_feast/textures/book/stone_knife.png`
+  - Source: Original CNK knife texture, name, recipe-page template and generated crafting-table illustration
+  - Change: Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose.
+- `assets/farmstead_feast/textures/book/iron_knife.png`
+  - Source: Original CNK knife texture, name, recipe-page template and generated crafting-table illustration
+  - Change: Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose.
+- `assets/farmstead_feast/textures/book/golden_knife.png`
+  - Source: Original CNK knife texture, name, recipe-page template and generated crafting-table illustration
+  - Change: Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose.
+- `assets/farmstead_feast/textures/book/diamond_knife.png`
+  - Source: Original CNK knife texture, name, recipe-page template and generated crafting-table illustration
+  - Change: Add the small canonical result icon with alpha=1 outside visible pixels. Reuse source ingredient names, existing station art, layout and discovery state. No newly drawn item/station artwork or authored prose.
+- `data/cnk/recipe/*_knife.json`
+  - Source: Original CNK knife recipes, FD alternative patterns and equipment category.
+  - Change: Group each of the four duplicated knife outputs with its matching alternative in the equipment tab. Preserve canonical item components, source ingredient patterns and all unlocks.
+- `plugin/src/main/java/io/farmsteadfeast/KnifeSmithing.java`
+  - Source: FD netherite_knife_smithing recipe; CNK Netherite Knife loot, upgrade modifier and inventory-change advancement; native 26.3 sword smithing recipe.
+  - Change: Use the existing native upgrade template + canonical Diamond Knife + Netherite Ingot route. Complete CNK tier conversion in the preview/result slot instead of waiting for inventory discovery. Retain canonical 3660 durability, enchantability, repair material, model and combat stats. Preserve damage, enchantments, custom names, repair cost and unrelated custom data; clear only the obsolete diamond tier flag. Ordinary swords and all other smithing routes retain native behavior. No duplicate knife, recipe or nonfood cookbook page.
+- `assets/farmstead_feast/textures/book/apple_cider.png`
+  - Source: Original CNK apple_cider.png and existing item.cnk.apple_cider translation
+  - Change: Small ingredient/result icon with alpha=1 outside original visible pixels. Add the existing canonical drink to per-player cookbook discovery; no new prose or station drawing.
+- `assets\farmstead_feast\textures\book\stations\furnace.png`
+  - Source: Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.
+  - Change: New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models.
+- `assets\farmstead_feast\textures\book\stations\smoker.png`
+  - Source: Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.
+  - Change: New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models.
+- `assets\farmstead_feast\textures\book\stations\campfire.png`
+  - Source: Image generation with original CNK pot, cutting board and bowl drawings plus actual Minecraft furnace, smoker and campfire texture references; artwork/source/heating-generation-references.png and heating-reference-provenance.json.
+  - Change: New dedicated heating-method illustration from heating-atlas.png; transparent 64x64, nearest-neighbor sampling, fit within 56x56, quantize to original cookbook palette. Preserve standard station glyph advance. No new player-facing prose or enlarged item models.
+- `assets/farmstead_feast/textures/book/campfire_ingredient.png`
+  - Source: Existing generated campfire station illustration, artwork/stations/campfire.png
+  - Change: Nearest-neighbor sampling to a small 16x16 ingredient icon with alpha=1 outside the illustration. No redraw or new prose; retain source Vanilla Campfire name and discovery state.
+- `assets/farmstead_feast/textures/book/station_item_cooking_pot.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\cooking_pot.png
+  - Change: Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art.
+- `assets/farmstead_feast/textures/book/station_item_cutting_board.png`
+  - Source: cnk\assets\cnk\textures\item\cutting_board.png
+  - Change: Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art.
+- `assets/farmstead_feast/textures/book/station_item_stove.png`
+  - Source: cnk\assets\cnk\textures\item\stove.png
+  - Change: Original upstream pixels as a small 16x16 result icon, with alpha=1 background for standard advance. Large crafting-table illustration and recipe template are unchanged; no new text or large station art.
+- `data/cnk/recipe/cutting_board.json`
+  - Source: Original CNK and FD station recipes; user request to condense alternatives.
+  - Change: Put canonical Cutting Board and Stove acquisition alternatives in their shared native recipe-book groups. Keep CNK Cooking Pot separate from the user-requested Camp Oven; preserve every pattern, output and unlock.
+- `data/cnk/function/mixing_bowl/hit/remove_last.mcfunction`
+  - Source: CNK mixing-bowl item insertion/removal and observed saved bowl with slots 5/6 and a negative count.
+  - Change: Extend removal to slots 5..9 and reconcile actual passenger order/count before interaction. Recover existing stuck bowls while preserving every reserved item and its components, including tools. No new player-facing prose or art.
+- `data/farmstead_feast/function/assembly/recount_bowl.mcfunction`
+  - Source: Original CNK bowl passengers and insertion pose, observed oversized ingredient report and reproduced overfull/untagged passengers.
+  - Change: Reclaim filled ingredient displays missing their tags, restore source 0.4 scale and place unposed items inside the bowl. Exclude the spoon. Index all actual passengers for lossless last-item removal even beyond nine legacy entries; normal insertion still caps at nine.
+- `data/farmstead_feast/function/cookbook/quantity_ingredient.mcfunction`
+  - Source: Crop & Kettle original ingredient hover component and Farmer's Delight ingredient counts
+  - Change: Repeated identical inputs share one existing icon, with xN in its hover text. Preserve the original page layout, discovery flags and hyperlink.
+- `plugin/src/main/java/io/farmsteadfeast/Cabinets.java`
+  - Source: FD CabinetBlock, CabinetBlockEntity, eleven generated cabinet recipes, block loot, original open/closed models and textures.
+  - Change: Use a native barrel for identical 27-slot storage, full-cube collision, mining strength, hopper/comparator integration, piglin anger and persistent contents. Enforce source horizontal facing and Cabinet title; return the correct cabinet/custom name on break and scatter contents independently. Original opaque FD cube models cover the carrier at scale 1.002 to avoid z-fighting. Native barrel particles, wood-specific block sounds and open/close subtitles remain cosmetic adaptations; opening audio is the same barrel event used by FD. No cookbook pages for furniture.
+- `plugin/src/main/java/io/farmsteadfeast/Crates.java`
+  - Source: FD ModBlocks six crate registrations, original cube models/textures, source packing/unpacking recipes and survives_explosion block loot.
+  - Change: Six distinct crop crates pack nine exact canonical crops and unpack into nine. Original models/names; native oak-plank backing retains full collision, mining/blast strength and piston movement. Persistent item-display anchors retain identity/custom names across chunk reload. A chiseled-bookshelf item carrier avoids vanilla plank crafting and village-workstation registration; placed blocks have no inventory. Fire cannot consume a crate; native backing can still influence nearby fire spread. Native plank break particles and a 0.2% display shell are client adaptations. No redundant cookbook pages.
+- `plugin/src/main/java/io/farmsteadfeast/Crates.java`
+  - Source: FD Rice Bag and Straw Bale registrations, StrawBaleBlock/HayBlock, original vertical/horizontal models and blockstates, generated packing recipes and 1000-tick furnace fuel data.
+  - Change: Reuse persistent storage-block placement and drops. Rice Bags pack nine canonical CNK rice with native wool strength/collision. Straw Bales pack nine Straw, retain all three placement axes, native hay fall reduction/fire behavior, original horizontal model and 1000-tick fuel. Restore canonical item model on break/pick regardless of placed axis. Preserve old crate keys and metadata. Native backing particles, Rice Bag neighboring fire influence and display-shell expansion remain client/environment adaptations; no redundant cookbook pages.
+- `plugin/src/main/java/io/farmsteadfeast/Crates.java`
+  - Source: FD TatamiBlock placement/pairing/updateShape, original twelve blockstate variants, three cube models/textures, tatami recipe and 400-tick fuel map.
+  - Change: Two Canvas and two Straw produce two Tatami blocks. Preserve six clicked-face directions, automatic two-block pairing, sneak-separated placement, partner break cleanup, saved state, piston movement and named canonical drops/picks. Use native wool collision/base mining strength and source 400-tick fuel; preserve old crate keys. Original pixels/models remain intact; qualify the vanilla block/block parent explicitly. Native wool shears/vibration behavior, particles, backing influence on nearby fire and a 0.2% display shell remain adaptations; client rendering is separate. Mat/slab variants remain pending. No redundant nonfood cookbook pages.
+- `plugin/src/main/java/io/farmsteadfeast/Mats.java`
+  - Source: FD CanvasRugBlock, TatamiMatBlock, TatamiHalfMatBlock; original blockstates/models/textures, loot, recipes and fuel map.
+  - Change: Keep floating Canvas Rugs, opposite-facing half mats, paired full mats, both support checks, protected two-block placement, canonical named single drops and original source model rotations. Native carpet backing gives 1/16 collision; FD mats are 2/16. Native carpet mining, sounds/particles and piston response remain explicit carrier adaptations. No redundant nonfood cookbook pages or new artwork.
+- `plugin/src/main/java/io/farmsteadfeast/Baskets.java`
+  - Source: FD BasketBlock, BasketBlockEntity, Basket collection areas, BasketInvWrapper; original models, names, crafting/cutting recipes and 300-tick fuel.
+  - Change: Two distinct baskets retain 27 real native container slots, the source upward collection box, eight loaded-tick cooldown, redstone lock, partial-stack conservation, hopper/comparator integration, waterlogging and named canonical drops. User-requested upward-only placement and collection also migrate saved orientations without replacing storage. Persistent owned displays retain identity. Hide only the owned chest backing; use existing entity interaction/native block protection bridges. Native chest collision, mining/sounds and entity-hit instant breaking are explicit client/platform adaptations; no duplicate storage, artwork or cookbook pages.
+- `tools/canvas_signs.py`
+  - Source: Minecraft1.21.1 SignRenderer.createSignLayer and HangingSignRenderer.createHangingSignLayer, baked ModelPart.Cube polygon positions/UVs, as used by FD CanvasSignRenderer and HangingCanvasSignRenderer. https://piston-data.mojang.com/v1/objects/30c73b1c5da787909b2f73340419fdf13b9def88/client.jar; FD ModAtlases original canvas textures, CanvasSignRenderer/HangingCanvasSignRenderer, ModItems basicItem(), sign tags and default dark-background list.
+  - Change: Convert the original baked cube polygons to JSON elements, preserving every source UV and visible part for standing/wall/ceiling/attached/wall-hanging variants. Original textures and item sprites are byte-identical. A minimally expanded owned display covers native spruce geometry while native text, editing, dye/glow/wax/waterlogging remain functional. Source max stack64, sign-tag fuel200/800 and dark-front defaults (both sides for hanging) are retained. Native editing-screen background, text vertical offset/darkening and break particles are documented client adaptations; no new painting, prose or nonfood cookbook pages.
+- `data/farmstead_feast/enchantment/backstabbing.json`
+  - Source: FD generated Backstabbing definition and BackstabbingEnchantment.java
+  - Change: Retain source levels, weight, enchantment costs, anvil cost, translations and non-treasure acquisition. Paper filters table candidates by canonical CNK knife components and applies the original normalized-position cone and 1.4/1.6/1.8 multipliers; native vanilla carrier IDs alone cannot distinguish a knife from a sword.
+- `plugin/src/main/java/io/farmsteadfeast/Ropes.java`
+  - Source: Original FD rope, rope fence/gate, safety net models and mechanics.
+  - Change: Retain original visible models and source connection/spool/reel/bell/gate/bounce rules. Dry rope uses a noncolliding climbable vine; submerged rope uses a waterlogged ladder with a thin native collision strip. Native wooden carriers retain server fence/gate collision; conservative invisible client envelopes prevent movement corrections. Full-height interaction targets precede those envelopes, and removal publishes cleared masks before restoring upper air. Safety Net uses a bottom slab collision at 8/16 rather than the source thin 7..9/16 sheet and rejects piston movement to prevent a cached slab becoming a ghost block. Native carrier particles/mining/sounds and client prediction are platform adaptations.
+- `assets/cnk/items/tomato_crop.json`
+  - Source: FD BuddingTomatoBlock/BuddingBushBlock/TomatoBlock/HangingTomatoBlock and their original blockstates/model/texture assets; canonical CNK tomato seed/crop score, harvest, scythe and bonemeal interfaces.
+  - Change: Upgrade the existing tomato plant to original FD budding/fruiting artwork and growth/harvest semantics, keeping the same tomatoes/seeds and existing 0..7 progress. Ground wrappers translate original block geometry by8pixels; existing crop pixels are replaced by exact FD source pixels, not newly painted artwork. Rope-grown segments retain canonical crop interfaces and stored original rope. Source ripe harvest1..2 tomatoes and5%rotten, one root seed and uniform Fortune break bonus; no seed from hanging segments. CNK scythe convenience remains available.
+- `plugin/src/main/java/io/farmsteadfeast/Soils.java`
+  - Source: FD OrganicCompostBlock, RichSoilBlock, RichSoilFarmlandBlock, source compost activator/exclusion/hanging plant tags and default richSoilBoostChance 0.2; original models, textures and translations.
+  - Change: Preserve compost stages 0..7, 8..1 comparator output, source 3x3x3 activators/water/skylight formula, random-tick rate, Rich Soil conversion, hoe tilling, moisture retention, trample resistance and 20% bonemeal boosts for native and canonical crops. Player crop inventories are never touched by automatic boosts. Rich Soil Farmland drops Rich Soil. Preserve saved world state and names. Block-carrier visual, mining and piston differences are tracked separately; no new artwork or cookbook prose.
+- `assets/farmstead_feast/textures/book/brown_mushroom_colony.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/brown_mushroom_colony_stage3.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/red_mushroom_colony.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/red_mushroom_colony_stage3.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `plugin/src/main/java/io/farmsteadfeast/Colonies.java`
+  - Source: FD MushroomColonyBlock and original colony stages/items, soil tag, loot tables and cutting recipes.
+  - Change: Rich Soil converts planted red/brown mushrooms into their distinct colony. Preserve ages0..3, one-in-four random growth only on tagged Rich Soil, bonemeal +1..2, source 2..5 ordinary mushroom drops, mature shears block harvest, and live shears/knife harvesting with native tool durability. Keep source light/ground rules and suppress native backing mushroom spread. Original textures/names are reused; native plant carriers and interaction hitboxes preserve no-collision behavior. Rendered/client edge cases remain separately validated.
+- `assets/farmstead_feast/textures/book/sandy_shrub.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/sandy_shrub.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_beetroots.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_beetroots.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_cabbages.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_cabbages.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_carrots.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_carrots.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_onions.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_onions.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_potatoes.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_potatoes.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_rice.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_rice_top.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `assets/farmstead_feast/textures/book/wild_tomatoes.png`
+  - Source: src/main/resources/assets/farmersdelight/textures/block/wild_tomatoes.png
+  - Change: Reuse original block-item texture pixels and translated block name; only transparent padding gets alpha=1 for the original cookbook font contract.
+- `data/farmstead_feast/loot_table/wild_plants/`
+  - Source: Original WildCropBlock, WildRiceBlock, SandyShrubBlock, eight block loot tables and NeoForge 21.1.219 common biome tags pinned by SHA-256.
+  - Change: Reuse original plant assets and names, native shears predicate and Fortune/explosion loot modifiers. Keep source random pools, rare produce and wild-rice paired-half requirement. FD plantable rice becomes canonical CNK rice seeds in wild-harvest loot, preserving planting acquisition alongside distinct culinary rice. Copy only referenced common biome tags, including optional compatibility entries. Gameplay and world-generation placement require separate runtime validation.
+- `assets/farmstead_feast/textures/book/tree_bark.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\tree_bark.png
+  - Change: Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets.
+- `assets/farmstead_feast/textures/book/canvas.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\canvas.png
+  - Change: Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets.
+- `assets/farmstead_feast/textures/book/straw.png`
+  - Source: src\main\resources\assets\farmersdelight\textures\item\straw.png
+  - Change: Keep visible source pixels; add alpha=1 only outside the item, following the original book icon convention. Item name and texture are unchanged upstream assets.
+- `data/farmstead_feast/function/materials/book/template.mcfunction`
+  - Source: Original CNK page layout, vanilla tool translations and FD material recipe outputs/chances
+  - Change: Keep the cutting-board illustration, page geometry, tabs and discovery. Station hover names the required tool; result hover lists source output quantities and chance percentages, hiding undiscovered output names with the original unknown translation.
+- `data/farmstead_feast/function/materials/cutting/bamboo_block/finish.mcfunction`
+  - Source: FD generated cutting/bamboo_block recipe.
+  - Change: An axe on the canonical Cutting Board converts one bamboo block into one stripped bamboo block and one Straw, using the original axe-strip sound. Wrong tools leave the input intact. Non-food processing adds no cookbook page.
+- `plugin/src/main/java/io/farmsteadfeast/CuttingBoards.java`
+  - Source: FD CuttingBoardBlock/BlockEntity, CuttingBoardDispenseBehavior and CuttingBoardRenderer; original CNK cutting-board functions and item display.
+  - Change: Keep the canonical board and all existing recipes. Store one physical item as requested; reject further insertion while occupied, preserve names, process knife cuts on left-click and axe stripping on right-click. Return surplus from old physical stacks as world drops without deleting items. Normalize old visual-only copied counts to the single item originally charged. A transient invisible native container entity supplies vanilla hopper transfers and protection events; its inventory is saved in the original item display rather than duplicated in a second persistent store. Dispensers retain the selected tool, use its Fortune, wear it once on success and honor cancellation. Sneaking can embed a tool using the source carved position/angle. The canonical single-display presentation remains instead of FD multiple scattered stack copies; no new wording/artwork.
+- `plugin/src/main/java/io/farmsteadfeast/CraftingRemainders.java`
+  - Source: FD DoughRecipe.matches, assemble, getRemainingItems and canCraftInDimensions.
+  - Change: One wheat slot and 1..8 water bucket slots produce one canonical CNK dough, returning all water stacks intact including names/components. Supports native player/table/crafter matrices; reject extra wheat slots, other buckets and unrelated items. Adapt the hidden always-known special recipe into one grouped native recipe-book entry with eight alternatives.
+- `plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java`
+  - Source: FD generated gold_nugget_from_blasting_knife, iron_nugget_from_blasting_knife and milk_bucket_from_bottles recipes.
+  - Change: Recycle canonical CNK iron/golden knives in a real blast furnace for one nugget, 100 actual ticks and 0.1 XP. Four canonical milk bottles and one bucket produce one milk bucket, returning the four glass bottles. Native recipe book only; cookbook icon availability no longer blocks omitted native-station recipes.
+- `plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java`
+  - Source: FD WildCropBlock FlowerBlock effects and durations; native 26.3 static suspicious-stew recipes, any two #minecraft:mushrooms and flower discovery; native Bee/MushroomCow interactions.
+  - Change: Six distinct wild flowers retain FD suspicious-stew effects/durations in native crafting and brown-mooshroom feeding; source flowers also feed and tempt bees. Reuse native feeding/consumption/feedback/protection with canonical hand restoration, changing only the saved source stew effect after successful fresh feeding. Native recipe variants join the existing suspicious_stew book group and unlock from obtaining the matching flower. Shelf Mushroom is a valid mushroom; no extra cookbook crafting pages or fabricated visible items.
+- `data/farmstead_feast/function/cookbook/recipe_template.mcfunction`
+  - Source: Existing Crop & Kettle recipe template and upstream recipe result counts
+  - Change: Keep page geometry, fonts, navigation and ingredient discovery; add only a multiplication mark and the source result count to the result hover text.
+- `assets/farmstead_feast/textures/gui/camp_oven`
+  - Source: Original FD textures/gui/cooking_pot.png and CookingPotScreen heat/progress regions.
+  - Change: Original pixels rearranged to vanilla three-row chest slot coordinates: six inputs, read-only meal, bowl and served result. Original heat icon and 24px arrow animate through title-font frames. No new prose or artwork. Vanilla client fixes slot positions; exact mod screen coordinates require a client mod.
+- `assets/farmstead_feast/models/block/camp_oven_handle.json`
+  - Source: Original FD cooking_pot_handle model/texture and CookingPotBlock.useItemOn support toggle.
+  - Change: Reuse original pixels and geometry with namespace changes. Empty-hand sneak-use toggles the raised handle and retains it through chunk/server reload; raised handle overrides the tray until toggled back. No authored artwork or wording.
+- `assets/farmstead_feast/items/camp_oven.json`
+  - Source: FD CookingPotItem getBarWidth/getBarColor and original Cooking Pot item pixels; CookingPotTooltip meal/count image.
+  - Change: Retain the source blue #6666FF fill bar with exact 1+12*servings/64 width in the inventory icon. Native container tooltip shows the stored meal name and count instead of the FD custom client tooltip image. Shared preview refreshes after breaking, joining, placing and portable serving; PDC remains authoritative and names/lore remain intact. No new wording; source icon pixels remain unchanged outside the bar.
+- `assets/farmstead_feast/textures/book/stations/camp_oven.png`
+  - Source: Original CNK pot/board/bowl artwork, actual FD Cooking Pot item and GUI, actual Minecraft campfire texture references; artwork/source/camp-oven-references.png and heating-generation-references.png.
+  - Change: Image-generated dedicated Camp Oven over a lit campfire. Transparent 64x64, fit56x56, nearest-neighbor import and exact original CNK palette; display48px below the six-slot diagram. Does not replace original CNK station art.
+- `assets/farmstead_feast/lang/en_us.json`
+  - Source: User-authorized rename of FD Cooking Pot to Camp Oven
+  - Change: New player-facing name Camp Oven; original FD model and texture pixels remain intact. FARMSTEAD FEAST brand.
+- `assets/farmstead_feast/textures/book/diagram`
+  - Source: FD cooking_pot.png arrow, pot and serving scoop; original CNK brown ink, tan and parchment highlights.
+  - Change: Retain original diagram pixel geometry; recolour neutral GUI glyphs for the cookbook. Move ingredients inside page margins, use one result at the original bottom stamp, and keep the seven original tab advances.
+- `assets/farmstead_feast/lang/en_us.json` â€” `book.cnk.camp_oven_recipe`
+  - Source: FD CookingPotMenu six inputs, meal buffer, container and output; original CNK frame/icon/discovery/navigation glyphs.
+  - Change: Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original tabs remain at measured x162. No new drawn UI pixels or prose.
+- `assets\farmstead_feast\textures\book\trails_tales\pink_petals.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/item/pink_petals.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\textures\book\trails_tales\pitcher_plant.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_plant.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\textures\book\trails_tales\torchflower.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/block/torchflower.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\textures\book\trails_tales\sniffer_egg.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/item/sniffer_egg.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\textures\book\trails_tales\pitcher_pod.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/item/pitcher_pod.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\textures\book\trails_tales\torchflower_seeds.png`
+  - Source: Minecraft Java 26.3 assets/minecraft/textures/item/torchflower_seeds.png
+  - Change: Original 26.3 pixels; the existing one-alpha transparent background preserves the cookbook icon advance.
+- `assets\farmstead_feast\lang\en_us.json`
+  - Source: User request to distinguish legitimate FD/CNK duplicate dish names.
+  - Change: English FD variants become Rustic Shepherd's Pie and Harvest Stuffed Pumpkin (whole and portions). CNK names, all IDs, recipes, discoveries and saved items remain unchanged.
+- `tools/trails_tales.py`
+  - Source: full repos\Trail-And-Tales-Delight
+  - Change: Original source item/block textures, models, English labels and food properties. Reuse existing stations, feasts, tomato crop lifecycle and discovery. Missing recipes authored with explicit user approval; see trails_tales recipe provenance. Icons receive only the existing one-alpha alignment background. Canonical mappings and excluded decoration are enumerated in the report.
+- `tools/nethers_delight.py`
+  - Source: full repos\NethersDelight_Forge
+  - Change: Original NDRecipes/NDFoods/NDItems, source bartering and hunting loot, original model/texture pixels and NDLang generated English names. Existing station/discovery/feast engines; exact authored adaptations and excluded optional content are enumerated in nethers_delight report. Whole hoglin model halves combined and scaled 0.5 around one carrier; no new furniture or combat engine.
+- `tools/more_delight.py`
+  - Source: full repos\moredelight
+  - Change: Original MoreDelight food registrations, supplied main/generated recipe data, language files and item model/texture pixels. Reuse existing native crafting/heating, skillet/stove, cutting board, mixing bowl, pots, Nourishment and discovery. Declare per-item sections; retain 1.21 source properties verified against declared DelightLib artifact. Optional compatibility excluded; FD bacon override is a canonical alternative.
+- `assets\farmstead_feast\textures\book\stations\nether_star_board.png`
+  - Source: Original CNK cutting_board.png and actual Minecraft 26.3 Nether Star extracted to artwork/source/nether-star-reference.png; image edit artwork/source/nether-star-board.png.
+  - Change: Keep board and replace cleaver with Nether Star. Import with existing System.Drawing nearest-neighbor 64x64 original-palette pipeline; dedicated font only for dragon-egg recipe, preserving 65px station advance.
+- `tools/ends_delight.py`
+  - Source: full repos\End-s-Delight
+  - Change: Source food registrations, recipes, languages, hunting probabilities and original model/texture pixels. Existing cooking/discovery/feast systems; source succulent generation and bonemeal clusters. Optional teleport/combat/Comfort excluded. Dragon-leg halves combined and reduced to existing single-block footprint. Native recipe discovery inferred from ingredients where source has no recipe advancements.
+- `tools/barbeques_delight.py`
+  - Source: full repos\BarbequesDelight
+  - Change: Source BBQSkewers/BBQDItems food values, generated ingredient counts, native discovery, language files and original item pixels. Existing station adaptations and authored burnt-food acquisition are recorded per recipe. Source FoodItem effect names/durations/probabilities are retained with native potion localization and the original chance text. User omitted optional seasonings. No new grill/flipping/storage/compatibility systems.
+- `assets/farmstead_feast/textures/gui/fermenting_jar`
+  - Source: Original Vintage Delight GUI static and white progress arrows.
+  - Change: Crop the white arrow at source y12 and alpha-compose at x88/y26 so every progress pixel overlays the static arrow. Fermentation cookbook pages preserve all six physical inputs and separate serving container using the existing six-slot layout.
+- `tools/vintage_delight.py`
+  - Source: full repos\VintageDelight-master
+  - Change: Reuse canonical cheese slice/wheel and dough. Four curds assemble into the existing wheel, matching the source mold yield without another mold station. Harvest oat ears then use the source cutting recipe for raw oats and straw; repairs the unreachable ear/cutting path in the supplied source. Correct cucumber seed maturity to age seven and exclude optional magic-vine peanut drops. Preserve eleven timed fermentation recipes, including both vinegar secondary outputs and recipe containers. Omit unrelated slime-block fermentation. Reuse CNK crop growth, bonemeal, scythes, replanting and cleanup; retain four source crop identities and five Gearo berry stages. Source patches run only in new chunks. Portable food jars and bottle portioning retain source recipes/remainders; decorative jar stacking, salt building pieces, chef hats, magic vines and optional mod integrations are omitted. Salt remains obtainable through source water-bucket smelting; no separate evaporator is needed. Source vanilla effects and existing Nourishment retained; optional Comfort omitted. Existing six culinary sections and automatic Culinary Extravaganza catalog updated.
+- `assets/farmstead_feast/textures/book/stations/fermenting_jar.png`
+  - Source: Original CNK pan/board/bowl drawings and actual Vintage Delight fermenting_jar texture; artwork/source/fermenting-jar.png generated with built-in imagegen.
+  - Change: Prompt: single squat square glass fermentation jar, pickled vegetables and liquid, wooden lid, isometric sepia pixel ink, transparent background, no labels/fire/steam. Imported with existing nearest-neighbor 64x64 original-palette pipeline.
+- `tools/veggies_delight.py`
+  - Source: full repos\VeggiesDelight
+  - Change: Source cooking, native craft/heating, cutting, crops, wild plants and served feasts on existing FSF stations. Omit decorative storage crates. Rename the distinct sweet-potato/potato mash to Mixed Mashed Potatoes. Source water dough retains its filled water bucket.
+- `tools/dumplings_delight.py`
+  - Source: full repos\Dumplings-Delight-1.20.1
+  - Change: Reuse source item pixels/translations, existing cooking/cutting/mixing/native recipes, crops and served feast. Reuse Veggies garlic/clove and Vintage vinegar. Omit crates, invalid unregistered celery/compatibility recipes and optional Garlic bonus effect. Existing vinegar and garlic-cutting acquisition replaces their duplicate source recipes.
+- `data/farmstead_feast/function/cookbook`
+  - Source: User instructions and native crafting-table/furnace/smoker recipe books.
+  - Change: Omit native recipe-book station pages and the Straw explanation page; retain all gameplay recipes/unlocks and alternate CNK station pages.
+- `data/farmstead_feast/function/cookbook/*template.mcfunction`
+  - Source: Observed Camp Oven hover and previous UTF-8 template reread with Windows default encoding.
+  - Change: Read derived templates explicitly as UTF-8 and use ASCII xN in shared output hovers, preserving source yields and names.
+- `data/farmstead_feast/loot_table/materials/canvas.json`
+  - Source: FD ModItems.CANVAS and generated canvas, book_from_canvas, painting_from_canvas, scaffolding_from_canvas, lead_from_straw, packed_mud_from_straw and paper_from_tree_bark recipes.
+  - Change: Keep original Canvas name/texture, non-edible/non-compostable behavior and source DataMaps 400-tick fuel, exact recipe patterns/yields and ingredient identities. Native recipe book only; no extra cookbook prose/pages.
+- `assets/farmstead_feast/lang/en_us.json`
+  - Source: User image 1 and existing CNK ingredient frames/navigation.
+  - Change: Center contiguous 3x2 ingredients, remove pot/horizontal arrow, preserve scoop/container coordinates and the single bottom result.
+- `data/farmstead_feast/advancement/main/root.json`
+  - Source: Original FD minecraft:textures/block/bricks.png and target 26.3 ClientAsset.ResourceTexture.
+  - Change: Use minecraft:block/bricks so the client resolves the same FD brick background.
+- `plugin/src/main/java/io/farmsteadfeast/FarmsteadFeast.java`
+  - Source: Native Java recipe group behavior and canonical output identities.
+  - Change: All imported native variants share the canonical output group; preserve ingredient patterns, counts and discovery conditions.
+- `plugin/src/main/java/io/farmsteadfeast/CampOvens.java`
+  - Source: Observed native break/pickup and texture profile before/after Bukkit SkullMeta conversion.
+  - Change: Edit item PDC directly, preserve texture profiles and custom names/stored meals, and repair carried oven profiles on join. Hide filler tooltips; native client slot highlights require a client mod for selective suppression.
+- `plugin/src/main/java/io/farmsteadfeast/Cabinets.java`
+  - Source: Observed dark cabinet display in daylight and native display brightness sampling inside its opaque barrel carrier.
+  - Change: Sample adjacent block/sky light for the display, keeping the original textures and source shading. Update with ambient light changes; do not force full brightness or emit world light.
+- `plugin/src/main/java/io/farmsteadfeast/RecipeBookVisuals.java`
+  - Source: Vanilla 26.3 RecipeDisplayEntry.canCraft and ingredient stream codec, plus Paper StackedItemContents native predicate support.
+  - Change: Send component-aware server craftability to the native recipe book while retaining original ingredient/result previews, canonical grouping, discovery, flags and actual recipe validation. Refresh after inventory or crafting-grid changes; unrelated custom foods sharing a base carrier cannot count as slices.
+- `tools/brewery.py`
+  - Source: CNK distiller callback declarations, existing Ginger Beer main function, basin extraction, wine timestamp and calendar/date lore.
+  - Change: Supply the missing Ginger Beer give callback; verify delivery before consuming basin liquid/bottle for every brewing output. Return explicit delivered counts. Encode Spirited color as the equivalent hex string and show positive elapsed-age lore after timestamp backdating; preserve all wine components and native ageing effects. Correct English calendar day placeholder without new prose.
+- `plugin/src/main/java/io/farmsteadfeast/Feasts.java`
+  - Source: User requested the words cut with knife above the hotbar before Stuffed Hoglin knife steps.
+  - Change: Show Cut with knife only when a required knife step has no knife in the active hand. Preserve the feast, its serving sequence and the source tool/container checks.
+- `assets/farmstead_feast/textures/book/village_house.png`
+  - Source: Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.
+  - Change: Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised.
+- `assets/farmstead_feast/lang/en_us.json` â€” `book.farmstead_feast.crop_seeds`
+  - Source: Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons
+  - Change: Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures.
+- `assets/farmstead_feast/lang/en_us.json`
+  - Source: Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.
+  - Change: Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs.
+- `assets/farmstead_feast/lang/*.json`
+  - Source: Original CNK cookbook and Brewers Digest icon translation/font contracts.
+  - Change: Do not override canonical book.item/book.block icon translations with glyphs from a different font. Preserve original pixels and measured slot advances across both books; extension-only icons keep their own font.
+- `assets/farmstead_feast/lang/*.json` â€” `farmstead_feast.tooltip`
+  - Source: User-provided name FARMSTEAD FEAST and original CNK tooltip font/icon
+  - Change: Extension item lore says FARMSTEAD FEAST; retain the existing pixel font, icon and gold styling. The base cnk.tooltip translation stays unchanged.
+- `tools/village_structures.py`
+  - Source: FD VillageStructures.java and five original village compost-pile NBT templates; native 26.3 house pools.
+  - Change: Preserve every source block position, jigsaw, pool weight and rigid projection. Custom block palettes use functional native carriers with generation markers initialized into existing owned blocks/canonical crops when entities load. Village crop processors retain source ordered first-match chances; native village elements remain intact.
+- `data/farmstead_feast/advancement/main/plant_all_crops.json`
+  - Source: FD place_campfire, place_cooking_pot, place_skillet, use_cutting_board, plant_rice and plant_all_crops advancements and successful placement/cutting callbacks.
+  - Change: Keep original titles, descriptions, frames, rewards, crop checklist and parents. Vanilla planting/campfires use successful native BlockPlaceEvent callbacks: the vanilla advancement trigger runs before Paper rolls back cancelled placements. Successful player-only custom planting awards the matching criterion; harvest replant entities and failed placements do not. Successful Pan/Camp Oven placement and completed cutting award their original milestones. Camp Oven uses its canonical icon. No new wording or artwork.
+- `data/farmstead_feast/advancement/main/root.json`
+  - Source: User-provided name Farmstead Feast; original FD advancement descriptions, titles and root background
+  - Change: Create a separate Farmstead Feast advancement tab. Keep imported FD milestone wording, use canonical item predicates/icons, and move hidden book flags/toasts under separate invisible extension roots.
+- `plugin/src/main/java/io/farmsteadfeast/CampOvens.java`
+  - Source: FD CookingPotBlockEntity.usedRecipeTracker, splitAndSpawnExperience, awardUsedRecipes and CookingPotBlock.onRemove.
+  - Change: Persist completed cooking counts per source recipe; round each recipe fractional XP independently on collection or breaking. Spawn native experience orbs for pickup, Mending and XP events. Preserve accumulated experience from older saved ovens; claiming clears it once. No new assets or wording.
+- `plugin/src/main/java/io/farmsteadfeast/KnifeInteractions.java`
+  - Source: FD KnifeItem.useOn, KnifeEvents.onCakeInteraction/onKnifeKnockback and drops_cake_slice tag; native Paper pumpkin shearing protection and cake states.
+  - Change: Canonical knives carve pumpkins with source facing, four seeds and one durability; preserve Paper shearing protection. Slice all seven vanilla cake portions and all seventeen candle cakes, returning their candle and canonical Cake Slice without knife wear. Keep source sound, item-use stats, both hands and native adventure/protection checks. Source knockback strength minus0.1 applies before resistance, preserving native airborne/grounded velocity and other listeners. Original canonical CNK tool stats remain unchanged; no new assets or wording.
+- `plugin/src/main/java/io/farmsteadfeast/Soils.java`
+  - Source: FD KeepRichSoilTreeMixin and KeepRichSoilGiantTreeMixin.
+  - Change: Remove only owned Rich Soil dirt/podzol substitutions from native StructureGrowEvent changes; retain ordinary tree growth, event cancellation and all other ground changes. Persistent original soil/name survives ordinary and giant-tree ground preparation. No new assets or wording.
+- `plugin/src/main/java/io/farmsteadfeast/Farmers.java`
+  - Source: FD villager_plantable_seeds tag and VillagersTargetRichSoilMixin; pinned NeoForge21.1.219 HarvestFarmland patch; target native HarvestFarmland/UseBonemeal weighted behavior and CNK canonical crop callbacks.
+  - Change: Extend actual native work controls for cabbage seeds, tomato seeds and onions. Keep native schedule/navigation, task weights, timings, pickup, protection and existing villager-food components. During a synchronous native work check only, adapt matching seed stacks and owned crop sensors; restore original counts/components/backing in finally. Accepted planting/harvest/bonemeal use canonical crop callbacks and source FD crop growth/yields. Check actual carrier protection too; automated harvest cannot borrow a nearby player Fortune level. Native planting sounds and bonemeal particles replace duplicate callback feedback. No global shared-carrier seed tag, added item, artwork or wording.
+- `data/farmstead_feast/item_modifier/composting/refresh.json`
+  - Source: FD generated NeoForge item/compostables data map; native Minecraft 26.3 compostable context providers.
+  - Change: Apply exact source chances to implemented canonical foods, crops, seeds and materials, including original CNK loot and native recipe results. Native composters preserve the guaranteed first layer, hopper input, bone-meal output and native consumption. Give native composter use priority over whole-feast placement unless sneaking. Refresh old inventory copies on load/inventory changes without changing names, counts, lore, meals or other components. Deferred plants/colonies remain pending; no new book text/art.
+- `data/farmstead_feast/villager_trade/*`
+  - Source: FD VillagerEvents farmer/wanderer lists and BasicItemListing helpers; original CNK rice/tomato offers and native 26.3 villager_trade tags.
+  - Change: Append novice onion purchases (26 for one emerald, 16 uses, 2 XP) and apprentice cabbage purchases (16 for one emerald, 16 uses, 5 XP). Wandering traders may sell one cabbage seed, tomato seed, rice or onion for one emerald, one use and 12 XP, matching the source helper arguments; all use 0.05 reputation discount. Retain the canonical CNK tomato/rice novice offers, 12 crops for one emerald, 16 uses and 2 XP, instead of duplicate FD 26/20-crop offers. Append to existing native pools without replacing vanilla or CNK entries; preserve native random selection, restocking and discounts. No new book text/art.
+- `plugin/src/main/java/io/farmsteadfeast/TradeIngredients.java`
+  - Source: Native TradeCost component predicates; original CNK rice offer hard-codes obsolete medium composting, while canonical rice now uses source FD low composting.
+  - Change: Match known farmer crop costs by canonical carrier, item model and item name instead of mutable food/lore/compost data. New trade definitions and existing farmer offers use the same rule; normalize old costs on merchant open without changing prices, uses, demand, discounts, XP, outputs or other trades. Custom player names and extra item data remain accepted; unrelated crops/carriers are rejected. Merchant cost previews retain original item names/models.
+- `plugin/src/main/java/io/farmsteadfeast/AnimalFoods.java`
+  - Source: FD generated cat_food, chicken_food, parrot_food, pig_food and rabbit_food item tags; native Minecraft 26.3 mob interactions and TemptGoal.
+  - Change: Canonical raw cod/salmon fillets feed cats; cabbage seeds, tomato seeds and rice feed chickens/parrots; whole cabbage and tomatoes feed pigs; whole cabbage feeds rabbits. Keep raw/cooked and whole/leaf distinctions. Extend existing temptation predicates without replacing native goals, speeds, fear, poses or vanilla foods. Bridge only a recognized feeding interaction through a native accepted food type, preserving original item components and restoring the canonical hand stack/count in finally. Native breeding, growth, tame/heal chances, cooldowns, sounds, ownership, creative consumption and cancellable events remain authoritative. Restore predicates on unload/death/plugin disable. No new item, recipe, prose or art; the internal goal hook is specific to the tested 26.3 runtime.
+- `plugin/src/main/java/io/farmsteadfeast/FoodServing.java`
+  - Source: FD FoodServingRecipe matches/assemble/getRemainingItems; CookingPotBlockEntity meal/container components; CookingPotItem maximum stack size one.
+  - Change: Use existing saved Camp Oven meals/containers in native 2x2/3x3 crafting and automated crafters. One serving consumes one matching container and returns the original pot with one fewer stored meal. Preserve names, texture profile, food components and unrelated PDC; assembly/preview never mutates ingredients. Reject empty pots, wrong/extra inputs and malformed saved payloads. Special recipe has no static native-book entry or redundant cookbook page. New Camp Ovens have source max stack one; legacy stacks and their counts remain intact. No new wording or artwork.
+- `data/farmstead_feast/advancement/main/culinary_extravaganza.json`
+  - Source: User title; CNK Seasoned inventory criteria and native advancement progress.
+  - Change: Automatically derive unique recipe results from all integrated station/native catalogs and recipe registrations; retain CNK base criteria. Include all compiled native crafting/heating results, brewing drinks and the successful Booze Wine creature callback. Ignore wine timestamps in acquisition predicates. One persistent criterion per distinct result, visible native progress, no tick polling. Authored description.
+- `assets/minecraft/atlases/blocks.json`
+  - Source: Original CNK blocks atlas and FSF canvas-sign atlas directory.
+  - Change: Retain CNK entity sprite sources and append the existing canvas-sign source. Restores Fizz textures without altering source pixels.
+- `assets/farmstead_feast/font/icons.json`
+  - Source: Original Trails & Tales vanilla icons, core ingredient icons and knife icons.
+  - Change: Move Trails & Tales vanilla glyphs to U+F300 and knife glyphs to U+ED20; fixes Pink Petals/Rice Panicle and Canvas/Stone Knife collisions. Pixels, advances and discovery flags are preserved.
+- `data/cnk/tags/function/addons/cookbook`
+  - Source: User request for the existing six cookbook sections and canonical CNK recipe categories.
+  - Change: Preserve canonical CNK categories and classify new preparations by culinary role: staples, drinks/snacks, light dishes, hearty dishes, whole feasts and desserts. Native crafting and furnace recipes remain in the native book.
+- `tools/food_recipes.py`
+  - Source: Original CNK normal Egg icon, existing per-player alternative discovery and three compatible vanilla egg identities.
+  - Change: Prefer the normal Egg for interchangeable egg groups, including when only blue/brown egg is discovered. Keep actual recipe alternatives, strict single-egg requirements and discovery flags unchanged.
+- `assets/farmstead_feast/textures/book/village_house.png`
+  - Source: Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.
+  - Change: Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised.
+- `assets/farmstead_feast/lang/en_us.json` â€” `book.farmstead_feast.crop_seeds`
+  - Source: Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons
+  - Change: Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures.
+- `assets/farmstead_feast/lang/en_us.json`
+  - Source: Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.
+  - Change: Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs.
+
+Original FD block textures, Pan model geometry, sounds, item names and warning translations are reused. Only resource identifiers change to the addon namespace. Vanilla icon provenance is pinned in `config/vanilla-icons.json`; recipe provenance is in `config/vanilla-campfire-recipes.json`.

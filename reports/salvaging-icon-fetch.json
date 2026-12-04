@@ -1,0 +1,266 @@
+{
+  "assets/minecraft/textures/item/acacia_boat.png": [
+    {
+      "name": "acacia_boat",
+      "translation_key": "item.minecraft.acacia_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/acacia_chest_boat.png": [
+    {
+      "name": "acacia_chest_boat",
+      "translation_key": "item.minecraft.acacia_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/block/amethyst_block.png": [
+    {
+      "name": "amethyst_block",
+      "translation_key": "block.minecraft.amethyst_block"
+    }
+  ],
+  "assets/minecraft/textures/item/bamboo_chest_raft.png": [
+    {
+      "name": "bamboo_chest_raft",
+      "translation_key": "item.minecraft.bamboo_chest_raft"
+    }
+  ],
+  "assets/minecraft/textures/item/bamboo_raft.png": [
+    {
+      "name": "bamboo_raft",
+      "translation_key": "item.minecraft.bamboo_raft"
+    }
+  ],
+  "assets/minecraft/textures/item/birch_boat.png": [
+    {
+      "name": "birch_boat",
+      "translation_key": "item.minecraft.birch_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/birch_chest_boat.png": [
+    {
+      "name": "birch_chest_boat",
+      "translation_key": "item.minecraft.birch_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/block/bricks.png": [
+    {
+      "name": "bricks",
+      "translation_key": "block.minecraft.bricks"
+    }
+  ],
+  "assets/minecraft/textures/item/cherry_boat.png": [
+    {
+      "name": "cherry_boat",
+      "translation_key": "item.minecraft.cherry_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/cherry_chest_boat.png": [
+    {
+      "name": "cherry_chest_boat",
+      "translation_key": "item.minecraft.cherry_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/block/chest.png": [
+    {
+      "name": "chest",
+      "translation_key": "block.minecraft.chest"
+    }
+  ],
+  "assets/minecraft/textures/item/chest_minecart.png": [
+    {
+      "name": "chest_minecart",
+      "translation_key": "item.minecraft.chest_minecart"
+    }
+  ],
+  "assets/minecraft/textures/block/cobbled_deepslate.png": [
+    {
+      "name": "cobbled_deepslate",
+      "translation_key": "block.minecraft.cobbled_deepslate"
+    }
+  ],
+  "assets/minecraft/textures/block/cobblestone.png": [
+    {
+      "name": "cobblestone",
+      "translation_key": "block.minecraft.cobblestone"
+    }
+  ],
+  "assets/minecraft/textures/item/dark_oak_boat.png": [
+    {
+      "name": "dark_oak_boat",
+      "translation_key": "item.minecraft.dark_oak_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/dark_oak_chest_boat.png": [
+    {
+      "name": "dark_oak_chest_boat",
+      "translation_key": "item.minecraft.dark_oak_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/block/deepslate.png": [
+    {
+      "name": "deepslate",
+      "translation_key": "block.minecraft.deepslate"
+    }
+  ],
+  "assets/minecraft/textures/block/furnace_front.png": [
+    {
+      "name": "furnace",
+      "translation_key": "block.minecraft.furnace"
+    }
+  ],
+  "assets/minecraft/textures/item/furnace_minecart.png": [
+    {
+      "name": "furnace_minecart",
+      "translation_key": "item.minecraft.furnace_minecart"
+    }
+  ],
+  "assets/minecraft/textures/item/hopper.png": [
+    {
+      "name": "hopper",
+      "translation_key": "item.minecraft.hopper"
+    }
+  ],
+  "assets/minecraft/textures/item/hopper_minecart.png": [
+    {
+      "name": "hopper_minecart",
+      "translation_key": "item.minecraft.hopper_minecart"
+    }
+  ],
+  "assets/minecraft/textures/item/iron_nugget.png": [
+    {
+      "name": "iron_nugget",
+      "translation_key": "item.minecraft.iron_nugget"
+    }
+  ],
+  "assets/minecraft/textures/item/jungle_boat.png": [
+    {
+      "name": "jungle_boat",
+      "translation_key": "item.minecraft.jungle_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/jungle_chest_boat.png": [
+    {
+      "name": "jungle_chest_boat",
+      "translation_key": "item.minecraft.jungle_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/leather.png": [
+    {
+      "name": "leather",
+      "translation_key": "item.minecraft.leather"
+    }
+  ],
+  "assets/minecraft/textures/item/leather_boots.png": [
+    {
+      "name": "leather_boots",
+      "translation_key": "item.minecraft.leather_boots"
+    }
+  ],
+  "assets/minecraft/textures/item/leather_chestplate.png": [
+    {
+      "name": "leather_chestplate",
+      "translation_key": "item.minecraft.leather_chestplate"
+    }
+  ],
+  "assets/minecraft/textures/item/leather_helmet.png": [
+    {
+      "name": "leather_helmet",
+      "translation_key": "item.minecraft.leather_helmet"
+    }
+  ],
+  "assets/minecraft/textures/item/leather_horse_armor.png": [
+    {
+      "name": "leather_horse_armor",
+      "translation_key": "item.minecraft.leather_horse_armor"
+    }
+  ],
+  "assets/minecraft/textures/item/leather_leggings.png": [
+    {
+      "name": "leather_leggings",
+      "translation_key": "item.minecraft.leather_leggings"
+    }
+  ],
+  "assets/minecraft/textures/item/mangrove_boat.png": [
+    {
+      "name": "mangrove_boat",
+      "translation_key": "item.minecraft.mangrove_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/mangrove_chest_boat.png": [
+    {
+      "name": "mangrove_chest_boat",
+      "translation_key": "item.minecraft.mangrove_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/minecart.png": [
+    {
+      "name": "minecart",
+      "translation_key": "item.minecraft.minecart"
+    }
+  ],
+  "assets/minecraft/textures/item/nether_brick.png": [
+    {
+      "name": "nether_brick",
+      "translation_key": "item.minecraft.nether_brick"
+    }
+  ],
+  "assets/minecraft/textures/block/nether_bricks.png": [
+    {
+      "name": "nether_bricks",
+      "translation_key": "block.minecraft.nether_bricks"
+    }
+  ],
+  "assets/minecraft/textures/item/oak_boat.png": [
+    {
+      "name": "oak_boat",
+      "translation_key": "item.minecraft.oak_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/oak_chest_boat.png": [
+    {
+      "name": "oak_chest_boat",
+      "translation_key": "item.minecraft.oak_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/quartz.png": [
+    {
+      "name": "quartz",
+      "translation_key": "item.minecraft.quartz"
+    }
+  ],
+  "assets/minecraft/textures/block/quartz_block_side.png": [
+    {
+      "name": "quartz_block",
+      "translation_key": "block.minecraft.quartz_block"
+    }
+  ],
+  "assets/minecraft/textures/item/saddle.png": [
+    {
+      "name": "saddle",
+      "translation_key": "item.minecraft.saddle"
+    }
+  ],
+  "assets/minecraft/textures/item/spruce_boat.png": [
+    {
+      "name": "spruce_boat",
+      "translation_key": "item.minecraft.spruce_boat"
+    }
+  ],
+  "assets/minecraft/textures/item/spruce_chest_boat.png": [
+    {
+      "name": "spruce_chest_boat",
+      "translation_key": "item.minecraft.spruce_chest_boat"
+    }
+  ],
+  "assets/minecraft/textures/block/tnt_side.png": [
+    {
+      "name": "tnt",
+      "translation_key": "block.minecraft.tnt"
+    }
+  ],
+  "assets/minecraft/textures/item/tnt_minecart.png": [
+    {
+      "name": "tnt_minecart",
+      "translation_key": "item.minecraft.tnt_minecart"
+    }
+  ]
+}

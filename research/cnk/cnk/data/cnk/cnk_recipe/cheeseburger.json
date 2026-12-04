@@ -1,0 +1,16 @@
+{
+    "id": "cheeseburger",
+    "name": "Cheeseburger",
+    "ingredients": [
+        "minecraft:bread",
+        "cnk:beef_cutlets",
+        "cnk:lettuce",
+        "cnk:tomato",
+        "cnk:cheese"
+    ],
+    "nutrition": 11,
+    "saturation": 14.3,
+    "category": "hearty",
+    "tool": "cooking_pot",
+    "plateable": true
+}

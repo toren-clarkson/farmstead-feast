@@ -1,0 +1,14 @@
+{
+    "id": "caramel",
+    "name": "Caramel",
+    "ingredients": [
+        "minecraft:sugar",
+        "cnk:butter",
+        "cnk:milk_bottle"
+    ],
+    "nutrition": 6,
+    "saturation": 2.1,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

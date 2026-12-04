@@ -1,0 +1,13 @@
+{
+    "id": "raisin_cookie",
+    "name": "Raisin Cookie",
+    "ingredients": [
+        "minecraft:cookie",
+        "cnk:raisins",
+        "minecraft:wheat"
+    ],
+    "nutrition": 9,
+    "saturation": 6.3,
+    "category": "desserts",
+    "tool": "cooking_pot"
+}

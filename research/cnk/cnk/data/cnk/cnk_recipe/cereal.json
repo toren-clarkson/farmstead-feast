@@ -1,0 +1,14 @@
+{
+    "id": "cereal",
+    "name": "Cereal",
+    "ingredients": [
+        "minecraft:wheat",
+        "cnk:milk_bottle",
+        "minecraft:sugar"
+    ],
+    "nutrition": 6,
+    "saturation": 3.6,
+    "category": "light",
+    "tool": "cooking_pot",
+    "plateable": true
+}

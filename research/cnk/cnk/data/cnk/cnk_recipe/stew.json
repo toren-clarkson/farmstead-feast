@@ -1,0 +1,14 @@
+{
+    "id": "stew",
+    "name": "Stew",
+    "ingredients": [
+        "cnk:any_meat",
+        "cnk:any_vegetable",
+        "cnk:any_vegetable",
+        "cnk:any_vegetable"
+    ],
+    "nutrition": 7,
+    "saturation": 8.4,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

@@ -1,0 +1,14 @@
+{
+    "id": "grilled_cheese",
+    "name": "Grilled Cheese",
+    "ingredients": [
+        "minecraft:bread",
+        "cnk:cheese",
+        "cnk:butter"
+    ],
+    "nutrition": 9,
+    "saturation": 12.6,
+    "category": "hearty",
+    "tool": "cooking_pot",
+    "plateable": true
+}

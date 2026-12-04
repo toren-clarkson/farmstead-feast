@@ -1,0 +1,9 @@
+# Cutting-board native attack and automated command feedback
+
+The previous knife test synthesized a pre-attack event with `willAttack=true`. Real Interaction entities follow their special attack handling, including a Bukkit damage/protection event and the native player-hurt-entity advancement trigger. CNK's original hit reward then returns the held board item. The synthetic event test did not exercise that chain.
+
+The addon now prefixes CNK's canonical board hit function. A knife hitting an occupied board dispatches its stored item through the existing cutting recipes with the canonical player context, then cleans up that temporary context. Empty-hand and other-tool hit behavior remain canonical; axe right-click stripping and one-item storage remain intact. The Java pre-attack shortcut is removed. The regression now calls native Interaction attack handling and checks that the original chicken is not returned, that the board is consumed, and that two canonical chicken cutlets are produced.
+
+All companion-initiated commands now use one native command source which rejects success feedback and operator broadcasts while accepting failures. Books, board automation, villager farming, tomatoes, soil boosts, pan placement and village crops share this path. Console/admin permissions, world gamerules and player operator status are unchanged. Intentional gameplay messages/sounds, startup information and genuine errors are retained. A native dispatcher probe checks the policy and broadcasts a success marker; validation fails if that marker leaks into the console.
+
+This update requires the matching plugin and addon datapack. Original CNK and FD repositories remain unchanged; the hit hook is an addon override. Exact artifact hashes and counts are in the validation reports. Native tests cover the real attack/advancement/reward path; a live rendered-client acceptance session was not performed for this checkpoint.

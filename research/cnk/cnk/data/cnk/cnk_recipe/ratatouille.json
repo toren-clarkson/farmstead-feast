@@ -1,0 +1,14 @@
+{
+    "id": "ratatouille",
+    "name": "Ratatouille",
+    "ingredients": [
+        "cnk:tomato",
+        "minecraft:beetroot",
+        "minecraft:carrot",
+        "minecraft:pumpkin"
+    ],
+    "nutrition": 8,
+    "saturation": 9.6,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

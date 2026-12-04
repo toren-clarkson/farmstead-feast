@@ -1,0 +1,15 @@
+{
+    "id": "full_irish",
+    "name": "Full Irish",
+    "ingredients": [
+        "cnk:pork_cutlets",
+        "minecraft:egg",
+        "minecraft:bread",
+        "cnk:tomato",
+        "minecraft:potato"
+    ],
+    "nutrition": 12,
+    "saturation": 14.4,
+    "category": "hearty",
+    "tool": "cooking_pot"
+}

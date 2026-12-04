@@ -1,0 +1,2252 @@
+{
+  "name": "Farmstead Feast",
+  "namespace": "farmstead_feast",
+  "version": "0.50.0-dev",
+  "status": "applicable_core_implemented_with_adaptations",
+  "complete_applicable_core": true,
+  "complete_farmer_delight_port": false,
+  "full_runtime_validation": false,
+  "source_totals": {
+    "visible_items": 184,
+    "canonical_cnk_merges": 49,
+    "new_item_concepts": 135,
+    "recipes": 333,
+    "advancements": 218,
+    "structures": 5
+  },
+  "food": {
+    "food_definitions": 399,
+    "new_pot_recipes": 16,
+    "cutting_recipes": 14,
+    "pan_recipes": 45,
+    "assembly_recipes": 36,
+    "pot_decisions": {
+      "implemented_assembly": 21,
+      "pending_station": 19,
+      "pending": 3,
+      "implemented_shared_pot": 8,
+      "implemented": 16,
+      "implemented_native": 7,
+      "retained_cnk": 1
+    },
+    "paper_native_recipes": 167,
+    "station_crafting_alternatives": 3,
+    "native_food_recipes": 7,
+    "shared_pot_alternatives": 8,
+    "material_cutting_recipes": 84,
+    "material_items": 4,
+    "salvaging_recipes": 33,
+    "trails_tales_recipes": 24,
+    "nethers_delight_recipes": 12,
+    "moredelight_recipes": 36,
+    "ends_delight_recipes": 68,
+    "barbeques_delight_recipes": 24,
+    "vintage_delight_recipes": 82,
+    "veggies_delight_recipes": 99,
+    "dumplings_delight_recipes": 24,
+    "straw_harvest_sources": 4,
+    "structure_loot_tables": 17,
+    "visible_advancements": 22,
+    "camp_oven_fd_recipes": 123,
+    "camp_oven_cnk_recipes": 116
+  },
+  "recipe_coverage": {
+    "implemented_recipe": 304,
+    "not_applicable_optional_integration": 29
+  },
+  "implemented": [
+    "Onion and distinct cabbage crop lifecycles, scythe replanting, bonemeal and cleanup",
+    "Source-exact Fortune binomial bonuses for onions and cabbage seeds with actual main/offhand tool selection",
+    "Seed acquisition and per-player discovery pages",
+    "Persistent dimension registry for added crop growth/cleanup and placed Pan ticking outside vanilla dimensions",
+    "Measured seed-page tab alignment and automatic command-feedback guard",
+    "Generic ingredient membership and discovery; per-player valid-alternative icons",
+    "Native 26.3 Shelf Mushroom accepted in Any Mushroom and the existing mushroom-as-vegetable categories, with source-specific mushroom requirements preserved",
+    "Capacity-aware pot recipes, source cooking durations and yields, containers and remainders",
+    "External serving container on a full pot preserves all five-food combinations",
+    "Knife cutting routes and existing CNK cuts with FD secondary drops",
+    "Tool-aware material cutting on the same board, including log stripping, dyes, clay and gravel",
+    "Source salvaging recipes with hoes, pickaxes and shears, including independent rare-output rolls",
+    "Eleven FD cabinet variants with original open/closed assets and native storage, hoppers, comparators, names and persistent contents",
+    "Six FD crop crates with source nine-to-one packing/unpacking, original cube assets, persistent placement, native mining and piston movement",
+    "Rice Bags and axis-aware Straw Bales with nine-unit packing/unpacking, native wool/hay behavior and source 1000-tick Straw Bale fuel",
+    "Source-exact composting chances for implemented canonical foods, crops, seeds and materials, with native composter/hopper behavior and old-inventory refresh",
+    "Canonical Netherite Knife smithing with native result-slot tier conversion, source ingredients, retained enchantments/damage/names and unrelated custom data",
+    "Full-block Tatami with source two-material crafting, original twelve facing/pairing variants, sneak-separated placement, persistent state and 400-tick fuel",
+    "FD onion/cabbage farmer purchases and four native wandering-trader offers, retaining canonical CNK tomato/rice trades and repairing stale crop-cost components",
+    "FD animal foods and native temptation for canonical seeds/crops/raw fish: chicken/parrot, pig, rabbit and cat interactions with retained native growth/breeding/taming/healing",
+    "Six source placement/cutting/planting milestones with the nineteen-crop checklist and successful player-only callbacks",
+    "Portable Camp Oven serving through native crafting, returning the original oven with one fewer stored meal and preserving metadata",
+    "Unthreshed Rice Panicles, knife threshing, six-facing Rice Bales and canonical rice processing with CNK seed/yield adaptation",
+    "Eight source wild plants, paired waterlogged wild rice, original shears/Fortune/rare loot, seven cutting routes, native wild-flower interactions and source world generation",
+    "Organic Compost stages and comparator output, Rich Soil/Farmland environmental growth, native moisture/trample/hoe behavior and mushroom colony conversion/harvesting",
+    "Source tree bark item with native 200-tick furnace fuel behavior",
+    "Straw from native grass/wheat loot and canonical CNK rice, including existing scythes and bulk replanting",
+    "Source food assembly in the expanded nine-unit Mixing Bowl with repeat support",
+    "Raw and smoked ham from player knife harvesting, with source Looting and fire rules",
+    "Source FD additions to ten existing structure chest tables, preserving native loot and canonical items",
+    "Generated cookbook station art, item branding and a separate advancement tab",
+    "Canonical CNK Pan crafting, placed skillet cooking and held-use implementation",
+    "All skillet cooking routes on CNK stoves with attached pans; excluded from pots and panless stoves",
+    "Four FD basic knife recipes with canonical CNK tool outputs and source unlock conditions",
+    "Eight FD shared-dish preparation alternatives, preserving canonical CNK outputs and charged-container returns",
+    "Four native food crafting routes and furnace/smoker/campfire fried eggs with original unlocks, timing and XP",
+    "FD Nourishment exhaustion protection and always-eat behavior; source durations, milk/death cleanup and original advancement",
+    "Milk Bottle single-effect cure, Hot Cocoa harmful-effect cure, Melon Juice healing and Apple Cider Absorption",
+    "Ten placeable whole feast/pie definitions with original stage assets, source serving/cutting/eating/leftover/drop rules and persisted state",
+    "Horse Feed source feeding targets/buffs and complete Hay Block/Rice Bale crafting alternatives",
+    "Source wild patches, five village house pools, original compost structures and ordered crop processors",
+    "Canvas rugs, full/half tatami mats, all source canvas signs and their native editing/copying behavior",
+    "Ropes, rope fences/gates, source climbing/spooling/reeling/bells and safety-net bounce/fall rules",
+    "Source tomato budding/fruiting/hanging lifecycles, rope recovery and rotten projectiles",
+    "Native board dispensers, true stack storage, selected tools and native hopper transfers; Camp Oven sided native hopper access",
+    "Source analog comparators for boards, Camp Ovens, feasts and pies with native compare/subtract/scheduling/protection",
+    "Canonical villager pickup/planting/harvesting/bonemeal through native work schedules and protection",
+    "Source pumpkin carving, vanilla/candle cake slicing, reduced knife knockback and Backstabbing acquisition/combat",
+    "Vanilla soup stacks and Rabbit Stew food buff; Rich Soil tree preservation",
+    "Camp Oven raised handle, portable meal preview/fill bar and per-recipe native XP orbs",
+    "All twenty-one visible FD advancements and all applicable core recipe routes"
+  ],
+  "feature_audit": {
+    "report": "reports/feature-coverage.json",
+    "source_behavior_classes": 101,
+    "matching_native_validation": true
+  },
+  "adaptations": [
+    "User-requested basket adaptation: both basket types always place and collect facing up, including migration of saved sideways/downward visuals; stored inventory, names and native automation remain intact.",
+    "Owned baskets and closed rope fences/gates use conservative invisible client collision envelopes to prevent air-versus-solid movement corrections. Exact hollow/thin collision shapes require client block support. Nets use matching half-slab collision; the technical Petrified Oak Slab is invisible, and opaque supporting floor geometry is restored by a passive display. Ordinary oak slabs and attached natural vines remain unchanged.",
+    "Canonical CNK identities, food/combat stats and existing station mechanics remain where integration was explicitly requested. The stove keeps its CNK attached-pan design rather than adding a duplicate six-position FD grill.",
+    "Custom client registries, FD HUD overlays/creative tab/particle types, custom held-arm pose and rotating held ingredient require a client mod; the port uses native feedback and the existing cookbook instead. Deprecated Comfort has no survival acquisition upstream.",
+    "Native carriers retain some collision/mining/fire/blast/break-particle/prediction behavior. Pot/Pan/head-backed feasts cannot reproduce custom waterlogged voxel shapes; mats retain native carpet collision, wet rope a thin wall strip, and the safety net refuses piston movement to avoid a cached-slab ghost.",
+    "Gleaming Salad uses its source particles and display brightness; it does not emit source world light. Native canvas-sign editing retains the vanilla editor background/text offsets. Selective unused chest-slot hover highlighting cannot be removed by a resource pack.",
+    "Generated Backstabbing on an unsupported ordinary sword is removed while preserving other enchantments rather than rerolling the complete loader RNG list. World generation uses original filters/weights/geometry with target-version RNG/order differences.",
+    "Soup default components are applied to acquired/observed stacks at native event boundaries and player refresh, rather than changing a client registry. Other packs custom soup models are preserved."
+  ],
+  "pending": [
+    "Broad multiplayer and long-duration soak testing remain outside the isolated acceptance checks",
+    "Exact client-mod parity and conditional third-party loader integrations remain platform/applicability exceptions; see adaptations",
+    "Connected-client observations and their artifact hashes are recorded separately in reports/client-validation.json"
+  ],
+  "automated_validation": {
+    "headless_runtime": "passed",
+    "runtime_checks": 2683,
+    "manifest_component_codec": "passed",
+    "headless_manifest_stacks": 1097,
+    "paper_companion_build": "compiled",
+    "paper_runtime": "passed",
+    "paper_runtime_checks": 29017,
+    "runtime_matches_current_data": true,
+    "source_asset_layout_tests": "passed",
+    "unit_checks": 186,
+    "unit_matches_current_data": true,
+    "unit_matches_current_assets": true
+  },
+  "content_sha256": {
+    "data": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6",
+    "resource": "69a5cb94bb0ca665e54dcb4c6dddb18918a3e374b31bb5b52d0a9e0101cd41bd"
+  },
+  "expansions": {
+    "trails_tales": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 34,
+      "new_items": 24,
+      "recipes": 24,
+      "scope_and_adaptations": "TRAILS-AND-TALES.md",
+      "item_dispositions": [
+        {
+          "source": "trailandtales_delight:cooked_sniffer_egg_block",
+          "target": "farmstead_feast:cooked_sniffer_egg_block",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:stuffed_sniffer_egg_block",
+          "target": "farmstead_feast:stuffed_sniffer_egg_block",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:stuffed_sniffer_egg",
+          "target": "farmstead_feast:stuffed_sniffer_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cherry_cheese_pie",
+          "target": "farmstead_feast:cherry_cheese_pie",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cherry_cake",
+          "target": "farmstead_feast:cherry_cake",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cheese_wheel",
+          "target": "farmstead_feast:cheese_wheel",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cherry_cheese_pie_slice",
+          "target": "farmstead_feast:cherry_cheese_pie_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cherry_cake_slice",
+          "target": "farmstead_feast:cherry_cake_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cheese_slice",
+          "target": "cnk:cheese",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:cherry_cheese_slice",
+          "target": "farmstead_feast:cherry_cheese_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:lantern_fruit_seeds",
+          "target": "farmstead_feast:lantern_fruit_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:pottery_cooking_pot",
+          "target": "farmstead_feast:camp_oven",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:mud_stove",
+          "target": "cnk:stove",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:lantern_fruit_crate",
+          "target": "farmstead_feast:lantern_fruit_crate",
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "trailandtales_delight:pitcher_taro_crate",
+          "target": "farmstead_feast:pitcher_taro_crate",
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "trailandtales_delight:cherry_iron_knife",
+          "target": "cnk:iron_knife",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:sniffer_eggshell_knife",
+          "target": "cnk:iron_knife",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:sniffer_eggshell",
+          "target": "farmstead_feast:sniffer_eggshell",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:curd_block",
+          "target": "cnk:cheese",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:fried_sniffer_egg",
+          "target": "farmstead_feast:fried_sniffer_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:baked_pitcher_pod",
+          "target": "farmstead_feast:baked_pitcher_pod",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:baked_torchflower_seeds",
+          "target": "farmstead_feast:baked_torchflower_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:pitcher_taro",
+          "target": "farmstead_feast:pitcher_taro",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cooked_pitcher_taro",
+          "target": "farmstead_feast:cooked_pitcher_taro",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:ancient_coffee",
+          "target": "farmstead_feast:ancient_coffee",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:pitcher_plant_tea",
+          "target": "farmstead_feast:pitcher_plant_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:torchflower_tea",
+          "target": "farmstead_feast:torchflower_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:cherry_petal_tea",
+          "target": "farmstead_feast:cherry_petal_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:lantern_fruit",
+          "target": "farmstead_feast:lantern_fruit",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:golden_lantern_fruit",
+          "target": "farmstead_feast:golden_lantern_fruit",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:pottery_bowl",
+          "target": "minecraft:bowl",
+          "status": "merged"
+        },
+        {
+          "source": "trailandtales_delight:cherry_petal",
+          "target": "farmstead_feast:cherry_petal",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:dried_cherry_petal",
+          "target": "farmstead_feast:dried_cherry_petal",
+          "status": "implemented"
+        },
+        {
+          "source": "trailandtales_delight:pitcher_plant",
+          "target": "minecraft:pitcher_plant",
+          "status": "merged"
+        }
+      ]
+    },
+    "nethers_delight": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 33,
+      "new_items": 18,
+      "recipes": 12,
+      "scope_and_adaptations": "NETHERS-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "nethersdelight:blackstone_stove",
+          "target": "cnk:stove",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:blackstone_furnace",
+          "target": "minecraft:furnace",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:nether_brick_smoker",
+          "target": "minecraft:smoker",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:blackstone_blast_furnace",
+          "target": "minecraft:blast_furnace",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:crimson_fungus_colony",
+          "target": "farmstead_feast:crimson_fungus_colony",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:warped_fungus_colony",
+          "target": "farmstead_feast:warped_fungus_colony",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:soul_compost",
+          "target": "farmstead_feast:soul_compost",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:rich_soul_soil",
+          "target": "farmstead_feast:rich_soul_soil",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:mimicarnation",
+          "target": "farmstead_feast:mimicarnation",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:hoglin_trophy",
+          "target": "farmstead_feast:hoglin_trophy",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:stuffed_hoglin",
+          "target": "farmstead_feast:stuffed_hoglin",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:propelplant_cane",
+          "target": "farmstead_feast:propelplant_cane",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:propelplant_torch",
+          "target": "farmstead_feast:propelplant_torch",
+          "status": "omitted_optional_nonculinary"
+        },
+        {
+          "source": "nethersdelight:hoglin_hide",
+          "target": "farmstead_feast:hoglin_hide",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:raw_stuffed_hoglin",
+          "target": "farmstead_feast:raw_stuffed_hoglin",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:hoglin_loin",
+          "target": "farmstead_feast:hoglin_loin",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:hoglin_sirloin",
+          "target": "farmstead_feast:hoglin_sirloin",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:strider_slice",
+          "target": "farmstead_feast:strider_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:ground_strider",
+          "target": "farmstead_feast:ground_strider",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:hoglin_ear",
+          "target": "farmstead_feast:hoglin_ear",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:warped_moldy_meat",
+          "target": "farmstead_feast:warped_moldy_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:grilled_strider",
+          "target": "farmstead_feast:grilled_strider",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:strider_moss_stew",
+          "target": "farmstead_feast:strider_moss_stew",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:plate_of_stuffed_hoglin_snout",
+          "target": "farmstead_feast:plate_of_stuffed_hoglin_snout",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:plate_of_stuffed_hoglin_ham",
+          "target": "farmstead_feast:plate_of_stuffed_hoglin_ham",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:plate_of_stuffed_hoglin_roast",
+          "target": "farmstead_feast:plate_of_stuffed_hoglin_roast",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:propelpearl",
+          "target": "farmstead_feast:propelpearl",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:nether_skewer",
+          "target": "farmstead_feast:nether_skewer",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:magma_gelatin",
+          "target": "farmstead_feast:magma_gelatin",
+          "status": "implemented"
+        },
+        {
+          "source": "nethersdelight:iron_machete",
+          "target": "cnk:iron_knife",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:diamond_machete",
+          "target": "cnk:diamond_knife",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:netherite_machete",
+          "target": "cnk:netherite_knife",
+          "status": "merged"
+        },
+        {
+          "source": "nethersdelight:golden_machete",
+          "target": "cnk:golden_knife",
+          "status": "merged"
+        }
+      ]
+    },
+    "moredelight": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 36,
+      "new_items": 31,
+      "recipes": 36,
+      "scope_and_adaptations": "MORE-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "moredelight:wooden_knife",
+          "target": "cnk:wooden_knife",
+          "status": "merged"
+        },
+        {
+          "source": "moredelight:stone_knife",
+          "target": "cnk:stone_knife",
+          "status": "merged"
+        },
+        {
+          "source": "moredelight:diced_potatoes",
+          "target": "farmstead_feast:diced_potatoes",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:chocolate_popsicle",
+          "target": "farmstead_feast:chocolate_popsicle",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:omelette",
+          "target": "farmstead_feast:omelette",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:cooked_rice_with_chicken_cuts",
+          "target": "farmstead_feast:cooked_rice_with_chicken_cuts",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:cooked_rice_with_beef",
+          "target": "farmstead_feast:cooked_rice_with_beef",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:cooked_rice_with_porkchop",
+          "target": "farmstead_feast:cooked_rice_with_porkchop",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:creamy_pasta_with_ham",
+          "target": "farmstead_feast:creamy_pasta_with_ham",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:creamy_pasta_with_chicken_cuts",
+          "target": "farmstead_feast:creamy_pasta_with_chicken_cuts",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:mashed_potatoes",
+          "target": "farmstead_feast:mashed_potatoes",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:diced_potatoes_with_chicken_cuts",
+          "target": "farmstead_feast:diced_potatoes_with_chicken_cuts",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:diced_potatoes_with_beef",
+          "target": "farmstead_feast:diced_potatoes_with_beef",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:diced_potatoes_with_porkchop",
+          "target": "farmstead_feast:diced_potatoes_with_porkchop",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:diced_potatoes_with_egg_and_tomato",
+          "target": "farmstead_feast:diced_potatoes_with_egg_and_tomato",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:potato_salad",
+          "target": "farmstead_feast:potato_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:chicken_salad",
+          "target": "farmstead_feast:chicken_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:carrot_soup",
+          "target": "farmstead_feast:carrot_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:simple_hamburger",
+          "target": "farmstead_feast:simple_hamburger",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:hamburger_with_cheese",
+          "target": "farmstead_feast:hamburger_with_cheese",
+          "status": "omitted_optional_mod_compatibility"
+        },
+        {
+          "source": "moredelight:hamburger_with_egg",
+          "target": "farmstead_feast:hamburger_with_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:loaded_hamburger",
+          "target": "farmstead_feast:loaded_hamburger",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:chicken_sandwich_with_egg_and_tomato",
+          "target": "farmstead_feast:chicken_sandwich_with_egg_and_tomato",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:steak_sandwich",
+          "target": "farmstead_feast:steak_sandwich",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:porkchop_sandwich",
+          "target": "farmstead_feast:porkchop_sandwich",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:egg_with_bacon_sandwich",
+          "target": "farmstead_feast:egg_with_bacon_sandwich",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:tomato_sandwich",
+          "target": "farmstead_feast:tomato_sandwich",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:bread_slice",
+          "target": "farmstead_feast:bread_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast",
+          "target": "farmstead_feast:toast",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_egg",
+          "target": "farmstead_feast:toast_with_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_honey",
+          "target": "farmstead_feast:toast_with_honey",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_sweet_berries",
+          "target": "farmstead_feast:toast_with_sweet_berries",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_glow_berries",
+          "target": "farmstead_feast:toast_with_glow_berries",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_chocolate",
+          "target": "farmstead_feast:toast_with_chocolate",
+          "status": "implemented"
+        },
+        {
+          "source": "moredelight:toast_with_cheese",
+          "target": "farmstead_feast:toast_with_cheese",
+          "status": "omitted_optional_mod_compatibility"
+        },
+        {
+          "source": "moredelight:toast_with_peanut_butter",
+          "target": "farmstead_feast:toast_with_peanut_butter",
+          "status": "omitted_optional_mod_compatibility"
+        }
+      ]
+    },
+    "ends_delight": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 63,
+      "new_items": 57,
+      "recipes": 68,
+      "scope_and_adaptations": "ENDS-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "ends_delight:chorus_fruit_crate",
+          "target": "farmstead_feast:chorus_fruit_crate",
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "ends_delight:end_stove",
+          "target": "cnk:stove",
+          "status": "merged"
+        },
+        {
+          "source": "ends_delight:dragon_egg_shell_knife",
+          "target": "cnk:diamond_knife",
+          "status": "merged"
+        },
+        {
+          "source": "ends_delight:purpur_knife",
+          "target": "cnk:stone_knife",
+          "status": "merged"
+        },
+        {
+          "source": "ends_delight:end_stone_knife",
+          "target": "cnk:stone_knife",
+          "status": "merged"
+        },
+        {
+          "source": "ends_delight:dragon_tooth_knife",
+          "target": "cnk:netherite_knife",
+          "status": "merged"
+        },
+        {
+          "source": "ends_delight:ender_pearl_grain",
+          "target": "farmstead_feast:ender_pearl_grain",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_grain",
+          "target": "farmstead_feast:chorus_fruit_grain",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_succulent",
+          "target": "farmstead_feast:chorus_succulent",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dried_chorus_flower",
+          "target": "farmstead_feast:dried_chorus_flower",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_tooth",
+          "target": "farmstead_feast:dragon_tooth",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:non_hatchable_dragon_egg",
+          "target": "farmstead_feast:non_hatchable_dragon_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:half_dragon_egg_shell",
+          "target": "farmstead_feast:half_dragon_egg_shell",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:liquid_dragon_egg",
+          "target": "farmstead_feast:liquid_dragon_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:fried_dragon_egg",
+          "target": "farmstead_feast:fried_dragon_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:shulker_meat",
+          "target": "farmstead_feast:shulker_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:shulker_meat_slice",
+          "target": "farmstead_feast:shulker_meat_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:roasted_shulker_meat",
+          "target": "farmstead_feast:roasted_shulker_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:roasted_shulker_meat_slice",
+          "target": "farmstead_feast:roasted_shulker_meat_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_leg",
+          "target": "farmstead_feast:dragon_leg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:smoked_dragon_leg",
+          "target": "farmstead_feast:smoked_dragon_leg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:raw_dragon_meat",
+          "target": "farmstead_feast:raw_dragon_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:roasted_dragon_meat",
+          "target": "farmstead_feast:roasted_dragon_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:raw_dragon_meat_cuts",
+          "target": "farmstead_feast:raw_dragon_meat_cuts",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:roasted_dragon_meat_cuts",
+          "target": "farmstead_feast:roasted_dragon_meat_cuts",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:raw_ender_mite_meat",
+          "target": "farmstead_feast:raw_ender_mite_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dried_endermite_meat",
+          "target": "farmstead_feast:dried_endermite_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:enderman_gristle",
+          "target": "farmstead_feast:enderman_gristle",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_sauce",
+          "target": "farmstead_feast:chorus_sauce",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:shulker_omelette_mixture",
+          "target": "farmstead_feast:shulker_omelette_mixture",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:shulker_omelette",
+          "target": "farmstead_feast:shulker_omelette",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:raw_ender_sausage",
+          "target": "farmstead_feast:raw_ender_sausage",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:ender_sausage",
+          "target": "farmstead_feast:ender_sausage",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:ender_bamboo_rice",
+          "target": "farmstead_feast:ender_bamboo_rice",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:stuffed_rice_cake",
+          "target": "farmstead_feast:stuffed_rice_cake",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_flower_pie",
+          "target": "farmstead_feast:chorus_flower_pie",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_cookie",
+          "target": "farmstead_feast:chorus_cookie",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_popsicle",
+          "target": "farmstead_feast:chorus_fruit_popsicle",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_wine",
+          "target": "farmstead_feast:chorus_fruit_wine",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_milk_tea",
+          "target": "farmstead_feast:chorus_fruit_milk_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:bubble_tea",
+          "target": "farmstead_feast:bubble_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_breath_soda",
+          "target": "farmstead_feast:dragon_breath_soda",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_flower_tea",
+          "target": "farmstead_feast:chorus_flower_tea",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_pie",
+          "target": "farmstead_feast:chorus_fruit_pie",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:chorus_fruit_pie_slice",
+          "target": "farmstead_feast:chorus_fruit_pie_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:ender_congee",
+          "target": "farmstead_feast:ender_congee",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_breath_and_chorus_soup",
+          "target": "farmstead_feast:dragon_breath_and_chorus_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:shulker_soup",
+          "target": "farmstead_feast:shulker_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:ender_noodle",
+          "target": "farmstead_feast:ender_noodle",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:enderman_gristle_stew",
+          "target": "farmstead_feast:enderman_gristle_stew",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:stir_fried_shulker_meat",
+          "target": "farmstead_feast:stir_fried_shulker_meat",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:roasted_dragon_steak",
+          "target": "farmstead_feast:roasted_dragon_steak",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:end_mixed_salad",
+          "target": "farmstead_feast:end_mixed_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:assorted_salad",
+          "target": "farmstead_feast:assorted_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:end_barbecue_stick",
+          "target": "farmstead_feast:end_barbecue_stick",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_leg_with_sauce_block",
+          "target": "farmstead_feast:dragon_leg_with_sauce_block",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_leg_with_sauce",
+          "target": "farmstead_feast:dragon_leg_with_sauce",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:steamed_dragon_egg_block",
+          "target": "farmstead_feast:steamed_dragon_egg_block",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:steamed_dragon_egg",
+          "target": "farmstead_feast:steamed_dragon_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_meat_stew_block",
+          "target": "farmstead_feast:dragon_meat_stew_block",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:dragon_meat_stew",
+          "target": "farmstead_feast:dragon_meat_stew",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:grilled_shulker_block",
+          "target": "farmstead_feast:grilled_shulker_block",
+          "status": "implemented"
+        },
+        {
+          "source": "ends_delight:grilled_shulker",
+          "target": "farmstead_feast:grilled_shulker",
+          "status": "implemented"
+        }
+      ]
+    },
+    "vintage_delight": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 106,
+      "new_items": 69,
+      "recipes": 82,
+      "scope_and_adaptations": "VINTAGE-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "vintagedelight:apple_sauce_bottle",
+          "target": "farmstead_feast:apple_sauce_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:apple_sauce_mason_jar",
+          "target": "farmstead_feast:apple_sauce_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:black_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:blue_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:brown_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:century_egg",
+          "target": "farmstead_feast:century_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_burger",
+          "target": "farmstead_feast:cheese_burger",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_curds",
+          "target": "farmstead_feast:cheese_curds",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_pasta",
+          "target": "farmstead_feast:cheese_pasta",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_pizza",
+          "target": "farmstead_feast:cheese_pizza",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_pizza_slice",
+          "target": "farmstead_feast:cheese_pizza_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cheese_slice",
+          "target": "cnk:cheese",
+          "status": "merged"
+        },
+        {
+          "source": "vintagedelight:cheese_wheel",
+          "target": "farmstead_feast:cheese_wheel",
+          "status": "merged"
+        },
+        {
+          "source": "vintagedelight:chocolate_nut_granola_bar",
+          "target": "farmstead_feast:chocolate_nut_granola_bar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cucumber",
+          "target": "farmstead_feast:cucumber",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cucumber_noodles",
+          "target": "farmstead_feast:cucumber_noodles",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cucumber_salad",
+          "target": "farmstead_feast:cucumber_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cucumber_seeds",
+          "target": "farmstead_feast:cucumber_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:cyan_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:deluxe_burger",
+          "target": "farmstead_feast:deluxe_burger",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:deluxe_granola_bar",
+          "target": "farmstead_feast:deluxe_granola_bar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:fermenting_jar",
+          "target": "farmstead_feast:fermenting_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:fruity_granola_bar",
+          "target": "farmstead_feast:fruity_granola_bar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:gearo_berry",
+          "target": "farmstead_feast:gearo_berry",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:gearo_berry_jam_bottle",
+          "target": "farmstead_feast:gearo_berry_jam_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:gearo_berry_mason_jar",
+          "target": "farmstead_feast:gearo_berry_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:ghost_charcoal",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:ghost_pepper",
+          "target": "farmstead_feast:ghost_pepper",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:ghost_pepper_seeds",
+          "target": "farmstead_feast:ghost_pepper_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:ghostly_chili",
+          "target": "farmstead_feast:ghostly_chili",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:glow_berry_jam_bottle",
+          "target": "farmstead_feast:glow_berry_jam_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:glow_berry_mason_jar",
+          "target": "farmstead_feast:glow_berry_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:gray_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:green_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:honey_mason_jar",
+          "target": "farmstead_feast:honey_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:honey_roasted_peanut",
+          "target": "farmstead_feast:honey_roasted_peanut",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:kimchi",
+          "target": "farmstead_feast:kimchi",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:light_blue_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:light_gray_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:lime_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:magenta_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:mason_jar",
+          "target": "farmstead_feast:mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:meat_pizza",
+          "target": "farmstead_feast:meat_pizza",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:meat_pizza_slice",
+          "target": "farmstead_feast:meat_pizza_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:nut_mash_bottle",
+          "target": "farmstead_feast:nut_mash_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:nut_mash_mason_jar",
+          "target": "farmstead_feast:nut_mash_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:nut_milk_bottle",
+          "target": "farmstead_feast:nut_milk_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:oat",
+          "target": "farmstead_feast:oat",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:oat_dough",
+          "target": "cnk:dough",
+          "status": "merged"
+        },
+        {
+          "source": "vintagedelight:oat_seeds",
+          "target": "farmstead_feast:oat_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:oatmeal",
+          "target": "farmstead_feast:oatmeal",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:oatmeal_cookie",
+          "target": "farmstead_feast:oatmeal_cookie",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:orange_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:organic_mash",
+          "target": "farmstead_feast:organic_mash",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:overnight_oats",
+          "target": "farmstead_feast:overnight_oats",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pad_thai",
+          "target": "farmstead_feast:pad_thai",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pb_j",
+          "target": "farmstead_feast:pb_j",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:peanut",
+          "target": "farmstead_feast:peanut",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pepper_jam_bottle",
+          "target": "farmstead_feast:pepper_jam_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pepper_jam_mason_jar",
+          "target": "farmstead_feast:pepper_jam_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickle",
+          "target": "farmstead_feast:pickle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickle_soup",
+          "target": "farmstead_feast:pickle_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickled_beetroot",
+          "target": "farmstead_feast:pickled_beetroot",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickled_egg",
+          "target": "farmstead_feast:pickled_egg",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickled_onion",
+          "target": "farmstead_feast:pickled_onion",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pickled_pepper",
+          "target": "farmstead_feast:pickled_pepper",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:pink_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:purple_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:raw_oats",
+          "target": "farmstead_feast:raw_oats",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:red_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:relish_bottle",
+          "target": "farmstead_feast:relish_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:relish_mason_jar",
+          "target": "farmstead_feast:relish_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:roasted_peanut",
+          "target": "farmstead_feast:roasted_peanut",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:salt_bucket",
+          "target": "farmstead_feast:salt_bucket",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:salt_dust",
+          "target": "farmstead_feast:salt_dust",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_black",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_blue",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_brown",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_cyan",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_default",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_gray",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_green",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_light_blue",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_light_gray",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_lime",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_magenta",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_orange",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_pink",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_purple",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_red",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_white",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salt_lamp_yellow",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:salted_cod",
+          "target": "farmstead_feast:salted_cod",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:salted_salmon",
+          "target": "farmstead_feast:salted_salmon",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:stuffed_burrito",
+          "target": "farmstead_feast:stuffed_burrito",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:surstromming",
+          "target": "farmstead_feast:surstromming",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:sweet_berry_jam_bottle",
+          "target": "farmstead_feast:sweet_berry_jam_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:sweet_berry_mason_jar",
+          "target": "farmstead_feast:sweet_berry_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:vinegar_bottle",
+          "target": "farmstead_feast:vinegar_bottle",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:vinegar_mason_jar",
+          "target": "farmstead_feast:vinegar_mason_jar",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:white_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        },
+        {
+          "source": "vintagedelight:wild_cucumbers",
+          "target": "farmstead_feast:wild_cucumbers",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:wild_ghost_peppers",
+          "target": "farmstead_feast:wild_ghost_peppers",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:wild_oats",
+          "target": "farmstead_feast:wild_oats",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:wild_peanuts",
+          "target": "farmstead_feast:wild_peanuts",
+          "status": "implemented"
+        },
+        {
+          "source": "vintagedelight:yellow_chefs_hat",
+          "target": null,
+          "status": "omitted_optional_non_cooking"
+        }
+      ]
+    },
+    "veggies_delight": {
+      "implementation": "cooking_scope_implemented",
+      "registered_source_items": 94,
+      "new_items": 87,
+      "recipes": 99,
+      "scope_and_adaptations": "VEGGIES-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "veggiesdelight:bellpepper_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:broccoli_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:garlic_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:turnip_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:zucchini_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "veggiesdelight:beetroot_brownie_tray",
+          "target": "farmstead_feast:beetroot_brownie_tray",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:stuffed_bellpeppers_block",
+          "target": "farmstead_feast:stuffed_bellpeppers_block",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:carrot_cake",
+          "target": "farmstead_feast:carrot_cake",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_pie",
+          "target": "farmstead_feast:sweet_potato_pie",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini_quiche",
+          "target": "farmstead_feast:zucchini_quiche",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:vegan_pizza",
+          "target": "farmstead_feast:vegan_pizza",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:lasagna_pan",
+          "target": "farmstead_feast:lasagna_pan",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:mature_dandelion",
+          "target": "farmstead_feast:mature_dandelion",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_bellpeppers",
+          "target": "farmstead_feast:wild_bellpeppers",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_broccoli",
+          "target": "farmstead_feast:wild_broccoli",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_cauliflowers",
+          "target": "farmstead_feast:wild_cauliflowers",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_garlic",
+          "target": "farmstead_feast:wild_garlic",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_sweet_potatoes",
+          "target": "farmstead_feast:wild_sweet_potatoes",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_turnips",
+          "target": "farmstead_feast:wild_turnips",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:wild_zucchinis",
+          "target": "farmstead_feast:wild_zucchinis",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:bellpepper_seeds",
+          "target": "farmstead_feast:bellpepper_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:broccoli_seeds",
+          "target": "farmstead_feast:broccoli_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_seeds",
+          "target": "farmstead_feast:cauliflower_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_clove",
+          "target": "farmstead_feast:garlic_clove",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato",
+          "target": "farmstead_feast:sweet_potato",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_seeds",
+          "target": "farmstead_feast:turnip_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini_seeds",
+          "target": "farmstead_feast:zucchini_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:bellpepper",
+          "target": "farmstead_feast:bellpepper",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:smoked_bellpepper",
+          "target": "farmstead_feast:smoked_bellpepper",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cacciatore",
+          "target": "farmstead_feast:cacciatore",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:shakshouka",
+          "target": "farmstead_feast:shakshouka",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:stuffed_bellpepper",
+          "target": "farmstead_feast:stuffed_bellpepper",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:uncooked_mhadjeb",
+          "target": "farmstead_feast:uncooked_mhadjeb",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:mhadjeb",
+          "target": "farmstead_feast:mhadjeb",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:vegan_pizza_slice",
+          "target": "farmstead_feast:vegan_pizza_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:chicken_fajitas_wrap",
+          "target": "farmstead_feast:chicken_fajitas_wrap",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:broccoli",
+          "target": "farmstead_feast:broccoli",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:broccoli_salad",
+          "target": "farmstead_feast:broccoli_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:broccoli_soup",
+          "target": "farmstead_feast:broccoli_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:pasta_with_broccoli",
+          "target": "farmstead_feast:pasta_with_broccoli",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:steak_and_broccoli",
+          "target": "farmstead_feast:steak_and_broccoli",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower",
+          "target": "farmstead_feast:cauliflower",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_floret",
+          "target": "farmstead_feast:cauliflower_floret",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:roasted_cauliflower_floret",
+          "target": "farmstead_feast:roasted_cauliflower_floret",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_bread",
+          "target": "farmstead_feast:cauliflower_bread",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_soup",
+          "target": "farmstead_feast:cauliflower_soup",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cauliflower_kuku",
+          "target": "farmstead_feast:cauliflower_kuku",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic",
+          "target": "farmstead_feast:garlic",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:roasted_garlic_clove",
+          "target": "farmstead_feast:roasted_garlic_clove",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_bread",
+          "target": "farmstead_feast:garlic_bread",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_chicken_stew",
+          "target": "farmstead_feast:garlic_chicken_stew",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_baked_cod",
+          "target": "farmstead_feast:garlic_baked_cod",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_rice_with_cauliflower",
+          "target": "farmstead_feast:garlic_rice_with_cauliflower",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cesar_salad",
+          "target": "farmstead_feast:cesar_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:fermented_garlic_honey",
+          "target": "farmstead_feast:fermented_garlic_honey",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:garlic_stuffed_mushrooms",
+          "target": "farmstead_feast:garlic_stuffed_mushrooms",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:baked_sweet_potato",
+          "target": "farmstead_feast:baked_sweet_potato",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:mashed_potatoes",
+          "target": "farmstead_feast:mixed_mashed_potatoes",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:potato_noodle",
+          "target": "farmstead_feast:potato_noodle",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:potato_noodles",
+          "target": "farmstead_feast:potato_noodles",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_pie_slice",
+          "target": "farmstead_feast:sweet_potato_pie_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_dough",
+          "target": "farmstead_feast:sweet_potato_dough",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_cupcake",
+          "target": "farmstead_feast:sweet_potato_cupcake",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:sweet_potato_pancakes",
+          "target": "farmstead_feast:sweet_potato_pancakes",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip",
+          "target": "farmstead_feast:turnip",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_beef_stew",
+          "target": "farmstead_feast:turnip_beef_stew",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_cake",
+          "target": "farmstead_feast:turnip_cake",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_salad",
+          "target": "farmstead_feast:turnip_salad",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_water",
+          "target": "farmstead_feast:turnip_water",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:turnip_mutton_skewer",
+          "target": "farmstead_feast:turnip_mutton_skewer",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:coleslaw",
+          "target": "farmstead_feast:coleslaw",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini",
+          "target": "farmstead_feast:zucchini",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:roasted_zucchini",
+          "target": "farmstead_feast:roasted_zucchini",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini_sandwich",
+          "target": "farmstead_feast:zucchini_sandwich",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini_slice",
+          "target": "farmstead_feast:zucchini_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:stuffed_zucchinis",
+          "target": "farmstead_feast:stuffed_zucchinis",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:zucchini_quiche_slice",
+          "target": "farmstead_feast:zucchini_quiche_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:stuffed_zucchini_boat",
+          "target": "farmstead_feast:stuffed_zucchini_boat",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:carrot_juice",
+          "target": "farmstead_feast:carrot_juice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:dandelion_juice",
+          "target": "farmstead_feast:dandelion_juice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:dandelion_leaf",
+          "target": "farmstead_feast:dandelion_leaf",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:dandelion_and_eggs",
+          "target": "farmstead_feast:dandelion_and_eggs",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:fish_and_chips",
+          "target": "farmstead_feast:fish_and_chips",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:roasted_vegetables",
+          "target": "farmstead_feast:roasted_vegetables",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:beetroot_brownie",
+          "target": "farmstead_feast:beetroot_brownie",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:carrot_cake_slice",
+          "target": "farmstead_feast:carrot_cake_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:lasagna_slice",
+          "target": "farmstead_feast:lasagna_slice",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:raw_vegetarian_patty",
+          "target": "farmstead_feast:raw_vegetarian_patty",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:cooked_vegetarian_patty",
+          "target": "farmstead_feast:cooked_vegetarian_patty",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:vegetarian_burger",
+          "target": "farmstead_feast:vegetarian_burger",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:rice_and_vegetables",
+          "target": "farmstead_feast:rice_and_vegetables",
+          "status": "implemented"
+        },
+        {
+          "source": "veggiesdelight:vegetables_wrap",
+          "target": "farmstead_feast:vegetables_wrap",
+          "status": "implemented"
+        }
+      ]
+    },
+    "dumplings_delight": {
+      "implementation": "cooking_scope_implemented",
+      "new_items": 33,
+      "recipes": 24,
+      "scope_and_adaptations": "DUMPLINGS-DELIGHT.md",
+      "item_dispositions": [
+        {
+          "source": "dumplings_delight:chinese_cabbage_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:garlic_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:greenonion_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:eggplant_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:garlic_chive_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:fennel_crate",
+          "target": null,
+          "status": "omitted_storage_decoration"
+        },
+        {
+          "source": "dumplings_delight:dumpling_medley",
+          "target": "farmstead_feast:dumpling_medley",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:vinegar",
+          "target": "farmstead_feast:vinegar_bottle",
+          "status": "merged"
+        },
+        {
+          "source": "dumplings_delight:calamari",
+          "target": "farmstead_feast:calamari",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:chinese_cabbage",
+          "target": "farmstead_feast:chinese_cabbage",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:chinese_cabbage_seeds",
+          "target": "farmstead_feast:chinese_cabbage_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:chinese_cabbage_leaf",
+          "target": "farmstead_feast:chinese_cabbage_leaf",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:garlic",
+          "target": "farmstead_feast:garlic",
+          "status": "merged"
+        },
+        {
+          "source": "dumplings_delight:garlic_clove",
+          "target": "farmstead_feast:garlic_clove",
+          "status": "merged"
+        },
+        {
+          "source": "dumplings_delight:greenonion",
+          "target": "farmstead_feast:greenonion",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:eggplant",
+          "target": "farmstead_feast:eggplant",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:eggplant_seeds",
+          "target": "farmstead_feast:eggplant_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:garlic_chive",
+          "target": "farmstead_feast:garlic_chive",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:garlic_chive_seeds",
+          "target": "farmstead_feast:garlic_chive_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:fennel",
+          "target": "farmstead_feast:fennel",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:fennel_seeds",
+          "target": "farmstead_feast:fennel_seeds",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_cabbage_boiled_dumpling",
+          "target": "farmstead_feast:pork_cabbage_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_kelp_boiled_dumpling",
+          "target": "farmstead_feast:pork_kelp_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_potato_boiled_dumpling",
+          "target": "farmstead_feast:pork_potato_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_fennel_boiled_dumpling",
+          "target": "farmstead_feast:pork_fennel_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:tomato_egg_boiled_dumpling",
+          "target": "farmstead_feast:tomato_egg_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:beef_tomato_boiled_dumpling",
+          "target": "farmstead_feast:beef_tomato_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:mutton_boiled_dumpling",
+          "target": "farmstead_feast:mutton_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:chicken_mushroom_boiled_dumpling",
+          "target": "farmstead_feast:chicken_mushroom_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:cod_boiled_dumpling",
+          "target": "farmstead_feast:cod_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:salmon_boiled_dumpling",
+          "target": "farmstead_feast:salmon_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:eggplant_egg_boiled_dumpling",
+          "target": "farmstead_feast:eggplant_egg_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:mushroom_boiled_dumpling",
+          "target": "farmstead_feast:mushroom_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:fungus_boiled_dumpling",
+          "target": "farmstead_feast:fungus_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:calamari_boiled_dumpling",
+          "target": "farmstead_feast:calamari_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:garlic_chive_egg_boiled_dumpling",
+          "target": "farmstead_feast:garlic_chive_egg_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:dandelion_leaf_boiled_dumpling",
+          "target": "farmstead_feast:dandelion_leaf_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pufferfish_boiled_dumpling",
+          "target": "farmstead_feast:pufferfish_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:rabbit_meat_boiled_dumpling",
+          "target": "farmstead_feast:rabbit_meat_boiled_dumpling",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_carrot_wonton",
+          "target": "farmstead_feast:pork_carrot_wonton",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_mushroom_wonton",
+          "target": "farmstead_feast:pork_mushroom_wonton",
+          "status": "implemented"
+        },
+        {
+          "source": "dumplings_delight:pork_cabbage_wonton",
+          "target": "farmstead_feast:pork_cabbage_wonton",
+          "status": "implemented"
+        }
+      ]
+    }
+  }
+}

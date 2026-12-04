@@ -1,0 +1,14 @@
+{
+    "id": "lasagna",
+    "name": "Lasagna",
+    "ingredients": [
+        "cnk:beef_cutlets",
+        "cnk:tomato",
+        "cnk:dough"
+    ],
+    "nutrition": 9,
+    "saturation": 11.7,
+    "category": "hearty",
+    "tool": "cooking_pot",
+    "plateable": true
+}

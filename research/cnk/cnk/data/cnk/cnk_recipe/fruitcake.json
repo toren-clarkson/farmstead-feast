@@ -1,0 +1,15 @@
+{
+    "id": "fruitcake",
+    "name": "Fruitcake",
+    "ingredients": [
+        "cnk:dough",
+        "minecraft:sugar",
+        "cnk:raisins",
+        "cnk:any_fruit"
+    ],
+    "nutrition": 9,
+    "saturation": 7.2,
+    "category": "desserts",
+    "tool": "cooking_pot",
+    "plateable": true
+}

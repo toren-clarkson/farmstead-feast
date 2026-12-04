@@ -1,0 +1,5 @@
+{
+  "status": "passed",
+  "checks": 515,
+  "scope": "Pure ingredient-slot matching logic only; no Bukkit server, player UI, block interaction or network packets exercised."
+}

@@ -72,7 +72,7 @@ class FeastTests(unittest.TestCase):
             for token in re.findall(r'%\d+\$s|.',line):
                 if token.startswith('%'):
                     n=int(token[1:-2])
-                    if 11<=n<=17:self.assertEqual(162,x,n)
+                    if 11<=n<=17:self.assertEqual(192,x,n)
                     if 2<=n<=8:x+=18
                     if n==10:x+=17
                 else:x+=advances.get(token,0)

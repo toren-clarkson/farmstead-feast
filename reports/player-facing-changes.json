@@ -492,13 +492,6 @@
     "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
   },
   {
-    "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\milk_bucket.png",
-    "kind": "unchanged_vanilla_icon",
-    "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
-    "blob_sha": "c0dcc4f5d3c12044cb27c2856925d3c46948a071",
-    "detail": "Original vanilla pixels, byte for byte. Invisible font spacing supplies the standard 17px book advance."
-  },
-  {
     "path": "assets\\farmstead_feast\\textures\\book\\vanilla\\rotten_flesh.png",
     "kind": "unchanged_vanilla_icon",
     "source": "InventivetalentDev/minecraft-assets@da144c1099f419fcd799dbe34c89ec2bbe84ff3b",
@@ -1349,13 +1342,19 @@
     "key": "book.cnk.7_recipe",
     "kind": "page_layout",
     "source": "Original CNK ingredient frames, result arrows, station illustrations and navigation glyphs.",
-    "detail": "Three-column grid for six to nine ingredient groups; original tabs at x162, original discovery and quantity hovers; no new pixels or prose."
+    "detail": "Three-column grid for six to nine ingredient groups; upstream inline tabs at x192, original discovery and quantity hovers. Render the original bowl at 40px to leave a gap below the third input row and above the result; no new source pixels or prose."
   },
   {
     "path": "data/cnk/function/cookbook/incomplete_recipe",
     "kind": "user_requested_persistent_discovery_buttons",
     "source": "Original CNK navigation links and directional discovery loops.",
     "detail": "Always retain previous/next undiscovered-recipe trigger links. Scan the requested direction on every click so completed-book caches cannot hide newly added recipes. No result returns zero without changing the page, opening a dialog or issuing feedback; avoid the mutually recursive cached main functions."
+  },
+  {
+    "path": "tools/food_recipes.py",
+    "kind": "normal_egg_group_icon",
+    "source": "Original CNK normal Egg icon, existing per-player alternative discovery and three compatible vanilla egg identities.",
+    "detail": "Prefer the normal Egg for interchangeable egg groups, including when only blue/brown egg is discovered. Keep actual recipe alternatives, strict single-egg requirements and discovery flags unchanged."
   },
   {
     "path": "assets/farmstead_feast/lang/en_us.json",
@@ -1764,7 +1763,7 @@
     "key": "book.cnk.camp_oven_recipe",
     "kind": "page_layout",
     "source": "FD CookingPotMenu six inputs, meal buffer, container and output; original CNK frame/icon/discovery/navigation glyphs.",
-    "detail": "Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original tabs remain at measured x162. No new drawn UI pixels or prose."
+    "detail": "Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original inline tabs remain at measured x192. No new drawn UI pixels or prose."
   },
   {
     "path": "assets\\farmstead_feast\\textures\\book\\trails_tales\\pink_petals.png",
@@ -1951,13 +1950,13 @@
     "key": "book.farmstead_feast.crop_seeds",
     "kind": "user_requested_seed_grid",
     "source": "Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons",
-    "detail": "Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures."
+    "detail": "Combine added seeds into the original-style grid, registered once through the CNK public front-section addon tag after its built-in front pages. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures."
   },
   {
     "path": "assets/farmstead_feast/lang/en_us.json",
     "kind": "seed_page_margins",
     "source": "Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.",
-    "detail": "Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs."
+    "detail": "Keep seed frames within x57..156, use four columns at x81/100/119/138, and scale original grass/arrow to 16/4px. Inset village/crafting groups, use 201px rows within the 203px dialog text area; preserve discovery and tabs."
   },
   {
     "path": "assets/farmstead_feast/lang/*.json",
@@ -2067,30 +2066,5 @@
     "kind": "culinary_section_assignments",
     "source": "User request for the existing six cookbook sections and canonical CNK recipe categories.",
     "detail": "Preserve canonical CNK categories and classify new preparations by culinary role: staples, drinks/snacks, light dishes, hearty dishes, whole feasts and desserts. Native crafting and furnace recipes remain in the native book."
-  },
-  {
-    "path": "tools/food_recipes.py",
-    "kind": "normal_egg_group_icon",
-    "source": "Original CNK normal Egg icon, existing per-player alternative discovery and three compatible vanilla egg identities.",
-    "detail": "Prefer the normal Egg for interchangeable egg groups, including when only blue/brown egg is discovered. Keep actual recipe alternatives, strict single-egg requirements and discovery flags unchanged."
-  },
-  {
-    "path": "assets/farmstead_feast/textures/book/village_house.png",
-    "kind": "generated_seed_source_art",
-    "source": "Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.",
-    "detail": "Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised."
-  },
-  {
-    "path": "assets/farmstead_feast/lang/en_us.json",
-    "key": "book.farmstead_feast.crop_seeds",
-    "kind": "user_requested_seed_grid",
-    "source": "Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons",
-    "detail": "Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures."
-  },
-  {
-    "path": "assets/farmstead_feast/lang/en_us.json",
-    "kind": "seed_page_margins",
-    "source": "Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.",
-    "detail": "Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs."
   }
 ]

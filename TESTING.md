@@ -2,7 +2,7 @@
 
 Double-click **Start Test Server.cmd**, then connect with Minecraft Java 26.3 to **127.0.0.1:25591**. Type `stop` in the server console to save and close it.
 
-The persistent server lives in `.cache/client-validation`; its existing `visual-world` and player inventories are retained. The launcher installs the current matching plugin and datapack and serves the combined CNK/FSF resource pack automatically. The updater checks that passed Paper, headless and asset reports match the exact artifacts. It refuses stale or failed evidence. Updates to a running server are staged; the next launch installs the latest tested bundle. Stop/restart and reconnect after an update.
+The persistent server lives in `.cache/client-validation`; its existing `visual-world` and player inventories are retained. The launcher installs the current matching plugin and datapack and serves the combined CNK/FSF resource pack automatically. The updater checks that passed full Paper, focused reload, headless and asset reports match the exact artifacts. It refuses stale or failed evidence. Updates to a running server are staged; the next launch installs the latest tested bundle. Stop/restart and reconnect after an update. The combined resource ZIP is built directly from the two validated release archives, cached by input/output hashes, and replaced atomically after CRC validation; unchanged launches reuse it.
 
 ## Build and verification
 
@@ -12,13 +12,18 @@ Run commands from this project folder using the existing Java 25/Paper 26.3 inst
 .venv\Scripts\python.exe tools\build.py
 .venv\Scripts\python.exe tools\build_plugin.py
 .venv\Scripts\python.exe tools\verify_plugin.py
+.venv\Scripts\python.exe tools\verify_plugin.py --reload-probe
 .venv\Scripts\python.exe tools\game_test.py
 .venv\Scripts\python.exe tools\check.py
 .venv\Scripts\python.exe tools\status.py
 .venv\Scripts\python.exe tools\install_test_server.py
 ```
 
+Compile the companion against the cached Paper **140** baseline (`.cache/paper-140/server`); the resulting JAR is then checked on both 140 and 265. Compiling directly against newer native classes can break older 26.3 builds.
+
 Finish the pack build before compiling the plugin: it generates the recipe manifest. Do not run the pack build while tests read `build/`. Do not replace a jar while the native verifier is running. The plugin compiler clears its checked generated-classes directory so removed source classes cannot remain in the jar.
+
+The selected CNK release and exact archive hashes come from `config/cnk-source.json`; the compiler and installer reject changed archives. The local installer updates both base CNK and FSF datapacks together and serves their combined resource pack.
 
 `verify_plugin.py` uses an isolated server under `.cache/paper-recipe-test`, not the persistent player world. It validates actual native recipes, menus, metadata/count conservation, consumption, placement/protection, transport, comparators, farming AI, world generation and asynchronous lifecycle behavior. It fails on companion event/task/enable errors and native entity-section lifecycle errors. `game_test.py` runs socket-free farming/cooking assertions; `check.py` validates source, assets, ingredient groups, layouts and release evidence.
 
@@ -57,3 +62,37 @@ Paper 140: 27075; Paper 265: 27074; headless: 2551; source/assets: 178. Rendered
 ## 0.50.0 Dumplings and cooking fixes
 
 Paper 140: 29017; Paper 265: 29017; headless: 2683; source/assets: 186. Full-duration fermentation, ingredient-display cleanup and all arrow frames are checked. Evidence and limits: reports/regressions-0.50.0.md.
+
+## Directory layout and private evidence
+
+Run scripts from the project root. Java source stays in `plugin/src/main/java/`, with descriptor/resources in `plugin/src/main/resources/`. `tools/build.py` generates `build/data-pack/`, `build/resource-pack/` and the plugin recipe manifest; `tools/build_plugin.py` compiles into `.cache/plugin-classes/` and writes the JAR into `dist/`. This project uses its existing Python/javac scripts rather than a Maven/Gradle build.
+
+Original inputs stay in `full repos/` and `upstream/`. Native test worlds and the persistent client-validation world stay under `.cache/`; do not move or delete them as directory cleanup. Root historical ZIPs and all existing `dist/` paths are retained.
+
+The private performance candidate's independent receipt is `dist/performance-private-2026-12-05/validation.json`; its install instructions are alongside it. It is not deployed by this documentation/organization pass. `reports/directory-organization.json` records the layout audit, affected references, commands and preserved release hashes. Documentation-only layout checks do not imply a new gameplay test run.
+
+## 0.51.0 CNK 1.4 compatibility checkpoint
+
+CNK v1.4 / 1.4.0 stays on Minecraft 26.3. Paper 140 and 265 each passed 29,630 checks using one JAR compiled against 140; headless passed 2,685 and source/assets/layout passed 188. Exact hashes and acceptance limits: reports/cnk-compatibility-0.51.0.json. The FSF seed page now registers through the public front addon tag on page 4. Full details: CNK-COMPATIBILITY.md.
+
+## 0.51.1 native reload repair
+
+The companion is compiled against 140 and the same JAR passes full gameplay on Paper 140, 265 and 273. Each also passes 42 dedicated reload checks with 5,357 durable advancement records, 198 known recipes, cookbook discovery/lookup retention, failure rollback, actual minecraft:reload and actual Bukkit.reload. All existing timing and recipe behavior remains. Exact counts/hashes: reports/cnk-compatibility-0.51.1.json. Baseline and measured-versus-inferred details: RELOAD-PERFORMANCE.md. No production or connected-client acceptance is implied.
+
+## 0.51.2 cookbook layout and profiled tick work
+
+The same companion JAR passes full gameplay on Paper 140 (29,632 checks), 265 (29,633) and 273 (29,636). The strengthened Paper 273 reload fixture passes 44 checks, including both packet listeners after a fresh plugin classloader. Headless checks: 2,685; source/assets/layout: 190.
+
+Vanilla 26.3 client observations cover the nineteen-slot seed grid, seven-input Assorted Salad and Camp Oven Dumplings pages. Their font/art bytes and parsed translations match the final resources. The plain-message widget reserves four pixels on each side: 209px diagram rows wrapped inside its 203px text area. Use 201px rows and preserve their intended centering. The Fermenting Jar shares the Camp Oven diagram generator.
+
+Cabinet reads use live state instead of full snapshots, and boards inspect native passengers directly. Their five-tick and every-tick schedules remain unchanged. Controlled benchmark timings are separate from the uploaded profile; no server-wide speedup is claimed. Local installer runs took 4.89 seconds initially and 2.40 seconds with the combined ZIP cached, including validation.
+
+Exact payload, source and evidence hashes: reports/regressions-0.51.2.json. Existing shutdown-diagnostic JFR warnings and dense test watchdog notices are retained in private logs. No production deployment, post-fix production profile or multiplayer soak was performed.
+
+## 0.51.3 oven comparator read optimization
+
+A one-line companion change uses live Skull state for the read-only comparator existence check shared by Camp Ovens and Fermenting Jars. All schedules, save writes, cooking/fermentation progress and visual feedback remain unchanged. Only CampOvens.class and version metadata differ in the JAR; the datapack and resource ZIPs are identical to 0.51.2.
+
+Paper 140: 29,639 checks; 265: 29,630; 273: 29,637; focused online-player reload: 44; source/assets: 190. The unchanged datapack retains its matching 2,685 headless checks and prior rendered-client evidence. Repeated comparator updates preserve the exact saved oven state. The same isolated Paper 265 comparator fixture measured median 7.94 ms per 1,000 calls before and 0.87 ms after; this is not a whole-oven or server-wide measurement.
+
+Exact hashes and installation state: reports/regressions-0.51.3.json. Timings: reports/oven-performance-0.51.3.json. The user-controlled local server was not restarted; no production deployment or new production profile was performed.

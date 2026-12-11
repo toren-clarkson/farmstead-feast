@@ -1,0 +1,53 @@
+width=211 lines=21
+0 visualWidth=1 width=1 [font=Resource[id=farmstead_feast:seed_page] text=\ua077\ub073\ua076\ub074\ub076\ua032\ub075]
+1 visualWidth=114 width=114 [font=Resource[id=farmstead_feast:seed_page] text=\ua000\u0020]
+2 visualWidth=30 width=30 [font=Resource[id=minecraft:default] text=\u0053\u0065\u0065\u0064\u0073]
+3 visualWidth=192 width=192 [font=Resource[id=farmstead_feast:seed_page] text=\ub013][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua051][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua056][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua046][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua054][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua050][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua048][font=Resource[id=farmstead_feast:seed_page] text=\ub077\ua044]
+4 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue184]
+5 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue197][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue198][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue199][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue19a][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue19b]
+6 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue186]
+7 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue19c][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue19d][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue19e][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue19f][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a0]
+8 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1a8\ue123\ue1a9\ue122\ue1aa]
+9 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1a1][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a2][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a3][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a4][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a5]
+10 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue18a]
+11 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1a6][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1a7]
+12 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1ab\ue120\ue1ac]
+13 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue195]
+14 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1ad\ue121\ue1ae][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1af][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1b0][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1b1]
+15 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue196]
+16 visualWidth=209 width=209 [font=Resource[id=farmstead_feast:seed_page] text=\ue1b2][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1b3][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1b4][font=Resource[id=farmstead_feast:seed_page] text=\uc995\ub048][font=Resource[id=cnk.book:base] text=\uc999][font=Resource[id=farmstead_feast:seed_page] text=\ua998\ua006][font=Resource[id=farmstead_feast:seed_page] text=\ue1b5]
+17 visualWidth=101 width=101 [font=Resource[id=farmstead_feast:seed_page] text=\u0020][font=Resource[id=farmstead_feast:seed_page] text=\ub050][font=Resource[id=cnk.book:small_text] text=\uc004][font=Resource[id=cnk.book:small_text] text=\u0033]
+18 visualWidth=113 width=113 [font=Resource[id=farmstead_feast:seed_page] text=\ua027][font=Resource[id=farmstead_feast:seed_page] text=\ua072][font=Resource[id=farmstead_feast:seed_page] text=\ub069][font=Resource[id=cnk.book:base] text=\ua060][font=Resource[id=farmstead_feast:seed_page] text=\ub069][font=Resource[id=farmstead_feast:seed_page] text=\ua071][font=Resource[id=farmstead_feast:seed_page] text=\ua028][font=Resource[id=farmstead_feast:seed_page] text=\ub046]
+19 visualWidth=0 width=0 
+20 visualWidth=0 width=0 
+WIDGET 144,33 size=211,269
+DRAW x=249 y=37 width=1
+DRAW x=192 y=46 width=114
+DRAW x=234 y=55 width=30
+DRAW x=153 y=64 width=192
+DRAW x=145 y=73 width=209
+DRAW x=169 y=82 width=160
+DRAW x=225 y=91 width=49
+DRAW x=145 y=100 width=209
+DRAW x=169 y=109 width=160
+DRAW x=225 y=118 width=49
+DRAW x=207 y=127 width=84
+DRAW x=187 y=136 width=125
+DRAW x=169 y=145 width=160
+DRAW x=225 y=154 width=49
+DRAW x=145 y=163 width=209
+DRAW x=198 y=172 width=103
+DRAW x=196 y=181 width=106
+DRAW x=178 y=190 width=142
+DRAW x=216 y=199 width=67
+DRAW x=145 y=208 width=209
+DRAW x=169 y=217 width=160
+DRAW x=225 y=226 width=49
+DRAW x=145 y=235 width=209
+DRAW x=173 y=244 width=152
+DRAW x=221 y=253 width=57
+DRAW x=199 y=262 width=101
+DRAW x=193 y=271 width=113
+DRAW x=249 y=280 width=0
+DRAW x=249 y=289 width=0
+WIDGET 249,312 size=1,8

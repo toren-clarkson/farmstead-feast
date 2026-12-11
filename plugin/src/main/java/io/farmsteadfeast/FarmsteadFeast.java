@@ -149,7 +149,7 @@ public final class FarmsteadFeast extends JavaPlugin implements Listener {
         if(recipeBookVisuals!=null)recipeBookVisuals.close();
         if(entityPicks!=null)entityPicks.close();
         if(comparators!=null)comparators.close();
-        for (NamespacedKey key:registered) Bukkit.removeRecipe(key);
+        RecipeRegistration.run(()->RecipeRegistration.removeAll(registered));
         registered.clear();cookTimes.clear();
     }
 
@@ -236,8 +236,9 @@ public final class FarmsteadFeast extends JavaPlugin implements Listener {
 
     private void registerRecipes() {
         if(!isEnabled()||recipes==null)return;
-        for(NamespacedKey key:registered)Bukkit.removeRecipe(key);
-        registered.clear();cookTimes.clear();
+        var additions=new ArrayList<Recipe>();
+        var remainders=new LinkedHashMap<NamespacedKey,Boolean>();
+        cookTimes.clear();
         for(var value:recipes) {
             var row=value.getAsJsonObject();
             NamespacedKey key=Objects.requireNonNull(NamespacedKey.fromString(row.get("recipe").getAsString()));
@@ -272,12 +273,19 @@ public final class FarmsteadFeast extends JavaPlugin implements Listener {
             if(recipe instanceof ShapedRecipe r)r.setGroup(group);
             if(recipe instanceof ShapelessRecipe r)r.setGroup(group);
             if(recipe instanceof CookingRecipe<?> r)r.setGroup(group);
-            if(!Bukkit.addRecipe(recipe))throw new IllegalStateException("Recipe registration failed: "+key);
-            registered.add(key);
-            CraftingRemainders.install(key,row.has("keep_water")&&row.get("keep_water").getAsBoolean());
+            additions.add(recipe);
+            remainders.put(key,row.has("keep_water")&&row.get("keep_water").getAsBoolean());
         }
-        registered.add(FoodServing.install(this));
-        Bukkit.updateRecipes();
+        var previous=new LinkedHashSet<>(registered);
+        try{RecipeRegistration.run(()->{
+            RecipeRegistration.removeAll(registered);registered.clear();
+            RecipeRegistration.addAll(additions);
+            for(var entry:remainders.entrySet()){
+                if(Bukkit.getRecipe(entry.getKey())==null)throw new IllegalStateException("Recipe registration failed: "+entry.getKey());
+                registered.add(entry.getKey());CraftingRemainders.install(entry.getKey(),entry.getValue());
+            }
+            registered.add(FoodServing.install(this));
+        });}catch(RuntimeException|Error error){registered.clear();registered.addAll(previous);throw error;}
         if(recipeBookVisuals!=null)recipeBookVisuals.rebuild(registered);
         for(Player player:Bukkit.getOnlinePlayers())restoreKnown(player);
         getLogger().info("Registered "+registered.size()+" Farmstead Feast native recipes");

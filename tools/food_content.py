@@ -66,7 +66,7 @@ def add_discovery(addon, item, vanilla=False, key=None, carrier='minecraft:poiso
         return
     predicate = {"items": item} if vanilla else {"items": carrier, "predicates": {"minecraft:custom_data": {NS: {"id": name}}}}
     addon.json(f"data/{NS}/advancement/cookbook/{path}/item.json", {"parent": "cnk:cookbook/root", "criteria": {"requirement": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [predicate]}}}, "rewards": {"function": f"{NS}:cookbook/grant/{path}"}})
-    addon.function(f"cookbook/grant/{path}", [f'function cnk:cookbook/database/set/main {{flag:"{key}"}}', f"execute unless score $set_success cnk.dummy matches 1 run return run advancement revoke @s only {NS}:cookbook/{path}/item", f"advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only {NS}:cookbook/{path}/toast"])
+    addon.function(f"cookbook/grant/{path}", [f'function farmstead_feast:cookbook/database/set {{flag:"{key}"}}', f"execute unless score $set_success cnk.dummy matches 1 run return run advancement revoke @s only {NS}:cookbook/{path}/item", f"advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only {NS}:cookbook/{path}/toast"])
     icon = {"id": item} if vanilla else {"id": carrier, "components": {"minecraft:item_model": f"{NS}:{name}"}}
     addon.json(f"data/{NS}/advancement/cookbook/{path}/toast.json", {"parent": "cnk:cookbook/toasts", "display": {"title": [{"translate": "book.cnk.toast.background", "font": "cnk.book:advancement"}, {"translate": "book.cnk.toast.unlock.ingredient" if vanilla else "book.cnk.toast.unlock.recipe", "font": "cnk.book:advancement_text", "color": "#7b613a"}], "icon": icon, "description": "", "announce_to_chat": False}, "criteria": {"requirement": {"trigger": "minecraft:impossible"}}})
 

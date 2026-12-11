@@ -22,7 +22,11 @@ final class BoardContainer extends ContainerEndpoint {
     BoardContainer(ItemDisplay board,ComparatorSources comparators){
         super(board.getLocation());this.board=board;this.comparators=comparators;inventory.setMaxStackSize(1);
     }
-    private ItemDisplay stored(){return board.getPassengers().stream().filter(e->e instanceof ItemDisplay&&e.getScoreboardTags().contains("cnk.cutting_board_item")).map(e->(ItemDisplay)e).findFirst().orElse(null);}
+    private ItemDisplay stored(){
+        for(var passenger:((org.bukkit.craftbukkit.entity.CraftEntity)board).getHandle().getPassengers())
+            if(passenger instanceof net.minecraft.world.entity.Display.ItemDisplay&&passenger.entityTags().contains("cnk.cutting_board_item"))return (ItemDisplay)passenger.getBukkitEntity();
+        return null;
+    }
     private void appearance(ItemDisplay display){
         if(display.getScoreboardTags().contains("farmstead_feast.board_carved")||display.getScoreboardTags().contains("farmstead_feast.board_visual_v2"))return;
         var transform=display.getTransformation();transform.getLeftRotation().normalize();transform.getRightRotation().normalize();display.setTransformation(transform);

@@ -6,15 +6,18 @@ from catalog import CNK, NS, ROOT, read_json
 
 
 def feedback(addon):
-    addon.bridge('cookbook/database/get/main.mcfunction','')
-    path=addon.dp/'data/cnk/function/cookbook/database/get/main.mcfunction'
-    path.write_text('execute unless score @s cnk.uid matches 0.. run function cnk:cookbook/database/generate_uid\n'+path.read_text(),encoding='utf-8')
+    (addon.dp/'data/cnk/function/cookbook/database/get/main.mcfunction').unlink(missing_ok=True)
+    addon.function('cookbook/database/set', [
+        '$function cnk:cookbook/database/set/main {flag:"$(flag)"}',
+        'scoreboard players set $set_success cnk.dummy 0',
+        f'function {NS}:cookbook/database/confirm with storage cnk:temp database'])
+    addon.function('cookbook/database/confirm', '$execute if data storage cnk:cookbook database.$(key){"$(flag)":true} run scoreboard players set $set_success cnk.dummy 1')
     addon.bridge('cookbook/database/get/macro.mcfunction','')
     path=addon.dp/'data/cnk/function/cookbook/database/get/macro.mcfunction'
     aliases=[]
     for name in read_json(ROOT/'config/vanilla-block-labels.json')['block_items']:
-        aliases.append(f'$execute if data storage cnk:cookbook database.$(uid){{"item.minecraft.{name}":true}} run data modify storage cnk:cookbook database.$(uid)."block.minecraft.{name}" set value true')
-    path.write_text('$execute unless data storage cnk:cookbook database.$(uid) run data modify storage cnk:cookbook database.$(uid) set value {}\n'+'\n'.join(aliases)+'\n'+path.read_text(),encoding='utf-8')
+        aliases.append(f'$execute if data storage cnk:cookbook database.$(key){{"item.minecraft.{name}":true}} run data modify storage cnk:cookbook database.$(key)."block.minecraft.{name}" set value true')
+    path.write_text('$execute unless data storage cnk:cookbook database.$(key) run data modify storage cnk:cookbook database.$(key) set value {}\n'+'\n'.join(aliases)+'\n'+path.read_text(),encoding='utf-8')
     addon.changes.append({'path':'plugin/src/main/java/io/farmsteadfeast/BookInteractions.java','kind':'native_book_interaction_bridge','source':'Original CNK cookbook/check and per-book dialog/discovery functions.','detail':'Route native right-clicks to the existing renderer, including repeat opens. No new book text, layout or textures.'})
     # Keep the public DCF entry points used by every original cookbook page.
     for relative, target in [('open', 'open'), ('check_open/tick', 'check'), ('toggle', 'toggle')]:

@@ -181,7 +181,7 @@ def onion_book(addon: Addon):
     addon.tag("cnk", "function", "addons/cookbook/front", [f"{NS}:cookbook/pages/onion_seeds/register"])
     addon.json(f"data/{NS}/advancement/cookbook/onion/item.json", {"parent": "cnk:cookbook/root", "criteria": {"requirement": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": "minecraft:poisonous_potato", "predicates": {"minecraft:custom_data": {NS: {"id": "onion"}}}}]}}}, "rewards": {"function": f"{NS}:cookbook/grant/onion"}})
     addon.function("cookbook/grant/onion", [
-        f'function cnk:cookbook/database/set/main {{flag:"item.{NS}.onion"}}',
+        f'function farmstead_feast:cookbook/database/set {{flag:"item.{NS}.onion"}}',
         f"execute unless score $set_success cnk.dummy matches 1 run return run advancement revoke @s only {NS}:cookbook/onion/item",
         f"advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only {NS}:cookbook/onion/toast",
     ])
@@ -196,7 +196,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", action="store_true", help="Also build the supplied Crop & Kettle base privately for tests")
     args = parser.parse_args()
-    if args.base or not (ROOT / '.cache/compiled-cnk/data-pack').exists():
+    source_config=read_json(ROOT/'config/cnk-source.json')
+    receipt=ROOT/'.cache/compiled-cnk/source.json'
+    if args.base or not (ROOT / '.cache/compiled-cnk/data-pack').exists() or not receipt.exists() or read_json(receipt)!=source_config:
         compile_base(ROOT, CNK, ROOT / '.cache/compiled-cnk')
     destination = (ROOT / "build").resolve()
     if destination.parent != ROOT.resolve():
@@ -276,6 +278,8 @@ def main():
         shutil.copyfile(ROOT / 'full repos/End-s-Delight/LICENSE', notices / 'EndsDelight-LICENSE')
         shutil.copyfile(ROOT / 'full repos/BarbequesDelight/LICENSE', notices / 'BarbequesDelight-LICENSE')
         flatten_functions(pack)
+    from cookbook_contract import cookbook_contract
+    cookbook_contract(addon)
     addon.changes.extend([
         {'path':'assets/minecraft/atlases/blocks.json','kind':'cnk_entity_atlas_preservation','source':'Original CNK blocks atlas and FSF canvas-sign atlas directory.','detail':'Retain CNK entity sprite sources and append the existing canvas-sign source. Restores Fizz textures without altering source pixels.'},
         {'path':'assets/farmstead_feast/font/icons.json','kind':'unique_cookbook_glyphs','source':'Original Trails & Tales vanilla icons, core ingredient icons and knife icons.','detail':'Move Trails & Tales vanilla glyphs to U+F300 and knife glyphs to U+ED20; fixes Pink Petals/Rice Panicle and Canvas/Stone Knife collisions. Pixels, advances and discovery flags are preserved.'},

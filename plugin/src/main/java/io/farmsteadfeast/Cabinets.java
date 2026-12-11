@@ -44,11 +44,11 @@ final class Cabinets implements Listener {
     }
     private void tick(){for(var block:List.copyOf(loaded.values())){
         if(!block.getWorld().isChunkLoaded(block.getX()>>4,block.getZ()>>4))continue;
-        if(!names.contains(kind(block.getState()))){removeDisplays(block);loaded.remove(pos(block));}else render(block);
+        if(!names.contains(kind(block.getState(false)))){removeDisplays(block);loaded.remove(pos(block));}else render(block);
     }}
     private void load(Chunk chunk){for(var tile:chunk.getTileEntities())if(names.contains(kind(tile))){loaded.put(pos(tile.getBlock()),tile.getBlock());render(tile.getBlock());}}
     private void render(Block block){
-        if(!(block.getState() instanceof Barrel barrel))return;String name=kind(barrel);if(!names.contains(name))return;
+        if(!(block.getState(false) instanceof Barrel barrel))return;String name=kind(barrel);if(!names.contains(name))return;
         String uuid=barrel.getPersistentDataContainer().get(displayKey,PersistentDataType.STRING);Entity entity=null;
         if(uuid!=null)try{entity=block.getWorld().getEntity(UUID.fromString(uuid));}catch(IllegalArgumentException error){plugin.getLogger().warning("Invalid cabinet display ID at "+pos(block)+"; rebuilding display");}
         if(!(entity instanceof ItemDisplay)){

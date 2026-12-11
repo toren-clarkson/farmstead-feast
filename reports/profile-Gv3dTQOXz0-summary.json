@@ -1,0 +1,48 @@
+{
+  "status": "reviewed",
+  "profile": "Gv3dTQOXz0.sparkprofile",
+  "profile_sha256": "47ff29c5b66f66dfd02cb899016aeac9d773482f8011ceb286b73928bc97bd0b",
+  "plugin_version": "0.51.2-dev",
+  "duration_ms": 365685,
+  "ticks": 7078,
+  "sampler": "Java execution sampling, 10000 microseconds; sampled server-thread weights include waiting and are not direct CPU utilization.",
+  "recent_5m": {
+    "mean_mspt": 13.142457483333333,
+    "median_mspt": 9.8945,
+    "p95_mspt": 32.3741,
+    "max_mspt": 400.9724,
+    "tps": 19.966495740950787
+  },
+  "comparison": {
+    "farmstead_total": {
+      "before_percent_of_sampled_server_thread": 7.0310435931307795,
+      "after_percent_of_sampled_server_thread": 6.893272470383654
+    },
+    "cabinet_updates": {
+      "before_percent_of_sampled_server_thread": 2.087186261558785,
+      "after_percent_of_sampled_server_thread": 0.20378219758721877
+    },
+    "cutting_board_updates": {
+      "before_percent_of_sampled_server_thread": 0.8718626155878467,
+      "after_percent_of_sampled_server_thread": 0.48636017824149547
+    },
+    "oven_scheduled_updates": {
+      "before_percent_of_sampled_server_thread": 0.6274768824306473,
+      "after_percent_of_sampled_server_thread": 1.535159221823715
+    }
+  },
+  "baseline_profile": "2FNUicTmNU.sparkprofile",
+  "baseline_profile_sha256": "324496889a81b96d996bd3fa525063b93862b3b224c696efea75eab39e416f8f",
+  "findings": [
+    "The cabinet snapshot/cutting-board passenger-list paths have lower normalized sample shares in the new capture.",
+    "Overall Farmstead sample share is similar (7.03% before, 6.89% after); other paths occupy more samples in this capture.",
+    "CampOvens scheduled updates are now the largest Farmstead entry at about 1.54% of sampled server-thread time; signal reads include skull block-state snapshots.",
+    "Recent average and p95 tick times remain below the 50ms budget for 20 TPS. Occasional spikes still occur."
+  ],
+  "gameplay_changes_made": false,
+  "limitations": [
+    "The captures differ in duration and gameplay/load, so this is not a controlled server-wide speedup measurement.",
+    "A sampling profile cannot establish functional correctness; the user reports no observed bugs.",
+    "No new gameplay or reload tests were needed because no implementation changed."
+  ]
+}

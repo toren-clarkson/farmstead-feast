@@ -120,7 +120,7 @@ class AssetTests(unittest.TestCase):
 
     def test_added_vanilla_icons_are_unaltered(self):
         reference = json.loads((ROOT / 'config/vanilla-icons.json').read_text())
-        canonical=json.loads((ROOT/'full repos/crop-and-kettle/cnk/assets/cnk.book/lang/en_us.json').read_text())
+        canonical=json.loads((CNK/'cnk/assets/cnk.book/lang/en_us.json').read_text())
         for icon in reference['icons']:
             if 'book.'+icon.get('translation_key',f'item.minecraft.{icon["name"]}') in canonical:continue
             built = ROOT / f'build/resource-pack/assets/{NS}/textures/book/vanilla/{icon["name"]}.png'
@@ -146,7 +146,7 @@ class AssetTests(unittest.TestCase):
             if key.startswith(('book.item.', 'book.block.')):
                 self.assertEqual(17, sum(widths[c] for c in value), key)
     def test_seed_page_tab_positions_match_the_original_template(self):
-        base = json.loads((ROOT / 'full repos/crop-and-kettle/cnk/assets/cnk.book/lang/en_us.json').read_text())
+        base = json.loads((CNK/'cnk/assets/cnk.book/lang/en_us.json').read_text())
         added = json.loads((ROOT / f'build/resource-pack/assets/{NS}/lang/en_us.json').read_text())
         font = json.loads((ROOT / f'build/resource-pack/assets/{NS}/font/seed_page.json').read_text())
         self.assertEqual(tab_positions(base['book.cnk.crop_seeds']),

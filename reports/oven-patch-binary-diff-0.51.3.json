@@ -1,0 +1,11 @@
+{
+  "changed_jar_entries": [
+    "io/farmsteadfeast/CampOvens.class",
+    "plugin.yml",
+    "recipes.json"
+  ],
+  "only_changed_gameplay_class": "io/farmsteadfeast/CampOvens.class",
+  "datapack_and_resource_pack": "Byte-for-byte identical to 0.51.2",
+  "before_plugin_sha256": "8fa1eb0850b96d6be87fd15b786f0ade57d50038ec506e4f618d6f7c459ed5a8",
+  "after_plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec"
+}

@@ -101,17 +101,12 @@ def layout(addon):
         return out
     # Native chest adaptation positions: two rows of three on the left,
     # read-only meal at upper right, container then served output below it.
-    lines=['\ua058\ub026\ua032\ub026','\ua000','%1$s']+['']*17
-    for y,arg in zip([3,5,7,9,11,13,15],range(11,18)):
-        lines[y]=line([(162,f'%{arg}$s',0)])
-    lines[5]=line([(74,'%2$s',18),(92,'%3$s',18),(110,'%4$s',18),(162,'%12$s',0)])
-    lines[7]=line([(74,'%5$s',18),(92,'%6$s',18),(110,'%7$s',18),(162,'%13$s',0)])
-    lines[9]=line([(115,'%8$s',18),(134,'\ue653',10),(162,'%14$s',0)])
+    from book_layout import recipe_frame
+    lines=recipe_frame(base,7)
+    lines[5]=line([(85,'%2$s',18),(103,'%3$s',18),(121,'%4$s',18),(201,'',0)])
+    lines[7]=line([(85,'%5$s',18),(103,'%6$s',18),(121,'%7$s',18),(201,'',0)])
+    lines[9]=line([(126,'%8$s',18),(145,'\ue653',10),(201,'',0)])
     lines[14]='%9$s'
-    # Original stamp, bottom edge, arrows, page number and seven tabs.
-    lines[16]='%18$s\ub065\uc995\ub048%10$s\ua997\ua007\ub066'
-    lines[17]='\ub068%20$s\ub067%19$s'
-    lines[18]='%21$s';lines=lines[:19]
     path=addon.rp/f'assets/{NS}/lang/en_us.json';lang=read_json(path);lang['book.cnk.camp_oven_recipe']='\n'.join(lines);write_json(path,lang)
     # Empty slots reuse the actual CNK ingredient frame, with a blank 16px icon.
     addon.json(f'assets/{NS}/font/camp_oven_page.json',{'providers':[{'type':'space','advances':dict(spacing,**{'\ue650':17})},*diagram_glyphs(addon),{'type':'reference','id':'cnk.book:base'}]},asset=True)
@@ -137,7 +132,7 @@ def layout(addon):
     addon.function('cookbook/camp_oven/merge','$data modify storage cnk:temp cookbook.data.ingredients set value "$(1)$(2)$(3)$(4)$(5)$(6)$(7)"')
     addon.changes.append({'path':f'assets/{NS}/lang/en_us.json','key':'book.cnk.camp_oven_recipe','kind':'page_layout',
         'source':'FD CookingPotMenu six inputs, meal buffer, container and output; original CNK frame/icon/discovery/navigation glyphs.',
-        'detail':'Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original tabs remain at measured x162. No new drawn UI pixels or prose.'})
+        'detail':'Centered contiguous 2x3 input matrix; retain serving-container/scoop positions, omit pot/horizontal arrow and show only the bottom result. Empty unused ingredient slots stay empty; existing ingredient slots retain unknown flags and links. Original inline tabs remain at measured x192. No new drawn UI pixels or prose.'})
 
 
 def register_page(addon,book,path,target,groups,container,count,category,station="camp_oven"):

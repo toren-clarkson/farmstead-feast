@@ -80,7 +80,7 @@ These instructions record the user's requirements and corrections. Apply them to
 
 - Add new seeds and ingredients to discovery pages and the same discovery system. Keep original recipe hyperlinks stable when adding alternative preparation pages.
 
-- Combine extension seeds into one original-style grid on page 3, directly after CNK's page-2 seed grid. Preserve separate unknown/discovered seed states. Do not create one page per seed.
+- Combine extension seeds into one original-style grid through CNK's public front-section addon hook. In CNK 1.4 the built-in seeds remain page 2, foraging is page 3 and FSF seeds are page 4; preserve these upstream pages instead of forcing the legacy page-3 position. Preserve separate unknown/discovered seed states. Do not create one page per seed.
 
 - Show a recipe in The Craft of Cooking only when at least one ingredient or its output is food or an ordinary culinary ingredient/drink. Hide pure non-food processing, tool and station crafting pages. Keep all such recipes usable in-game; this is a cookbook-only filter.
 
@@ -195,3 +195,8 @@ These instructions record the user's requirements and corrections. Apply them to
 - Generate Culinary Extravaganza from the complete shipped recipe-result catalogs, including CNK and every integrated cooking/native station. Extend its stable result criteria automatically for each expansion; preserve existing player progress. Large cookbook pages with six to nine ingredient groups use the shared compact three-column grid.
 
 - Cookbook seed-page components must leave a visible blank margin like CNK page 2; fitting inside the paper border alone is insufficient. Keep source art, seed frames and lower source groups inset from both edges.
+
+## Native recipe reload regression
+
+- Keep native recipe registration and disable cleanup in the existing RecipeRegistration main-thread scope, including custom remainders and portable serving. Never restore per-recipe full resource/advancement refreshes or move Bukkit mutations off-thread. Preserve failed-action rollback and feature-flag restoration.
+- Run the dedicated online-player reload probe alongside normal gameplay acceptance for companion changes. The installer requires matching passed reload evidence as well as full Paper, headless and asset evidence. Durable advancements, cookbook flags/page lookups and known recipes must survive real reloads; existing explicitly self-revoking technical cooldowns retain their semantics.

@@ -1,0 +1,133 @@
+{
+  "status": "passed",
+  "release_status": "validated_private_candidate",
+  "completed_utc": "2026-12-11T05:50:23.463995+00:00",
+  "farmstead_feast": "0.51.1-dev",
+  "minecraft": "26.3",
+  "java": 25,
+  "cnk": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "compiler_paper_api": "26.3.build.140-beta",
+  "paper_checks": {
+    "140": 29628,
+    "265": 29630,
+    "273": 29631
+  },
+  "reload_checks": {
+    "140": 42,
+    "265": 42,
+    "273": 42
+  },
+  "reload_observations": {
+    "140": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1155791900,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 996620300,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 9306981000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8751316500
+    },
+    "265": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1053006500,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 851192400,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 10160798000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8289781300
+    },
+    "273": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1332370600,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 934665200,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 8924709000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8066096600
+    }
+  },
+  "headless_checks": 2685,
+  "source_asset_layout_checks": 188,
+  "expected_fsf_cookbook_page_names": 362,
+  "fsf_seed_page": 4,
+  "independent_seed_slots": 19,
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564",
+  "resource_pack_content_sha256": "f646b098628dd300ef9a20c01045ee215d6de23ccde4584009b361c231b14148",
+  "cnk_data_pack_content_sha256": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739",
+  "plugin_sha256": "24534c10be070220e55e7ae3e3aa4caee2c1ab9acf2f712be5186a319b6a474d",
+  "files_sha256": {
+    "cnk-source.json": "667b7059af1d7b55d03ba13d21f8ed2e35c29e1fdc30e72ed98ee44edf405f36",
+    "crop-runtime-tests.json": "4534bd2722ee680113766fcac53af86bf4ca85d6e87197d0ddd6a18148ca5c1c",
+    "CropAndKettle-LICENSE": "e9b6fd14296bc0962424ea6b41f46a78ae05c8d219d62377e7a04e0a3dedcd07",
+    "CropAndKettle-v1.4-Data-Pack.zip": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328",
+    "CropAndKettle-v1.4-Resource-Pack.zip": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0",
+    "Farmstead-Feast-0.51.1-dev-Data-Pack.zip": "b580cbc44f90f58992270cdbbe16b40a67361886089cd225dd074d2801f7d81b",
+    "Farmstead-Feast-0.51.1-dev-Paper-26.3.jar": "24534c10be070220e55e7ae3e3aa4caee2c1ab9acf2f712be5186a319b6a474d",
+    "Farmstead-Feast-0.51.1-dev-Resource-Pack.zip": "479305c48bc7cd13828524e4e19db43ea05aedd14cf32190dac173732b2cd19e",
+    "INSTALL.md": "af59f8aa1ba10d7dde88604d28f00f96800f0343c1024d925e6b2d52d2468c62",
+    "paper-runtime-tests-0.51.1-140.json": "5003271c286c89ca29e6c9ed16bb565eeb392951c2239ae6da5a2551431f39be",
+    "paper-runtime-tests-0.51.1-265.json": "5ad3c13ec1ecf56b3213ea9f5934ce241adf5797af2fa0feb81e704bd5bba969",
+    "paper-runtime-tests-0.51.1-273.json": "3559c0473673199230b172f6e3e87976ba7893f5bb27125053fa19f51c9d7536",
+    "plugin-build.json": "af79b1aa7aa8fc5b784a3e317fa6c21129d270fb48b62eefa9b2d122ee8b930f",
+    "reload-baseline-expected-failure.json": "2bcc5982b0533031cb6e11dfefb0fdba2c0d78593a63cbc5c3f1e40a00aa1159",
+    "reload-performance-0.51.1.json": "a8117a5489317faa37b7713e9ad3c8e3196b7998de650925fabcf15f1a0c59c2",
+    "RELOAD-PERFORMANCE.md": "a74fff28910a57a9bc1efdbceece001925cb15537af885ec8d4206efde0f87f0",
+    "reload-runtime-tests-0.51.1-140.json": "5ae48020ac3d293d998a09108713c2c3e81e38a4d2834d310e5eb7722ea0d3f6",
+    "reload-runtime-tests-0.51.1-265.json": "560d9da321158b09bfbf63155deedf42b6759aa25e0c3e374b7e87b077505310",
+    "reload-runtime-tests-0.51.1-273.json": "b47acd9e9d0c9a364ae0be1bfaaad4dbd8c5d5600fea262c544af0af0e15ba6c",
+    "reload-transient-advancements.json": "c5fd0757909a99d710b6638e89cc0bc9563407f2f82554bde6bf1f71e8dba0bf",
+    "unit-tests.json": "8c9723b52715a67bb1f411f2d90e02bd7d16ecbd226193f0f168eceeec29fcf7"
+  },
+  "supersedes_held_compatibility_candidate": "0.51.0-dev",
+  "known_reload_bug_in_previous_performance_candidate": "0.50.1-dev",
+  "production_deployment": false,
+  "public_publication": false,
+  "limitations": [
+    "Isolated CNK/FSF pair, not an entire production-server pack/plugin combination.",
+    "Native online player with real codec progress and an in-memory connection; no connected rendered-client, broad multiplayer or long soak acceptance.",
+    "Twelve existing self-revoking technical markers retain their source behavior; source proof is in reload-transient-advancements.json."
+  ],
+  "local_test_install": {
+    "state": "installed",
+    "matching_cnk_and_fsf": true,
+    "server_restarted": false,
+    "combined_resource_pack_sha1": "496aef23c2eb25011978f2bf322f861eb3eed772",
+    "world_and_player_data_preserved": true
+  }
+}

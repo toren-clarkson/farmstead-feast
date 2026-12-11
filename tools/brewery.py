@@ -18,6 +18,9 @@ def brewery(addon):
                 if not code.lstrip().startswith('$loot '):raise ValueError('Unsupported brewing callback '+name)
                 code=code.replace('$loot ','$return run loot ',1)
             target=addon.dp/'data/cnk/function'/(name+'.mcfunction');target.parent.mkdir(parents=True,exist_ok=True);target.write_text(code,encoding='utf-8');callbacks[name]='cnk:food/'+name.split('/')[1]
+    legacy=addon.dp/'data/cnk/function/drinks/ginger_beer/give.mcfunction'
+    legacy.parent.mkdir(parents=True,exist_ok=True)
+    legacy.write_text('return run function cnk:drinks/ginger_beer/main with storage cnk:temp basin\n',encoding='utf-8')
     main=(root/'basin/empty/main.mcfunction').read_text(encoding='utf-8')
     consume=main[:main.index('# store inventory state')].strip()
     remainder=main[main.index('# store inventory state'):]

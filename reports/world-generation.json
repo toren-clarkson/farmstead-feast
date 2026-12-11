@@ -1333,13 +1333,13 @@
       "farmersdelight:patch_wild_tomatoes"
     ],
     "population": "Paper bounded population after native decoration, using original source filters and patch geometry; cross-version chunk RNG/order is an explicit adaptation.",
-    "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
-    "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6"
+    "plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
+    "data_pack_content_sha256": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f"
   },
   "village_runtime": {
     "status": "native_validated",
-    "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
-    "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6",
+    "plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
+    "data_pack_content_sha256": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
     "checks": "Five native house pools and original compost-pile structures in four rotations; ordered crop rules; canonical crop setup; original compost stages. STARTUP loading installs rules before first world generation."
   }
 }

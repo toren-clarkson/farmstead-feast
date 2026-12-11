@@ -18,11 +18,11 @@ def seed_grid(addon):
     font['providers'][1:1]=[provider,craft];advances=base_advances()
     for p,c in [(provider,'\ue120'),(craft,'\ue121')]:advances[c]=bitmap_advance(p,c,addon.rp/'assets')
     spacing=font['providers'][0]['advances']
-    # Dialog text centers each line independently; pad every diagram line equally.
+    # The 211px dialog reserves 4px padding per side; keep rows below 203px.
     def row(parts,tab=None):
-        end=(162,f'%{tab}$s',17) if tab else (179,'',0)
+        end=(201,'',0)
         out='';x=0
-        for at,value,width in parts+[end]:
+        for at,value,width in [(at+11,value,width) for at,value,width in parts]+[end]:
             char=chr(0xe180+len(spacing));spacing[char]=at-x;out+=char+value;x=at+width
         return out
     arrow={'type':'bitmap','file':'cnk.book:icon/misc/arrow_right.png','height':4,'ascent':3,'chars':['\ue122']}
@@ -46,7 +46,17 @@ def seed_grid(addon):
     extra=[slot_line.replace('slot_7',f'slot_{n}').replace('font_7',f'font_{n}') for n in range(8,20)]
     extra[-1]=extra[-1].rsplit(',',1)[0]+' \\'
     lines[end:end]=extra;source='\n'.join(lines)+'\n'
-    addon.function('cookbook/pages/seed_grid/page',source.replace('"book.cnk.crop_seeds"',f'"book.{NS}.crop_seeds"').replace('"font":"cnk.book:base","shadow_color"',f'"font":"{NS}:seed_page","shadow_color"'))
+    addon.function('cookbook/pages/seed_grid/dialog',source.replace('"book.cnk.crop_seeds"',f'"book.{NS}.crop_seeds"').replace('"font":"cnk.book:base","shadow_color"',f'"font":"{NS}:seed_page","shadow_color"'))
+    # A custom page owns its extra slots instead of relying on CNK's fixed slot limit.
+    resolve=[]
+    for i in range(19):
+        resolve += [f'data modify storage cnk:temp cookbook.data.slot_{i+1} set value "item.cnk.unknown"',
+                    f'data modify storage cnk:temp cookbook.data.font_{i+1} set value "cnk.book:base"',
+                    f'data modify storage cnk:temp cookbook.ingredient.check set from storage cnk:temp cookbook.current_page.ingredients[{i}].key',
+                    'execute store result score $ff_seed_known cnk.dummy run function cnk:cookbook/check_flag with storage cnk:temp cookbook.ingredient',
+                    f'execute if score $ff_seed_known cnk.dummy matches 1 run data modify storage cnk:temp cookbook.data.slot_{i+1} set from storage cnk:temp cookbook.current_page.ingredients[{i}].key',
+                    f'execute if score $ff_seed_known cnk.dummy matches 1 run data modify storage cnk:temp cookbook.data.font_{i+1} set from storage cnk:temp cookbook.current_page.ingredients[{i}].font']
+    addon.function('cookbook/pages/seed_grid/page',resolve+[f'function {NS}:cookbook/pages/seed_grid/dialog with storage cnk:temp cookbook.data'])
     seeds=['onion','cabbage_seeds','cucumber_seeds','ghost_pepper_seeds','peanut','oat_seeds','lantern_fruit_seeds']
     ingredients=[{'key':f'item.{NS}.{n}','font':f'{NS}:icons'} for n in seeds+['bellpepper_seeds','broccoli_seeds','cauliflower_seeds','garlic_clove','sweet_potato','turnip_seeds','zucchini_seeds','chinese_cabbage_seeds','greenonion','eggplant_seeds','garlic_chive_seeds','fennel_seeds']]
     addon.function('cookbook/pages/seed_grid/register',[
@@ -59,16 +69,18 @@ def seed_grid(addon):
     addon.changes.append({'path':f'assets/{NS}/textures/book/village_house.png','kind':'generated_seed_source_art','source':'Generated Minecraft plains village house, original CNK jungle-temple/nether-fortress monochrome structure references; implemented FD village chest loot.','detail':'Fit transparent house to 32 pixels and quantize to original CNK ink palette. Keep grass sources, show onion/cabbage beneath village illustration with independent discovery flags. Deferred outpost/shipwreck loot is not advertised.'})
     hook=f'function {NS}:cookbook/pages/seed_grid/register'
     register=addon.dp/'data/cnk/function/cookbook/pages/crop_seeds/register.mcfunction'
-    if not register.exists() or hook not in register.read_text(encoding='utf-8'):addon.bridge('cookbook/pages/crop_seeds/register.mcfunction',hook)
+    register.unlink(missing_ok=True)
     path=addon.dp/'data/cnk/tags/function/addons/cookbook/front.json'
     tag=read_json(path)
     tag['values']=[v for v in tag['values'] if v not in [f'{NS}:cookbook/pages/onion_seeds/register',f'{NS}:cookbook/pages/cabbage_seeds/register']]
+    hook_id=f'{NS}:cookbook/pages/seed_grid/register'
+    tag['values']=[hook_id]+[v for v in tag['values'] if v!=hook_id]
     write_json(path,tag)
     for seed in ['onion_seeds','cabbage_seeds']:
         for name in ['register','page']:
             (addon.dp/f'data/{NS}/function/cookbook/pages/{seed}/{name}.mcfunction').unlink(missing_ok=True)
     addon.changes.append({'path':f'assets/{NS}/lang/en_us.json','key':f'book.{NS}.crop_seeds','kind':'user_requested_seed_grid',
         'source':'Original CNK page-2 seed layout and the existing Onion/Cabbage seed icons',
-        'detail':'Combine added seeds into the original-style grid, inserted as page 3 directly after the original seed page. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures.'})
-    addon.changes.append({'path':f'assets/{NS}/lang/en_us.json','kind':'seed_page_margins','source':'Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.','detail':'Keep seed frames within x46..145, use four columns at x70/89/108/127, and scale original grass/arrow to 16/4px. Inset village/crafting groups, preserve row width179, discovery and tabs.'})
-    return {'page':3,'seeds':[NS+':'+n for n in seeds+['bellpepper_seeds','broccoli_seeds','cauliflower_seeds','garlic_clove','sweet_potato','turnip_seeds','zucchini_seeds','chinese_cabbage_seeds','greenonion','eggplant_seeds','garlic_chive_seeds','fennel_seeds']],'canonical_seed_page':2,'layout':'CNK framed slots, equal-width diagram rows, grass and source drawings; nineteen independent seed discoveries'}
+        'detail':'Combine added seeds into the original-style grid, registered once through the CNK public front-section addon tag after its built-in front pages. Preserve individual unknown/discovered slots, hover labels, hyperlinks, source grass and working village illustrations, crafting illustration for Lantern Fruit Seeds, tab advances and navigation. Remove the two separate extension seed-page registrations. No new prose or textures.'})
+    addon.changes.append({'path':f'assets/{NS}/lang/en_us.json','kind':'seed_page_margins','source':'Original CNK seed-page frames and grass/arrow art; existing FSF source drawings.','detail':'Keep seed frames within x57..156, use four columns at x81/100/119/138, and scale original grass/arrow to 16/4px. Inset village/crafting groups, use 201px rows within the 203px dialog text area; preserve discovery and tabs.'})
+    return {'page':4,'seeds':[NS+':'+n for n in seeds+['bellpepper_seeds','broccoli_seeds','cauliflower_seeds','garlic_clove','sweet_potato','turnip_seeds','zucchini_seeds','chinese_cabbage_seeds','greenonion','eggplant_seeds','garlic_chive_seeds','fennel_seeds']],'canonical_seed_page':2,'layout':'CNK framed slots, equal-width diagram rows, grass and source drawings; nineteen independent seed discoveries'}

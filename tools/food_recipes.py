@@ -85,7 +85,7 @@ class Book:
             return {"key": "item.cnk.any_vegetable", "font": "cnk.book:icons"}
         # Match the base book's convention of illustrating a canonical ingredient
         # while the runtime accepts its compatible variants.
-        egg_group="minecraft:egg" in options and len(options)>1 and set(options)<={"minecraft:egg","minecraft:blue_egg","minecraft:brown_egg"}
+        egg_group="minecraft:egg" in options and len(options)>1 and set(options)<={"minecraft:egg","minecraft:blue_egg","minecraft:brown_egg","minecraft:turtle_egg","minecraft:sniffer_egg"}
         ordered = sorted(options, key=lambda item: (-1 if egg_group and item=="minecraft:egg" else 0 if item.startswith("cnk:") else 1 if item.startswith(NS + ":") else 2, item))
         entries = []
         for item in ordered:
@@ -121,7 +121,7 @@ class Book:
         self.addon.function(f"cookbook/recipes/{recipe}/register", [
             "execute store result storage cnk:temp register.page_number int 1 run scoreboard players get $global_cookbook_page cnk.dummy",
             f'data modify storage cnk:temp register.tool set value "cnk.{station}"',
-            f'data modify storage cnk:temp register.tool_font set value "{self.station_fonts.get(station, "cnk.book:base")}"',
+            f'data modify storage cnk:temp register.tool_font set value "{self.station_fonts.get(station, NS+":grid_page" if len(groups)>=6 else "cnk.book:base")}"',
             f'data modify storage cnk:temp register.page_name set value "{entry["key"]}"',
             f'data modify storage cnk:temp register.recipe_icon_font set value "{entry["font"]}"',
             "data modify storage cnk:temp register.ingredients set value " + json.dumps(ingredients),

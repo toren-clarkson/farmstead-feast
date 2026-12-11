@@ -126,9 +126,9 @@ def main():
     commands.append('function cnk:cookbook/register_pages')
     for condition,label in [
         ('data storage cnk:cookbook pages.2{page_name:"crop_seeds"}','original_seed_grid_stays_page_2'),
-        ('data storage cnk:cookbook pages.3{page_name:"farmstead_feast.crop_seeds"}','extension_seed_grid_is_page_3'),
-        ('data storage cnk:cookbook pages.3.ingredients[{key:"item.farmstead_feast.onion"}]','grid_first_seed_has_individual_discovery_key'),
-        ('data storage cnk:cookbook pages.3.ingredients[{key:"item.farmstead_feast.cabbage_seeds"}]','grid_second_seed_has_individual_discovery_key')]:
+        ('data storage cnk:cookbook pages.4{page_name:"farmstead_feast.crop_seeds"}','extension_seed_grid_uses_public_front_hook'),
+        ('data storage cnk:cookbook pages.4.ingredients[{key:"item.farmstead_feast.onion"}]','grid_first_seed_has_individual_discovery_key'),
+        ('data storage cnk:cookbook pages.4.ingredients[{key:"item.farmstead_feast.cabbage_seeds"}]','grid_second_seed_has_individual_discovery_key')]:
         checks.append(label)
         commands.append(f'execute unless {condition} run say FF_TEST_FAIL {label}')
     function = test_data / "function/crop.mcfunction"

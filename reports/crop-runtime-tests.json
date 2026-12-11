@@ -1717,6 +1717,7 @@
     "manifest_stack_cnk_sloppy_joe",
     "manifest_stack_cnk_snickerdoodle",
     "manifest_stack_cnk_spaghetti",
+    "manifest_stack_cnk_specialty_cake",
     "manifest_stack_cnk_spring_salad",
     "manifest_stack_cnk_steak_and_ale_pie",
     "manifest_stack_cnk_stew",
@@ -2666,6 +2667,7 @@
     "manifest_stack_camp_oven_cnk_sloppy_joe",
     "manifest_stack_camp_oven_cnk_snickerdoodle",
     "manifest_stack_camp_oven_cnk_spaghetti",
+    "manifest_stack_camp_oven_cnk_specialty_cake",
     "manifest_stack_camp_oven_cnk_steak_and_ale_pie",
     "manifest_stack_camp_oven_cnk_stew",
     "manifest_stack_camp_oven_cnk_stock",
@@ -2683,7 +2685,7 @@
     "manifest_stack_camp_oven_cnk_vegetable_soup",
     "manifest_stack_camp_oven_cnk_worldly_cupcake",
     "original_seed_grid_stays_page_2",
-    "extension_seed_grid_is_page_3",
+    "extension_seed_grid_uses_public_front_hook",
     "grid_first_seed_has_individual_discovery_key",
     "grid_second_seed_has_individual_discovery_key"
   ],
@@ -2693,5 +2695,5 @@
   "limitations": [
     "No rendered client or connected player; cookbook appearance, player inventory behavior, durability and multiplayer discovery still require separate validation. The official headless runner creates only an Overworld level; actual custom-dimension operation and automatic player dimension discovery require a full server test."
   ],
-  "data_pack_content_sha256": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6"
+  "data_pack_content_sha256": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f"
 }

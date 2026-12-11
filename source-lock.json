@@ -153,5 +153,21 @@
       "path": "cnk/data/cnk/function/cookbook/pages/register.mcfunction",
       "blob_sha": "162e5475880d51db3ff8aae38d45b4c23bc857a2"
     }
-  ]
+  ],
+  "selected_cnk": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  }
 }

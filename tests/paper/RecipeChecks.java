@@ -196,7 +196,13 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         player.setPos(0,90,0);server.overworld().addNewPlayer(player);
         // Direct player source exercises the original functions and captures real dialog packets.
         var source=player.createCommandSourceStack().withPermission(server.createCommandSourceStack().permissions());
-        server.getCommands().performPrefixedCommand(source,"function cnk:player_setup");
+        server.getCommands().performPrefixedCommand(source,"scoreboard players set @s cnk.uid 717171");
+        server.getCommands().performPrefixedCommand(source,"data modify storage cnk:cookbook database.717171 set value {\"item.minecraft.kelp\":true,\"item.farmstead_feast.fennel_seeds\":true}");
+        net.minecraft.advancements.triggers.CriteriaTriggers.TICK.trigger(player);
+        server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/database/get/main");
+        var migrated=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("database");
+        check(migrated.getCompoundOrEmpty("player_data").getBooleanOr("item.farmstead_feast.fennel_seeds",false),"CNK login migration preserves existing FSF discoveries under UUID keys");
+        check(!server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:cookbook")).getCompoundOrEmpty("database").contains("717171"),"CNK migration retires the old numeric database key");
         server.getCommands().performPrefixedCommand(source,"loot replace entity @s weapon.mainhand loot cnk:other/cookbook");
         for(int attempt=0;attempt<3;attempt++){
             packets.clear();
@@ -208,10 +214,23 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         feastDiscoveryChecks(player,source,packets);
         server.getCommands().performPrefixedCommand(source,"loot replace entity @s weapon.mainhand loot cnk:other/cookbook");
         int pageCount=Bukkit.getScoreboardManager().getMainScoreboard().getObjective("cnk.dummy").getScore("$global_cookbook_page").getScore();
+        var registeredBook=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:cookbook"));
+        var lookup=registeredBook.getCompoundOrEmpty("page_lookup");
+        try(var in=((JavaPlugin)Bukkit.getPluginManager().getPlugin("FarmsteadFeast")).getResource("cookbook-pages.json");var reader=new InputStreamReader(in,StandardCharsets.UTF_8)){
+            for(var name:JsonParser.parseReader(reader).getAsJsonArray())check(lookup.contains(name.getAsString()),"Public addon page exists in cookbook lookup: "+name.getAsString());
+        }catch(IOException error){throw new UncheckedIOException(error);}
+        int seedPage=lookup.getIntOr("farmstead_feast.crop_seeds",-1);
+        check(seedPage==4&&lookup.getIntOr("crop_seeds",-1)==2&&lookup.getIntOr("foraging",-1)==3,"FSF seeds follow both original CNK front pages through the public hook");
+        check(registeredBook.getCompoundOrEmpty("pages").getCompoundOrEmpty(Integer.toString(seedPage)).getListOrEmpty("ingredients").size()==19,"FSF seed page retains all nineteen independent ingredient slots");
         for(int page=1;page<pageCount;page++){
             server.getCommands().performPrefixedCommand(source,"scoreboard players set @s cnk.cookbook_current_page "+page);
             packets.clear();server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/open");
             check(packets.stream().anyMatch(p->p instanceof net.minecraft.network.protocol.common.ClientboundShowDialogPacket),"Every cookbook page sends a fresh dialog: "+page+" state="+server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("cookbook"));
+            if(page==seedPage){
+                var seedData=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("cookbook").getCompoundOrEmpty("data");
+                check(seedData.getStringOr("slot_19","").equals("item.farmstead_feast.fennel_seeds"),"Seed page resolves its nineteenth migrated discovery slot");
+                check(seedData.getStringOr("slot_5","").equals("item.cnk.unknown"),"Seed page leaves an undiscovered seed hidden");
+            }
             String tool=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("cookbook").getCompoundOrEmpty("current_page").getStringOr("tool","");
             check(!List.of("cnk.crafting_table","cnk.furnace","cnk.smoker").contains(tool),"Native recipe-book station omitted from cookbook page "+page+" tool="+tool);
             var pageData=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("cookbook");
@@ -762,7 +781,7 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         for(int slot=0;slot<4;slot++){
             run.accept("loot replace entity @s weapon.mainhand loot cnk:food/grape_wine");run.accept("data modify storage cnk:temp wine_test set from entity @s SelectedItem");run.accept("data modify storage cnk:temp wine_test.components.\"minecraft:custom_data\".cnk.wine.time set value 0");run.accept("data modify storage cnk:temp wine_test.components.\"minecraft:custom_data\".cnk.wine_rack.slot set value "+slot+"b");run.accept("data modify entity "+rackId+" item.components.\"minecraft:bundle_contents\" append from storage cnk:temp wine_test");
         }
-        run.accept("loot replace entity @s weapon.mainhand loot cnk:zzz_secret/spirit_sprite");player.addTag("cnk.sprite_use");run.accept("execute as "+rackId+" at @s run function cnk:wine_rack/interact/sprite/on_wine_rack");player.removeTag("cnk.sprite_use");run.accept("data modify storage cnk:temp rack_after set from entity "+rackId+" item");
+        run.accept("loot replace entity @s weapon.mainhand loot cnk:zzz_secret/spirit_sprite");player.addTag("cnk.interact_wine_rack");run.accept("execute as "+rackId+" at @s run function cnk:wine_rack/interact/sprite/use");player.removeTag("cnk.interact_wine_rack");run.accept("data modify storage cnk:temp rack_after set from entity "+rackId+" item");
         var rackAfter=server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("rack_after");var wines=rackAfter.getCompoundOrEmpty("components").getListOrEmpty("minecraft:bundle_contents");check(wines.size()==4,"Spirited rack saves all four wines");
         for(var entry:wines){var wine=((net.minecraft.nbt.CompoundTag)entry).getCompoundOrEmpty("components").getCompoundOrEmpty("minecraft:custom_data").getCompoundOrEmpty("cnk").getCompoundOrEmpty("wine");check(wine.getBooleanOr("spirited",false)&&wine.getIntOr("time",0)==-server.getScoreboard().getPlayerScoreInfo(net.minecraft.world.scores.ScoreHolder.forNameOnly("$age_amount"),server.getScoreboard().getObjective("cnk.dummy")).value(),"Actual rack interaction persists Spirited flag and backdated age for each bottle");}
         check(net.minecraft.world.item.ItemStack.CODEC.parse(player.registryAccess().createSerializationContext(net.minecraft.nbt.NbtOps.INSTANCE),rackAfter).result().isPresent(),"Full Spirited rack remains serializable");rack.remove();p.getInventory().clear();
@@ -813,6 +832,13 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         var board=world.spawn(block.getLocation(),org.bukkit.entity.ItemDisplay.class);var shown=world.spawn(block.getLocation(),org.bukkit.entity.ItemDisplay.class);
         shown.setTransformation(new org.bukkit.util.Transformation(new org.joml.Vector3f(),new org.joml.Quaternionf(0,.5f,0,1),new org.joml.Vector3f(.55f),new org.joml.Quaternionf(-1,0,0,1)));
         var boardClass=Class.forName("io.farmsteadfeast.BoardContainer",true,plugin.getClass().getClassLoader());var constructor=boardClass.getDeclaredConstructors()[0];constructor.setAccessible(true);var endpoint=constructor.newInstance(board,field(plugin,"comparators"));var appearance=boardClass.getDeclaredMethod("appearance",org.bukkit.entity.ItemDisplay.class);appearance.setAccessible(true);appearance.invoke(endpoint,shown);
+        var storedMethod=boardClass.getDeclaredMethod("stored");storedMethod.setAccessible(true);
+        check(storedMethod.invoke(endpoint)==null,"Empty board has no stored ingredient");
+        var decoration=world.spawn(block.getLocation(),org.bukkit.entity.ItemDisplay.class);var hitbox=world.spawn(block.getLocation(),org.bukkit.entity.Interaction.class);
+        hitbox.addScoreboardTag("cnk.cutting_board_item");board.addPassenger(decoration);board.addPassenger(hitbox);shown.addScoreboardTag("cnk.cutting_board_item");board.addPassenger(shown);
+        check(storedMethod.invoke(endpoint)==shown,"Board finds its tagged ingredient after unrelated display and interaction passengers");
+        shown.removeScoreboardTag("cnk.cutting_board_item");check(storedMethod.invoke(endpoint)==null,"Board does not treat an untagged display as stored food");
+        decoration.remove();hitbox.remove();
         check(shown.getItemDisplayTransform()==org.bukkit.entity.ItemDisplay.ItemDisplayTransform.FIXED&&Math.abs(shown.getTransformation().getLeftRotation().lengthSquared()-1)<.001&&Math.abs(shown.getTransformation().getRightRotation().lengthSquared()-1)<.001,"Legacy board items retain source scale with unit rotations and fixed item pose");
         clearDrops(block.getLocation());shown.addScoreboardTag("cnk.cutting_board_item");shown.addScoreboardTag("farmstead_feast.board_stack");shown.setItemStack(new ItemStack(Material.OAK_LOG,5));board.addPassenger(shown);check(((net.minecraft.world.Container)endpoint).getItem(0).getCount()==1&&drops(block.getLocation()).stream().filter(e->e.getItemStack().getType()==Material.OAK_LOG).mapToInt(e->e.getItemStack().getAmount()).sum()==4,"Legacy physical stack retains one board item and returns every surplus item once");((net.minecraft.world.Container)endpoint).getItem(0);check(drops(block.getLocation()).stream().mapToInt(e->e.getItemStack().getAmount()).sum()==4,"Repeated board sync cannot duplicate the migrated surplus");clearDrops(block.getLocation());shown.remove();board.remove();
         for(String name:List.of("rope_fence","rope_fence_gate","safety_net")){
@@ -835,9 +861,39 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         var forget=blocks.getClass().getDeclaredMethod("forget",Block.class);forget.setAccessible(true);forget.invoke(blocks,block);previousBlock.update(true,false);previousFloor.update(true,false);
         var scoreboard=Bukkit.getScoreboardManager().getMainScoreboard();int uid=scoreboard.getObjective("cnk.uid").getScore(player.getName()).getScore();
         var server=((org.bukkit.craftbukkit.CraftServer)Bukkit.getServer()).getServer();server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/database/set/main {flag:\"item.minecraft.kelp\"}");
-        server.getCommands().performPrefixedCommand(source,"data remove storage cnk:cookbook database."+uid+".\"block.minecraft.kelp\"");server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/database/get/main");
+        server.getCommands().performPrefixedCommand(source,"data remove storage cnk:cookbook database."+server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("database").getStringOr("key","")+".\"block.minecraft.kelp\"");server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/database/get/main");
         check(server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("database").getCompoundOrEmpty("player_data").getBooleanOr("block.minecraft.kelp",false),"Existing kelp discovery migrates to the block localization key before page resolution");
     }
+
+    void performanceChecks(org.bukkit.plugin.Plugin plugin,Object ovens,Object oven,net.minecraft.server.level.ServerPlayer player)throws ReflectiveOperationException{
+        boolean baseline="true".equals(System.getenv("FSF_PERF_BASELINE"));
+        var visuals=field(plugin,"cropVisuals");var added=visuals.getClass().getDeclaredMethod("added",com.destroystokyo.paper.event.entity.EntityAddToWorldEvent.class);added.setAccessible(true);
+        long before=Bukkit.getScheduler().getPendingTasks().stream().filter(t->t.getOwner()==plugin).count();
+        for(int i=0;i<100;i++)added.invoke(visuals,new com.destroystokyo.paper.event.entity.EntityAddToWorldEvent(player.getBukkitEntity(),player.getBukkitEntity().getWorld()));
+        long deferred=Bukkit.getScheduler().getPendingTasks().stream().filter(t->t.getOwner()==plugin).count()-before;
+        check(deferred==(baseline?100:0),"Crop masking defers only supported display entity types");
+        var recipesField=ovens.getClass().getDeclaredField("recipes");recipesField.setAccessible(true);var original=(List<?>)recipesField.get(ovens);long[] visits={0};
+        for(Object recipe:original){var groups=recipe.getClass().getDeclaredMethod("groups");groups.setAccessible(true);check(!((List<?>)groups.invoke(recipe)).isEmpty(),"Shipped station recipes require ingredient inputs");}
+        var counting=new AbstractList<Object>(){public int size(){return original.size();}public Object get(int i){visits[0]++;return original.get(i);}};
+        var tick=ovens.getClass().getDeclaredMethod("tick",oven.getClass());tick.setAccessible(true);int clock=(int)field(ovens,"clock");setField(ovens,"clock",1);recipesField.set(ovens,counting);
+        var times=new JsonArray();long measuredVisits;
+        try{
+            for(int i=0;i<100;i++)tick.invoke(ovens,oven);visits[0]=0;
+            for(int sample=0;sample<3;sample++){long start=System.nanoTime();for(int i=0;i<1000;i++)tick.invoke(ovens,oven);times.add(System.nanoTime()-start);}
+            measuredVisits=visits[0];check(measuredVisits==(baseline?3000L*original.size():0),"Empty station does not visit impossible recipe candidates");
+            check(field(oven,"meal")==null&&(int)field(oven,"progress")==0,"Empty heated station keeps empty buffer and zero progress");
+        }finally{recipesField.set(ovens,original);setField(ovens,"clock",clock);}
+        var result=new JsonObject();result.addProperty("baseline",baseline);result.addProperty("station_recipes",original.size());result.addProperty("idle_ticks",3000);result.addProperty("recipe_visits",measuredVisits);result.add("elapsed_ns_per_1000_idle_ticks",times);result.addProperty("unrelated_entity_events",100);result.addProperty("deferred_crop_tasks",deferred);result.addProperty("timing_limit","Synthetic same-thread isolated fixture; no server-wide TPS claim.");
+        var signal=ovens.getClass().getDeclaredMethod("signal",oven.getClass());signal.setAccessible(true);var block=(Block)field(oven,"block");var key=new NamespacedKey(plugin,"camp_oven_state");
+        var savedState=((Skull)block.getState()).getPersistentDataContainer().get(key,org.bukkit.persistence.PersistentDataType.STRING);
+        for(int i=0;i<200;i++)signal.invoke(ovens,oven);
+        var signalTimes=new JsonArray();
+        for(int sample=0;sample<5;sample++){long start=System.nanoTime();for(int i=0;i<1000;i++)signal.invoke(ovens,oven);signalTimes.add(System.nanoTime()-start);}
+        check(Objects.equals(savedState,((Skull)block.getState()).getPersistentDataContainer().get(key,org.bukkit.persistence.PersistentDataType.STRING)),"Repeated comparator updates preserve the exact saved Camp Oven state");
+        result.add("elapsed_ns_per_1000_comparator_updates",signalTimes);
+        try{java.nio.file.Files.writeString(java.nio.file.Path.of("performance-probe.json"),result.toString(),StandardCharsets.UTF_8);}catch(IOException error){throw new UncheckedIOException(error);}
+    }
+
     void ovenChecks(net.minecraft.server.level.ServerPlayer player,List<net.minecraft.network.protocol.Packet<?>> packets)throws ReflectiveOperationException{
         var plugin=Bukkit.getPluginManager().getPlugin("FarmsteadFeast");var ovens=field(plugin,"ovens");var world=Bukkit.getWorlds().getFirst();var block=world.getBlockAt(25,85,25);var below=block.getRelative(BlockFace.DOWN);below.setType(Material.CAMPFIRE);block.setType(Material.PLAYER_HEAD);
         var itemMethod=plugin.getClass().getDeclaredMethod("item",String.class);itemMethod.setAccessible(true);var item=(ItemStack)itemMethod.invoke(plugin,"farmstead_feast:camp_oven");
@@ -847,6 +903,7 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         check(player.getBukkitEntity().getAdvancementProgress(Bukkit.getAdvancement(NamespacedKey.fromString("farmstead_feast:main/place_cooking_pot"))).isDone(),"Placed Camp Oven completes source cooking-pot milestone");
         var inventory=((InventoryHolder)oven).getInventory();
         check(inventory.getSize()==27,"Camp Oven keeps vanilla slot container");
+        performanceChecks(plugin,ovens,oven,player);
         check(inventory.getItem(0).getItemMeta().isHideTooltip(),"Unused Camp Oven slots suppress the entire tooltip");
         var display=world.getEntity((UUID)field(oven,"display"));
         var nativeItem=org.bukkit.craftbukkit.inventory.CraftItemStack.asNMSCopy(((org.bukkit.entity.ItemDisplay)display).getItemStack());
@@ -1060,6 +1117,8 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
             check(data.getStringOr("page_name","").equals("item.farmstead_feast."+name),"Feast page result becomes known instead of question mark "+id);
         }
     }
+    int kindForBenchmark(Block block,boolean snapshot){return ((Barrel)block.getState(snapshot)).getPersistentDataContainer().getKeys().size();}
+
     void cabinetChecks(net.minecraft.server.level.ServerPlayer player)throws ReflectiveOperationException{
         var plugin=Bukkit.getPluginManager().getPlugin("FarmsteadFeast");var cabinets=field(plugin,"cabinets");var type=cabinets.getClass();
         var get=plugin.getClass().getDeclaredMethod("item",String.class);get.setAccessible(true);
@@ -1087,6 +1146,26 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
             check(display!=null&&display.getItemStack().getData(io.papermc.paper.datacomponent.DataComponentTypes.ITEM_MODEL).asString().equals("farmstead_feast:"+name),"Cabinet renders original closed model "+name);
             check(display.getBrightness()!=null&&display.getBrightness().getSkyLight()>0,"Cabinet samples daylight outside its opaque carrier "+name);
             check(Math.abs(display.getTransformation().getScale().x-1.002f)<.00001,"Cabinet shell covers backing block without coplanar faces "+name);
+            if(name.equals("oak_cabinet")){
+                var contents=barrel.getInventory().getContents();var rich=new ItemStack(Material.PAPER,64);var meta=rich.getItemMeta();
+                meta.getPersistentDataContainer().set(new NamespacedKey(this,"performance_fixture"),org.bukkit.persistence.PersistentDataType.STRING,"Nested stored item data ".repeat(256));rich.setItemMeta(meta);
+                try{
+                    for(int slot=0;slot<27;slot++)barrel.getInventory().setItem(slot,rich.clone());
+                    var before=barrel.getInventory().getItem(13).serializeAsBytes();var tick=type.getDeclaredMethod("tick");tick.setAccessible(true);
+                    for(int i=0;i<10;i++)tick.invoke(cabinets);
+                    check(Arrays.equals(before,barrel.getInventory().getItem(13).serializeAsBytes()),"Repeated live cabinet rendering preserves stored item metadata and counts exactly");
+                    check(id.equals(((Barrel)block.getState()).getPersistentDataContainer().get(new NamespacedKey(plugin,"cabinet_display"),org.bukkit.persistence.PersistentDataType.STRING)),"Repeated live cabinet reads preserve the display identity");
+                    var timings=new JsonObject();
+                    for(boolean snapshot:new boolean[]{true,false}){
+                        for(int i=0;i<200;i++)kindForBenchmark(block,snapshot);
+                        var samples=new JsonArray();
+                        for(int round=0;round<5;round++){long start=System.nanoTime();for(int i=0;i<1000;i++)kindForBenchmark(block,snapshot);samples.add(System.nanoTime()-start);}
+                        timings.add(snapshot?"snapshot_ns_per_1000_reads":"live_ns_per_1000_reads",samples);
+                    }
+                    timings.addProperty("fixture","One full 27-slot cabinet with 64 named-data paper items per slot; read-only same-thread microbenchmark, not a server-wide speedup.");
+                    try{java.nio.file.Files.writeString(java.nio.file.Path.of("cabinet-performance-probe.json"),timings.toString(),StandardCharsets.UTF_8);}catch(IOException error){throw new UncheckedIOException(error);}
+                }finally{barrel.getInventory().setContents(contents);}
+            }
             barrel.open();render.invoke(cabinets,block);check(display.getItemStack().getData(io.papermc.paper.datacomponent.DataComponentTypes.ITEM_MODEL).asString().equals("farmstead_feast:"+name+"_open"),"Cabinet renders original open model "+name);barrel.close();
             var level=((org.bukkit.craftbukkit.CraftWorld)world).getHandle();var state=level.getBlockState(new net.minecraft.core.BlockPos(8,86,8));
             check(state.hasAnalogOutputSignal()&&net.minecraft.world.inventory.AbstractContainerMenu.getRedstoneSignalFromBlockEntity(level.getBlockEntity(new net.minecraft.core.BlockPos(8,86,8)))>0,"Native cabinet comparator reads contents "+name);
@@ -2223,4 +2302,5 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         getLogger().info("FF_PAPER_COMPLETE "+(failed?"failed":"passed")+" "+checks);Bukkit.shutdown();
     }
 }
+
 

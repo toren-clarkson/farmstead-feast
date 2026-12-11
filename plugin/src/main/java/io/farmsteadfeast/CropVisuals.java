@@ -102,7 +102,7 @@ final class CropVisuals implements Listener {
         channel.eventLoop().execute(()->{if(channel.pipeline().get(HANDLER)!=null)channel.pipeline().remove(HANDLER);channel.pipeline().addBefore("packet_handler",HANDLER,v);});
         for(Tracked t:tracked())if(t.world().equals(p.getWorld().getUID())&&p.isChunkSent(chunk(t.pos().getX()>>4,t.pos().getZ()>>4)))p.sendBlockChange(new Location(p.getWorld(),t.pos().getX(),t.pos().getY(),t.pos().getZ()),org.bukkit.craftbukkit.block.data.CraftBlockData.createData(masked(t.world(),t.pos()).getBlockState()));
     }
-    @EventHandler public void added(EntityAddToWorldEvent e){Bukkit.getScheduler().runTask(plugin,()->{if(e.getEntity().isValid())track(e.getEntity());});}
+    @EventHandler public void added(EntityAddToWorldEvent e){if(e.getEntity() instanceof ItemDisplay)Bukkit.getScheduler().runTask(plugin,()->{if(e.getEntity().isValid())track(e.getEntity());});}
     @EventHandler public void removed(EntityRemoveFromWorldEvent e){
         collisionStates.remove(e.getEntity().getUniqueId());
         var upper=upperPlants.remove(e.getEntity().getUniqueId());climbing.remove(e.getEntity().getUniqueId());underwater.remove(e.getEntity().getUniqueId());Tracked old=crops.remove(e.getEntity().getUniqueId());if(old==null&&upper==null)return;

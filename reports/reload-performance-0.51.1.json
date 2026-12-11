@@ -1,0 +1,92 @@
+{
+  "status": "passed",
+  "version": "0.51.1-dev",
+  "production_report": {
+    "paper": "26.3-273",
+    "deployed_farmstead_feast": "0.50.1-dev",
+    "log_file": "cgc-latest (3).log"
+  },
+  "baseline": {
+    "artifact_version": "0.51.0-dev",
+    "paper": 273,
+    "expected_failure": true,
+    "abort_at_full_advancement_reload": 4,
+    "observations": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 4,
+      "first_registration_nanoseconds": 2219845500
+    }
+  },
+  "source_derived_old_full_repeat_registration_refreshes": 1316,
+  "source_derived_count_is_not_a_measured_full_baseline": true,
+  "measured_candidate_observations": {
+    "140": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1155791900,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 996620300,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 9306981000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8751316500
+    },
+    "265": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1053006500,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 851192400,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 10160798000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8289781300
+    },
+    "273": {
+      "advancement_records": 5357,
+      "progress_file_bytes": 807993,
+      "transient_self_revoking_ids": 12,
+      "cookbook_lookup_entries": 501,
+      "known_recipes": 198,
+      "first_registration_advancement_reloads": 1,
+      "first_registration_nanoseconds": 1332370600,
+      "missing_progress": {},
+      "repeat_registration_advancement_reloads": 1,
+      "repeat_registration_nanoseconds": 934665200,
+      "datapack_reload_advancement_reloads": 2,
+      "datapack_reload_nanoseconds": 8924709000,
+      "bukkit_reload_advancement_reloads": 3,
+      "bukkit_reload_nanoseconds": 8066096600
+    }
+  },
+  "native_mutations": "synchronous main thread; public bulk APIs when available; one final full refresh including native remainder and serving work",
+  "rollback_verified": true,
+  "durable_progress_preserved": true,
+  "cookbook_flags_and_lookup_preserved": true,
+  "known_recipes_and_native_recipe_classes_preserved": true,
+  "gameplay_cadence_changed": false,
+  "plugin_sha256": "24534c10be070220e55e7ae3e3aa4caee2c1ab9acf2f712be5186a319b6a474d",
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564",
+  "cnk_data_pack_content_sha256": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739",
+  "production_speedup_percent": null,
+  "production_deployment": false,
+  "requires_cnk": "1.4.0",
+  "limits": [
+    "Isolated CNK/FSF pair, not an entire production-server pack/plugin combination.",
+    "Native online player with real codec progress and an in-memory connection; no connected rendered-client, broad multiplayer or long soak acceptance.",
+    "Twelve existing self-revoking technical markers retain their source behavior; source proof is in reload-transient-advancements.json."
+  ]
+}

@@ -7,6 +7,8 @@ class EggIconTests(unittest.TestCase):
         book=Book.__new__(Book);book.entry=lambda v:{'key':'item.'+v.replace(':','.'),'font':'cnk.book:icons'}
         group=book.group({'minecraft:blue_egg','minecraft:egg','minecraft:brown_egg'})
         self.assertEqual('item.minecraft.egg',group['key']);self.assertEqual(group['key'],group['representative']);self.assertEqual(3,len(group['alternatives']))
+        expanded=book.group({'minecraft:egg','minecraft:blue_egg','minecraft:brown_egg','minecraft:turtle_egg','minecraft:sniffer_egg'})
+        self.assertEqual('item.minecraft.egg',expanded['key']);self.assertEqual(5,len(expanded['alternatives']))
         self.assertEqual('item.minecraft.blue_egg',book.group({'minecraft:blue_egg'})['key']);self.assertNotIn('representative',book.group({'minecraft:blue_egg'}))
 
     def test_built_groups_keep_normal_representative(self):

@@ -2,7 +2,7 @@
   "name": "Farmstead Feast",
   "namespace": "farmstead_feast",
   "minecraft": "26.3",
-  "version": "0.50.0-dev",
+  "version": "0.51.3-dev",
   "required_datapacks": [
     "Crop & Kettle"
   ],

@@ -15,6 +15,8 @@ Farmstead Feast adapts recipes, gameplay, translations, textures and models from
 | Veggies Delight | mehdinoui | MIT; [license](licenses/VeggiesDelight/LICENSE.txt) |
 | Dumplings Delight | TYX_CnJiu / X_CnJiu, KL_Jiana | MIT; [license](licenses/Dumplings-Delight-1.20.1/LICENSE) |
 
+The CNK compatibility update uses [Crop & Kettle v1.4 for Minecraft 26.3](https://github.com/maybejake/crop-and-kettle/releases/tag/v1.4), pinned to `d8eb433fa1e3fffb796530e64d90e1ce1d522aeb`. Cookbook registration follows its [addon documentation](https://github.com/maybejake/crop-and-kettle/wiki/Addons) and supplied addon example. Archive checksums are in `config/cnk-source.json`.
+
 ## Additional acknowledgements
 
 Minecraft and its vanilla assets belong to Mojang/Microsoft. Paper and its contributors provide the server platform. Bundled CNK libraries retain their own notices in the separately obtained CNK source; this repository does not relicense them. NeoForge notices are retained in `licenses/NeoForge-LICENSE` for reused material.

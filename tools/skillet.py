@@ -459,7 +459,7 @@ def pan_book(addon, book, routes):
     addon.json(f'data/{NS}/advancement/cookbook/pan.json', {'parent': 'cnk:cookbook/root', 'criteria': {
         'requirement': {'trigger': 'minecraft:inventory_changed', 'conditions': {'items': [{'predicates': {'minecraft:custom_data': {'cnk': {'pan': True}}}}]}}},
         'rewards': {'function': f'{NS}:cookbook/grant/pan'}})
-    addon.function('cookbook/grant/pan', ['function cnk:cookbook/database/set/main {flag:"item.cnk.pan"}',
+    addon.function('cookbook/grant/pan', ['function farmstead_feast:cookbook/database/set {flag:"item.cnk.pan"}',
         f'execute unless score $set_success cnk.dummy matches 1 run advancement revoke @s only {NS}:cookbook/pan'])
     pages, pending = [], []
     for route in routes:

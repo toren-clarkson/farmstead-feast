@@ -1,0 +1,1 @@
+{"baseline":false,"station_recipes":240,"idle_ticks":3000,"recipe_visits":0,"elapsed_ns_per_1000_idle_ticks":[20819600,1977700,5659400],"unrelated_entity_events":100,"deferred_crop_tasks":0,"timing_limit":"Synthetic same-thread isolated fixture; no server-wide TPS claim.","elapsed_ns_per_1000_comparator_updates":[8107100,7138500,1277900,24402800,1056200]}

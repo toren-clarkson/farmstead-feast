@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "checks": 42,
+  "reload_observations": {
+    "advancement_records": 5357,
+    "progress_file_bytes": 807993,
+    "transient_self_revoking_ids": 12,
+    "cookbook_lookup_entries": 501,
+    "known_recipes": 198,
+    "first_registration_advancement_reloads": 1,
+    "first_registration_nanoseconds": 1053006500,
+    "missing_progress": {},
+    "repeat_registration_advancement_reloads": 1,
+    "repeat_registration_nanoseconds": 851192400,
+    "datapack_reload_advancement_reloads": 2,
+    "datapack_reload_nanoseconds": 10160798000,
+    "bukkit_reload_advancement_reloads": 3,
+    "bukkit_reload_nanoseconds": 8289781300
+  },
+  "validated_source_recipes": [],
+  "validated_features": [],
+  "exit_code": 0,
+  "test_harness_sha256": "4d8dce6a70080bab6dc22d6371886024559780f03d2c4a6113f30ce5a73b8276",
+  "plugin_sha256": "24534c10be070220e55e7ae3e3aa4caee2c1ab9acf2f712be5186a319b6a474d",
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564",
+  "limitations": [
+    "Native player probes capture real dialog/inventory/feedback packets; no rendered client. Real mouse/keyboard, shift-drag, multiplayer, reconnect and resource-pack rendering acceptance remain pending."
+  ],
+  "runtime_plugin_errors": [],
+  "cnk_data_pack_content_sha256": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739",
+  "cnk_release": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "paper_version": "[00:42:43 INFO]: This server is running Paper version 26.3-265-main@26549c0 (2026-11-28T20:44:19Z) (Implementing API version 26.3.build.265-stable)",
+  "paper_launcher_sha256": "2c64cbdd19625acd8a9d3a726801b47e01269dbcbf70b4d1c63367a3987004dc"
+}

@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = ROOT / "full repos"
-CNK = UPSTREAM / "crop-and-kettle"
+CNK = ROOT / json.loads((ROOT / "config/cnk-source.json").read_text(encoding="utf-8"))["source"]
 FD = UPSTREAM / "FarmersDelight"
 NS = "farmstead_feast"
 

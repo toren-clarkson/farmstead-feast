@@ -1,8 +1,7 @@
-"""Run the upstream recipe compiler with a minimal local pack adapter.
+"""Use verified official CNK release packs; retain the legacy offline compiler adapter.
 
-This leaves the supplied repository untouched and needs only Python 3.11.
-It does not replace beet for upstream development. It provides a private build
-of the exact supplied CNK data/assets for integration testing when PyPI is offline.
+Original source repositories remain unchanged. Release archives are selected and
+SHA256-verified through config/cnk-source.json before isolated test extraction.
 """
 
 from __future__ import annotations
@@ -151,6 +150,28 @@ def flatten_functions(root: Path):
 
 
 def compile_base(project: Path, upstream: Path, output: Path):
+    # Use the pinned official release rather than reimplementing upstream's compiler.
+    configuration = project / "config/cnk-source.json"
+    if configuration.exists():
+        import hashlib, zipfile
+        config = json.loads(configuration.read_text(encoding="utf-8"))
+        if upstream.resolve() == (project / config["source"]).resolve():
+            for kind, spec in config["packs"].items():
+                archive = project / spec["path"]
+                if hashlib.sha256(archive.read_bytes()).hexdigest() != spec["sha256"]:
+                    raise ValueError("Pinned CNK release hash mismatch: " + str(archive))
+                target = (output / (kind + "-pack")).resolve()
+                if (project / ".cache").resolve() not in target.parents:
+                    raise ValueError("Compiled base must stay inside .cache")
+                if target.exists(): shutil.rmtree(target)
+                target.mkdir(parents=True)
+                with zipfile.ZipFile(archive) as release:
+                    for name in release.namelist():
+                        if target not in (target / name).resolve().parents:
+                            raise ValueError("Unsafe release entry: " + name)
+                    release.extractall(target)
+            (output / "source.json").write_text(json.dumps(config, sort_keys=True), encoding="utf-8")
+            return output
     output = output.resolve()
     safe_root = (project / ".cache").resolve()
     if safe_root not in output.parents:

@@ -45,8 +45,12 @@ def crop_fortune(addon):
         f'execute as @p[tag=cnk.interact_crop,distance=..20] run return run function {NS}:crops/fortune/from_interaction',
         f'execute as @p[tag=cnk.hit_crop,distance=..20] run return run function {NS}:crops/fortune/from_main'])
     for hand in ['mainhand', 'offhand']:
+        addon.json(f'data/{NS}/loot_table/technical/get_slot/{hand}.json', {'pools':[{'rolls':1,'entries':[{'type':'minecraft:slots','slot_source':{'type':'minecraft:slot_range','slots':'weapon.'+hand,'source':'this'}}]}]})
         addon.function('crops/fortune/from_' + ('main' if hand == 'mainhand' else 'offhand'), [
-            f'function cnk:loot_table/to_data {{loot_table:"cnk:technical/get_slot/{hand}"}}',
+            'scoreboard players set $ff_crop_fortune cnk.dummy 0',
+            f'scoreboard players set $ff_crop_trials cnk.dummy {extra}',
+            f'execute unless items entity @s weapon.{hand} * run return 0',
+            f'function cnk:loot_table/to_data {{loot_table:"{NS}:technical/get_slot/{hand}"}}',
             f'function {NS}:crops/fortune/read'])
     select = [
         f'execute if items entity @s weapon.mainhand *[minecraft:custom_data~{{cnk:{{scythe:true}}}}] run return run function {NS}:crops/fortune/from_main',

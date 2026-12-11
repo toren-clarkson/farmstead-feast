@@ -9,7 +9,7 @@ from catalog import ROOT,read_json,write_json
 
 
 def main():
-    server=Path(os.environ.get('FARMSTEAD_FEAST_PAPER_HOME',ROOT.parent/'corrupted-overworld/.cache/test-server'))
+    server=Path(os.environ.get('FARMSTEAD_FEAST_PAPER_HOME',ROOT/'.cache/paper-140/server'))
     libraries=sorted((server/'libraries').rglob('*.jar'))+sorted((server/'versions').rglob('*.jar'))
     if not any('paper-api-26.3' in str(p) for p in libraries):raise RuntimeError('FARMSTEAD_FEAST_PAPER_HOME must contain a Paper 26.3 distribution')
     classes=ROOT/'.cache/plugin-classes'
@@ -35,6 +35,7 @@ def main():
         z.write(ROOT/'full repos/BarbequesDelight/LICENSE','licenses/BarbequesDelight-LICENSE')
     write_json(ROOT/'reports/plugin-build.json',{'status':'compiled','target':'Paper 26.3 / Java 25','version':version,
         'plugin_sha256':hashlib.sha256(destination.read_bytes()).hexdigest(),
+        'compiler_paper_api':next(p.name for p in libraries if p.name.startswith('paper-api-26.3')),
         'runtime_validation':'Not implied by compilation. See paper-runtime-tests.json for the isolated full-server checks and rendered-client limitations.'})
     print(destination.name)
 

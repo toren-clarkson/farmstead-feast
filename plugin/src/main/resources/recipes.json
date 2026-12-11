@@ -1,5 +1,5 @@
 {
-  "version": "0.50.0-dev",
+  "version": "0.51.3-dev",
   "items": {
     "cnk:apple_cider": {
       "stack": {
@@ -132,7 +132,7 @@
           "minecraft:item_model": "cnk:arancini",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -334,7 +334,7 @@
           "minecraft:item_model": "cnk:bento_box",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -698,7 +698,7 @@
           "minecraft:item_model": "cnk:burrito_box",
           "minecraft:food": {
             "nutrition": 15,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -1503,7 +1503,7 @@
           "minecraft:item_model": "cnk:chicken_sandwich",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -1652,7 +1652,7 @@
           "minecraft:item_model": "cnk:chili_cheese_dog",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -1998,7 +1998,7 @@
           "minecraft:item_model": "cnk:cinnamon_roll",
           "minecraft:food": {
             "nutrition": 8,
-            "saturation": 8
+            "saturation": 8.0
           },
           "minecraft:consumable": {},
           "minecraft:custom_data": {
@@ -2371,7 +2371,7 @@
           "minecraft:item_model": "cnk:combo_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -2840,7 +2840,7 @@
           "minecraft:item_model": "cnk:festive_meal",
           "minecraft:food": {
             "nutrition": 16,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -2940,7 +2940,7 @@
           "minecraft:item_model": "cnk:fish_and_chips",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -3330,7 +3330,7 @@
           "minecraft:item_model": "cnk:ginger",
           "minecraft:food": {
             "nutrition": 1,
-            "saturation": 1
+            "saturation": 1.0
           },
           "minecraft:consumable": {},
           "minecraft:custom_data": {
@@ -4291,7 +4291,7 @@
           "minecraft:item_model": "cnk:italian_dinner",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -5017,7 +5017,7 @@
           "minecraft:item_model": "cnk:nachos",
           "minecraft:food": {
             "nutrition": 17,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -5180,7 +5180,7 @@
           "minecraft:item_model": "cnk:pad_thai",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 15
+            "saturation": 15.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -5513,7 +5513,7 @@
           "minecraft:item_model": "cnk:poutine",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -5610,7 +5610,7 @@
           "minecraft:item_model": "cnk:pub_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -5875,7 +5875,7 @@
           "minecraft:item_model": "cnk:rainy_day_lunch",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -5975,7 +5975,7 @@
           "minecraft:item_model": "cnk:raisins",
           "minecraft:food": {
             "nutrition": 4,
-            "saturation": 5
+            "saturation": 5.0
           },
           "minecraft:consumable": {},
           "minecraft:custom_data": {
@@ -6518,7 +6518,7 @@
           "minecraft:item_model": "cnk:sloppy_joe",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 12
+            "saturation": 12.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -6654,6 +6654,73 @@
       },
       "model": "cnk:spaghetti"
     },
+    "cnk:specialty_cake": {
+      "stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:item_name": {
+            "translate": "item.cnk.specialty_cake",
+            "fallback": "Specialty Cake"
+          },
+          "minecraft:item_model": "cnk:specialty_cake",
+          "minecraft:custom_data": {
+            "cnk": {
+              "block": {
+                "type": "specialty_cake",
+                "waxed": false
+              }
+            },
+            "smithed": {
+              "ignore": {
+                "functionality": true,
+                "crafting": true
+              }
+            },
+            "$jade:stack": {
+              "id": "cnk:specialty_cake"
+            }
+          },
+          "minecraft:custom_model_data": {
+            "colors": [],
+            "floats": [
+              0
+            ],
+            "flags": [
+              false
+            ]
+          },
+          "minecraft:profile": {
+            "texture": "cnk:block/transparent_head"
+          },
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:profile"
+            ]
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:rarity": "common",
+          "!minecraft:equippable": {},
+          "minecraft:lore": [
+            {
+              "translate": "cnk.tooltip",
+              "font": "cnk:tooltip",
+              "color": "white",
+              "italic": false
+            }
+          ]
+        }
+      },
+      "selector": {
+        "cnk": {
+          "block": {
+            "type": "specialty_cake",
+            "waxed": false
+          }
+        }
+      },
+      "model": "cnk:specialty_cake"
+    },
     "cnk:spring_salad": {
       "stack": {
         "id": "minecraft:poisonous_potato",
@@ -6715,7 +6782,7 @@
           "minecraft:item_model": "cnk:steak_and_ale_pie",
           "minecraft:food": {
             "nutrition": 12,
-            "saturation": 18
+            "saturation": 18.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -6907,7 +6974,7 @@
           "minecraft:item_model": "cnk:stuffed_pumpkin",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 13
+            "saturation": 13.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -7158,7 +7225,7 @@
           "minecraft:item_model": "cnk:thankful_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -71252,7 +71319,7 @@
           "minecraft:item_model": "cnk:arancini",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -71420,7 +71487,7 @@
           "minecraft:item_model": "cnk:bento_box",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -71914,7 +71981,7 @@
           "minecraft:item_model": "cnk:burrito_box",
           "minecraft:food": {
             "nutrition": 15,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -72729,7 +72796,7 @@
           "minecraft:item_model": "cnk:chicken_sandwich",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -72913,7 +72980,7 @@
           "minecraft:item_model": "cnk:chili_cheese_dog",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -73236,7 +73303,7 @@
           "minecraft:item_model": "cnk:cinnamon_roll",
           "minecraft:food": {
             "nutrition": 8,
-            "saturation": 8
+            "saturation": 8.0
           },
           "minecraft:consumable": {},
           "minecraft:custom_data": {
@@ -73543,7 +73610,7 @@
           "minecraft:item_model": "cnk:combo_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -73828,7 +73895,7 @@
           "minecraft:item_model": "cnk:festive_meal",
           "minecraft:food": {
             "nutrition": 16,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -73951,7 +74018,7 @@
           "minecraft:item_model": "cnk:fish_and_chips",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -75236,7 +75303,7 @@
           "minecraft:item_model": "cnk:italian_dinner",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -76100,7 +76167,7 @@
           "minecraft:item_model": "cnk:nachos",
           "minecraft:food": {
             "nutrition": 17,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -76171,7 +76238,7 @@
           "minecraft:item_model": "cnk:pad_thai",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 15
+            "saturation": 15.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -76532,7 +76599,7 @@
           "minecraft:item_model": "cnk:poutine",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -76655,7 +76722,7 @@
           "minecraft:item_model": "cnk:pub_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -76917,7 +76984,7 @@
           "minecraft:item_model": "cnk:rainy_day_lunch",
           "minecraft:food": {
             "nutrition": 13,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4
@@ -76974,7 +77041,7 @@
           "minecraft:item_model": "cnk:raisins",
           "minecraft:food": {
             "nutrition": 4,
-            "saturation": 5
+            "saturation": 5.0
           },
           "minecraft:consumable": {},
           "minecraft:custom_data": {
@@ -77537,7 +77604,7 @@
           "minecraft:item_model": "cnk:sloppy_joe",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 12
+            "saturation": 12.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -77684,6 +77751,93 @@
       "distinct_slots": false
     },
     {
+      "source_recipe": "cnk:specialty_cake",
+      "canonical_output": "cnk:specialty_cake",
+      "ingredient_groups": [
+        [
+          "minecraft:glow_berries"
+        ],
+        [
+          "minecraft:blue_egg",
+          "minecraft:brown_egg",
+          "minecraft:egg",
+          "minecraft:sniffer_egg",
+          "minecraft:turtle_egg"
+        ],
+        [
+          "cnk:milk_bottle",
+          "minecraft:milk_bucket"
+        ],
+        [
+          "minecraft:sugar"
+        ],
+        [
+          "minecraft:wheat"
+        ]
+      ],
+      "quantity": 1,
+      "cooking_ticks": 100,
+      "experience": 0,
+      "serving_container": null,
+      "stack": {
+        "id": "minecraft:player_head",
+        "count": 1,
+        "components": {
+          "minecraft:item_name": {
+            "translate": "item.cnk.specialty_cake",
+            "fallback": "Specialty Cake"
+          },
+          "minecraft:item_model": "cnk:specialty_cake",
+          "minecraft:custom_data": {
+            "cnk": {
+              "block": {
+                "type": "specialty_cake",
+                "waxed": false
+              }
+            },
+            "smithed": {
+              "ignore": {
+                "functionality": true,
+                "crafting": true
+              }
+            },
+            "$jade:stack": {
+              "id": "cnk:specialty_cake"
+            }
+          },
+          "minecraft:custom_model_data": {
+            "colors": [],
+            "floats": [
+              0
+            ],
+            "flags": [
+              false
+            ]
+          },
+          "minecraft:profile": {
+            "texture": "cnk:block/transparent_head"
+          },
+          "minecraft:tooltip_display": {
+            "hidden_components": [
+              "minecraft:profile"
+            ]
+          },
+          "minecraft:max_stack_size": 1,
+          "minecraft:rarity": "common",
+          "!minecraft:equippable": {},
+          "minecraft:lore": [
+            {
+              "translate": "cnk.tooltip",
+              "font": "cnk:tooltip",
+              "color": "white",
+              "italic": false
+            }
+          ]
+        }
+      },
+      "distinct_slots": false
+    },
+    {
       "source_recipe": "cnk:steak_and_ale_pie",
       "canonical_output": "cnk:steak_and_ale_pie",
       "ingredient_groups": [
@@ -77716,7 +77870,7 @@
           "minecraft:item_model": "cnk:steak_and_ale_pie",
           "minecraft:food": {
             "nutrition": 12,
-            "saturation": 18
+            "saturation": 18.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -78155,7 +78309,7 @@
           "minecraft:item_model": "cnk:stuffed_pumpkin",
           "minecraft:food": {
             "nutrition": 10,
-            "saturation": 13
+            "saturation": 13.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.0
@@ -78525,7 +78679,7 @@
           "minecraft:item_model": "cnk:thankful_meal",
           "minecraft:food": {
             "nutrition": 14,
-            "saturation": 20
+            "saturation": 20.0
           },
           "minecraft:consumable": {
             "consume_seconds": 2.4

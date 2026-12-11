@@ -1,0 +1,51 @@
+{
+  "status": "reviewed",
+  "profile": "7t7Ig658mh.sparkprofile",
+  "profile_sha256": "c5f79c06f94ca27e1ead479d0bcd4ccbf06e49ed3a3f3b7aa51d0699c46c9f24",
+  "plugin_version": "0.51.3-dev",
+  "duration_ms": 193671,
+  "ticks": 3615,
+  "sampler": "Java execution sampling; percentages include server waiting, not direct CPU utilization.",
+  "recent_1m": {
+    "mean_mspt": 13.332458916666667,
+    "p95_mspt": 25.9256,
+    "max_mspt": 981.8903,
+    "tps": 19.5624132682068
+  },
+  "recent_5m": {
+    "mean_mspt": 17.50070204778157,
+    "p95_mspt": 36.4123,
+    "max_mspt": 2288.8132,
+    "tps": 19.191591650898413
+  },
+  "comparison_with_Gv3dTQOXz0": {
+    "oven_scheduled_updates": {
+      "before_percent": 1.535159221823715,
+      "after_percent": 1.1341475931437957
+    },
+    "farmstead_total": {
+      "before_percent": 6.893272470383654,
+      "after_percent": 6.29169660268911
+    }
+  },
+  "vanilla_perf": {
+    "archive": "2026-12-11_16_57_09-visual-world-26_3.zip",
+    "duration_ms": 9997,
+    "ticks": 201,
+    "tps": 20.106031809542863,
+    "waiting_percent": 65.35,
+    "tick_work_percent": 34.54
+  },
+  "findings": [
+    "Oven scheduled updates occupy a smaller normalized share after the comparator snapshot patch.",
+    "Farmstead total sampled share is lower, though captures are not workload-controlled.",
+    "Long tick spikes still occur outside the short vanilla perf window; a universal stutter fix is not established.",
+    "The red screenshot messages are unavailable-trigger rejections, not a profiling failure. Logs show repeated cookbook trigger commands; the precise rejected objective/cause is not established by the screenshot."
+  ],
+  "implementation_changes_made": false,
+  "limits": [
+    "Different durations and gameplay activity prevent a controlled total-speedup claim.",
+    "No functional bug can be ruled out solely from the sampling profile.",
+    "Existing immutable release artifacts and validation receipts were left unchanged."
+  ]
+}

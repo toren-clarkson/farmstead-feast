@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "completed_utc": "2026-12-11T05:03:50.149014+00:00",
+  "farmstead_feast": "0.51.0-dev",
+  "minecraft": "26.3",
+  "java": 25,
+  "cnk": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "compiler_paper_api": "26.3.build.140-beta",
+  "paper_checks": {
+    "140": 29630,
+    "265": 29630
+  },
+  "headless_checks": 2685,
+  "source_asset_layout_checks": 188,
+  "expected_fsf_cookbook_page_names": 362,
+  "fsf_seed_page": 4,
+  "independent_seed_slots": 19,
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564",
+  "resource_pack_content_sha256": "f646b098628dd300ef9a20c01045ee215d6de23ccde4584009b361c231b14148",
+  "cnk_data_pack_content_sha256": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739",
+  "plugin_sha256": "1686922f56da5da118d47b13713b8e752548cbfcc5d6c063f351b66628dbbbda",
+  "files_sha256": {
+    "CropAndKettle-LICENSE": "e9b6fd14296bc0962424ea6b41f46a78ae05c8d219d62377e7a04e0a3dedcd07",
+    "CropAndKettle-v1.4-Data-Pack.zip": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328",
+    "CropAndKettle-v1.4-Resource-Pack.zip": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0",
+    "Farmstead-Feast-0.51.0-dev-Data-Pack.zip": "b580cbc44f90f58992270cdbbe16b40a67361886089cd225dd074d2801f7d81b",
+    "Farmstead-Feast-0.51.0-dev-Paper-26.3.jar": "1686922f56da5da118d47b13713b8e752548cbfcc5d6c063f351b66628dbbbda",
+    "Farmstead-Feast-0.51.0-dev-Resource-Pack.zip": "479305c48bc7cd13828524e4e19db43ea05aedd14cf32190dac173732b2cd19e",
+    "INSTALL.md": "99125ce8772d79fad9b1148aaee81190986ac532fedf4c8aa410b2cc954eecae"
+  },
+  "production_deployment": false,
+  "public_publication": false,
+  "limitations": [
+    "No connected rendered-client, multiplayer or long-duration soak acceptance in this update. Bitmap-font previews check geometry but do not replace a real client.",
+    "Native companion hooks require revalidation on other Paper builds."
+  ],
+  "release_status": "held_pending_online_reload_regression",
+  "reload_issue": "Production report shows repeated recipe finalization and advancement reloads; compatibility tests alone do not cover this.",
+  "superseded_by": "0.51.1-dev"
+}

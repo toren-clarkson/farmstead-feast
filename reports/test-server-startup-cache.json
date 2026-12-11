@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "measurements": [
+    {
+      "rebuilt": true,
+      "seconds": 4.116282600007253
+    },
+    {
+      "rebuilt": false,
+      "seconds": 0.25876500000595115
+    }
+  ],
+  "scope": "Combined ZIP construction only; validation gates still run on each launch.",
+  "fixture_version": "0.51.1-dev",
+  "fixture_inputs": [
+    {
+      "path": ".cache\\cnk-1.4.0\\CropAndKettle-v1.4-Resource-Pack.zip",
+      "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+    },
+    {
+      "path": "dist\\Farmstead-Feast-0.51.1-dev-Resource-Pack.zip",
+      "sha256": "479305c48bc7cd13828524e4e19db43ea05aedd14cf32190dac173732b2cd19e"
+    }
+  ],
+  "final_0.51.2_installer_runs": [
+    {
+      "attempt": 1,
+      "elapsed_seconds": 4.887061400018865,
+      "output": "Installed 0.51.2-dev in local test server. Restart the server and reconnect Minecraft after updates."
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 2.4032275000063237,
+      "output": "Installed 0.51.2-dev in local test server. Restart the server and reconnect Minecraft after updates."
+    }
+  ]
+}

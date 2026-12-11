@@ -1,6 +1,6 @@
 # Implemented integrations
 
-Current checkpoint: **0.50.0-dev**, Minecraft Java/Paper 26.3. Applicable core systems and recipes are implemented with the explicit CNK/platform adaptations below; this is not exact client-mod parity.
+Current checkpoint: **0.51.3-dev**, Minecraft Java/Paper 26.3. Applicable core systems and recipes are implemented with the explicit CNK/platform adaptations below; this is not exact client-mod parity.
 
 | Integration | Current behavior |
 | --- | --- |
@@ -47,9 +47,9 @@ Current checkpoint: **0.50.0-dev**, Minecraft Java/Paper 26.3. Applicable core s
 | Shared bug fixes | Modern offhand NBT reads; clear depleted Pan displays before serialization; retain original icon translations for all CNK books; hide only stems owned by custom crops through the companion. |
 ## Validation
 
-- Paper companion: compiled; full Paper runtime: passed, 29017 checks. Compilation does not validate server/player interactions.
-- Headless Minecraft assertions: passed; 2683 checks. Payload match: True.
-- Source/asset/layout tests: passed; 186 checks. Data/asset payload match: True/True.
+- Paper companion: compiled; full Paper runtime: passed, 29637 checks. Compilation does not validate server/player interactions.
+- Headless Minecraft assertions: passed; 2685 checks. Payload match: True.
+- Source/asset/layout tests: passed; 190 checks. Data/asset payload match: True/True.
 - Headless assertions do not validate rendered clients or real player inventory interactions.
 
 ## Remaining work

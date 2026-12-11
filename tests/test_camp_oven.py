@@ -76,5 +76,5 @@ class CampOvenTests(unittest.TestCase):
                     if 11<=n<=17:seen[n]=x
                     x+=18 if 2<=n<=8 else 49 if n==9 else 17 if n==10 else 0
                 else:x+=advances.get(token,0)
-        self.assertEqual({n:162 for n in range(11,18)},seen)
+        self.assertEqual({n:192 for n in range(11,18)},seen)
 

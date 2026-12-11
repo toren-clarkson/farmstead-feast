@@ -1,0 +1,113 @@
+{
+  "status": "passed",
+  "release_status": "validated_private_build",
+  "completed_utc": "2026-12-11T15:59:57.547842+00:00",
+  "version": "0.51.2-dev",
+  "minecraft": "26.3",
+  "cnk": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "bundle": "dist/Farmstead-Feast-0.51.2-dev-CNK-1.4-26.3",
+  "artifacts": {
+    "Farmstead-Feast-0.51.2-dev-Data-Pack.zip": {
+      "sha256": "1379a44dac12528eec0eda68dc6c631a3daca44447dd9a4202600abaf3ade02e",
+      "bytes": 6680019
+    },
+    "Farmstead-Feast-0.51.2-dev-Resource-Pack.zip": {
+      "sha256": "4435e51ea35cf6a5d821710499eef36e32852af41fc089b34b2b8658a97b5d84",
+      "bytes": 2557413
+    },
+    "Farmstead-Feast-0.51.2-dev-Paper-26.3.jar": {
+      "sha256": "8fa1eb0850b96d6be87fd15b786f0ade57d50038ec506e4f618d6f7c459ed5a8",
+      "bytes": 425729
+    },
+    "CropAndKettle-v1.4-Data-Pack.zip": {
+      "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328",
+      "bytes": 1457111
+    },
+    "CropAndKettle-v1.4-Resource-Pack.zip": {
+      "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0",
+      "bytes": 10451108
+    }
+  },
+  "content_hashes": {
+    "data_pack": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
+    "resource_pack": "995099568ee3096bb5e5647e4da9194eb5e4414da19ba55018c7129008c8aeb1",
+    "plugin": "8fa1eb0850b96d6be87fd15b786f0ade57d50038ec506e4f618d6f7c459ed5a8",
+    "cnk_data_pack": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739"
+  },
+  "checks": {
+    "paper_140": 29632,
+    "paper_265": 29633,
+    "paper_273": 29636,
+    "reload-runtime-tests": 44,
+    "crop-runtime-tests": 2685,
+    "unit-tests": 190
+  },
+  "evidence": {
+    "paper-runtime-tests-0.51.2-140.json": "92a36a814e7e3d9c5179d2741cdc419c783d247638cb7b53c372e702757cd2f7",
+    "paper-runtime-tests-0.51.2-265.json": "7842a371b9c2a6cd9932a94b23e1c460dd8b366704e16d3a36248bd2ac68ba8a",
+    "paper-runtime-tests-0.51.2-273.json": "b48593a9c7098a9aeb6f79c060fd77633c0bd264fd4fc4c55682ff798b3536d3",
+    "reload-runtime-tests-0.51.2-273.json": "853b274323b2492dd5b7a0c74cbc204c61e7b9ebdd49956bf9c723bbbac8d59e",
+    "crop-runtime-tests.json": "bbffe7ba47345949a2a84d26661d5b30eb668952e19588985af75486dd2d1f5e",
+    "unit-tests.json": "12bc392222204b49492a5a6401eac3ea2b05054147c5b842179b143436c5ea5c",
+    "plugin-build.json": "2bf5629b58286ea57724b730b6b56217833395e41b10d0549c580257580d791a",
+    "cookbook-layout-0.51.2.json": "69fa41f2afa9105f6fc484506d89e809794d160fa70371f46e6d7a72acf1bba7",
+    "performance-0.51.2.json": "a8c32ce011df5850d67b484145a6387e44e769a6a7604b6c8ee603ccf662b11b",
+    "profile-2FNUicTmNU-summary.json": "1035edbe7fb1aad25d2b4c8ec68c4dc10e9dc3a525cf374451106e9e71f2dad4",
+    "test-server-startup-cache.json": "19078896cb1b38ec4170c5194a8464a52ad9ee8dff73bc0924d236143db0b2f6"
+  },
+  "source_sha256": {
+    "tools/seed_grid.py": "10c58d402ee883f74b424d53cc16a5a0818669da42630e533e14d70081a799d2",
+    "tools/book_layout.py": "d8fca64b291f93e89262398e7eb2b55fd700e1256a6e564c8ea8b296d18bbeab",
+    "tools/camp_oven.py": "4ce2b73098a4dd01bf64d77f4c3f04815257a7a13f9102ea345dbde1bdbf43e8",
+    "tools/install_test_server.py": "18e5db050cba9c8fcf46582d26ec234158baa2c4ab3d2b9909ff2d8d641f3edf",
+    "tools/verify_plugin.py": "6ac08fe484132d7b35788ecb28e05eab0549a92a596ad11af29dc0d7618ea06f",
+    "plugin/src/main/java/io/farmsteadfeast/Cabinets.java": "017187298bc0a4063895b4ddc6edd9b6bbd6d512a225b8094f64c7b98c53678b",
+    "plugin/src/main/java/io/farmsteadfeast/BoardContainer.java": "5ed22ef4b0910e33f583887b1e8b45883c1893386a341f9df766a2b29a2f1073",
+    "tests/test_seed_grid.py": "e313e28cfd41a1f03408788324157aa66d8e12221778af518e1e185e1c789558",
+    "tests/test_combined_resources.py": "1c39f9f31c0a1c321af39d9df6655e553ab573f47bd37d64c734963f7e40e0c8",
+    "tests/paper/RecipeChecks.java": "31d2a9870e8e68f55dd67cc98ed1f2a137f1a7b8874d2ac977e05bdc2f350283",
+    "tests/paper/ReloadChecks.java": "1240b07a4ec84203d167710528153a794dbe094061eb94e8444f19e97c053787"
+  },
+  "local_install": {
+    "status": "installed_for_next_launch",
+    "server_restarted": false,
+    "combined_resource_sha256": "db971fe30244dff557d55143d08f5eea8b445712e67c7996343975a77eb27bfc",
+    "port": 25591,
+    "installer_timing_receipt": "test-server-startup-cache.json"
+  },
+  "preserved_previous_release_hashes": {
+    "Farmstead-Feast-0.51.1-dev-Data-Pack.zip": "b580cbc44f90f58992270cdbbe16b40a67361886089cd225dd074d2801f7d81b",
+    "Farmstead-Feast-0.51.1-dev-Paper-26.3.jar": "24534c10be070220e55e7ae3e3aa4caee2c1ab9acf2f712be5186a319b6a474d",
+    "Farmstead-Feast-0.51.1-dev-Resource-Pack.zip": "479305c48bc7cd13828524e4e19db43ea05aedd14cf32190dac173732b2cd19e"
+  },
+  "changes": [
+    "Keep all custom diagram rows inside the 203px available dialog text width; preserve intended centering and page margins.",
+    "Replace repeated cabinet snapshots and copied/streamed board passenger lookups, with unchanged scheduling and gameplay.",
+    "Build and cache the local combined resource ZIP from the validated input archives, publishing it atomically."
+  ],
+  "validation_notes": [
+    "Real-client seed, seven-input grid and Camp Oven rendering is documented in the layout receipt.",
+    "Corrected the reload fixture to include the native packet_handler and assert both fresh-classloader packet listeners; 44 checks pass.",
+    "All three full gameplay logs were rescanned with the strengthened packet-handler error guard."
+  ],
+  "limits": [
+    "No production deployment, public publication, multiplayer soak or post-fix production profile.",
+    "Benchmark timings cover controlled reads and installer work, not a measured server-wide TPS improvement.",
+    "Existing ShutdownTrace diagnostic JFR warnings and dense-test watchdog notices are retained in private logs; event/task/enable acceptance errors are empty."
+  ]
+}

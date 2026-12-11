@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 $testPython = Join-Path $PSScriptRoot '.venv/Scripts/python.exe'
-$testServerJar = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../corrupted-overworld/.cache/paper.jar')).Path
+$testServerJar = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '.cache/paper-265/paper-26.3-265.jar')).Path
 & $testPython tools/install_test_server.py --require-stopped
 if ($LASTEXITCODE -ne 0) { throw 'Could not install the test artifacts.' }
 $httpHelper = Start-Process -FilePath $testPython -ArgumentList @('-m','http.server','25594','--bind','127.0.0.1','--directory','.cache/client-assets') -WorkingDirectory $PSScriptRoot -WindowStyle Hidden -PassThru

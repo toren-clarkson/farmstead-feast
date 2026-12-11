@@ -18,7 +18,7 @@ def cider_book_icon(addon,book):
         'criteria':{'requirement':{'trigger':'minecraft:inventory_changed','conditions':{'items':[{'items':'minecraft:poisonous_potato',
             'components':{'minecraft:item_model':'cnk:apple_cider'},'predicates':{'minecraft:custom_data':{'cnk':{'ingredient':{'type':'apple_cider'}}}}}]}}},
         'rewards':{'function':f'{NS}:cookbook/grant/shared_apple_cider'}})
-    addon.function('cookbook/grant/shared_apple_cider',['function cnk:cookbook/database/set/main {flag:"item.cnk.apple_cider"}',
+    addon.function('cookbook/grant/shared_apple_cider',['function farmstead_feast:cookbook/database/set {flag:"item.cnk.apple_cider"}',
         f'execute unless score $set_success cnk.dummy matches 1 run advancement revoke @s only {NS}:cookbook/shared_apple_cider/item'])
     addon.changes.append({'path':f'assets/{NS}/textures/book/apple_cider.png','kind':'canonical_item_book_icon',
         'source':'Original CNK apple_cider.png and existing item.cnk.apple_cider translation',

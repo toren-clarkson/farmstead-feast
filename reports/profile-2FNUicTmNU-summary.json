@@ -1,0 +1,34 @@
+{
+  "profile": "2FNUicTmNU.sparkprofile",
+  "profile_sha256": "324496889a81b96d996bd3fa525063b93862b3b224c696efea75eab39e416f8f",
+  "plugin_version": "0.51.1-dev",
+  "duration_ms": 300459,
+  "ticks": 5922,
+  "sampler": "Java execution sampling at 10000 microseconds; weights include waiting and are not direct CPU measurements",
+  "mean_mspt_last_5m": 13.220547075973247,
+  "p95_mspt_last_5m": 33.9024,
+  "tps_last_5m": 19.711199306820983,
+  "server_thread_root_weight": 302800,
+  "farmstead_outermost_weight": 21290,
+  "farmstead_fraction_of_sampled_server_thread": 0.0703104359313078,
+  "confirmed_paths": [
+    {
+      "entry": "Cabinets.tick",
+      "weight": 6320,
+      "full_block_state_snapshot_weight": 6150,
+      "change": "Read live block state at the same two sites, with the existing five-tick cadence."
+    },
+    {
+      "entry": "CuttingBoards scheduled callback",
+      "weight": 2640,
+      "stored_passenger_lookup_weight": 2080,
+      "change": "Iterate the same native passengers directly, preserving the first tagged item display and every-tick synchronization."
+    }
+  ],
+  "limits": [
+    "No before/after production profile has been captured.",
+    "Native microbenchmark is reported separately; it does not establish a server-wide TPS speedup.",
+    "No gameplay timing, crop random ticks, inventories or persistent data are removed or cached."
+  ],
+  "api_reference": "https://javadocs.papermc.io/paper/26.3/org/bukkit/block/Block.html#getState(boolean)"
+}

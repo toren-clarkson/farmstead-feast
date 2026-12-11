@@ -129,7 +129,7 @@ final class CampOvens implements Listener {
     private void tick(Oven o){
         if(fermenting&&o.saved!=null){for(int i=0;i<6;i++)if(!Objects.equals(o.inventory.getItem(INPUT[i]),o.saved.items()[i])){o.progress=0;break;}if(!Objects.equals(o.inventory.getItem(CONTAINER),o.saved.items()[7]))o.progress=0;}
         Recipe chosen=null;
-        if(fermenting||heated(o.block))for(Recipe r:recipes)if(matches(o,r)&&(!fermenting?capacity(o,r):containerMatches(o,r))){chosen=r;break;}
+        if(hasInput(o)&&(fermenting||heated(o.block)))for(Recipe r:recipes)if(matches(o,r)&&(!fermenting?capacity(o,r):containerMatches(o,r))){chosen=r;break;}
         if(chosen==null)o.progress=fermenting?0:Math.max(0,o.progress-2);
         else if((!fermenting||(capacity(o,chosen)&&secondaryFits(o,chosen)))&&++o.progress>=chosen.ticks()){
             o.progress=0;Recipe r=chosen;
@@ -158,6 +158,7 @@ final class CampOvens implements Listener {
         if(frame!=o.frame){o.frame=frame;for(var viewer:List.copyOf(o.inventory.getViewers()))render(o,(Player)viewer);}
         if(clock%10==0)entities(o);
     }
+    private boolean hasInput(Oven o){for(int slot:INPUT)if(!empty(o.inventory.getItem(slot)))return true;return false;}
     private boolean ready(Oven o){return !empty(o.meal)||!empty(o.inventory.getItem(OUTPUT))||!empty(o.inventory.getItem(SECONDARY));}
     private ItemStack consumePail(ItemStack s){
         var n=CraftItemStack.asNMSCopy(s);var data=n.get(DataComponents.CUSTOM_DATA).copyTag();var cnk=data.getCompoundOrEmpty("cnk");var pail=cnk.getCompoundOrEmpty("pail");int remaining=pail.getIntOr("quantity",0)-1;
@@ -256,7 +257,7 @@ final class CampOvens implements Listener {
         }
     }
     private void signal(Oven o){
-        if(o.removed||!(o.block.getState() instanceof Skull)){plugin.comparatorSources().remove(o.block);return;}
+        if(o.removed||!(o.block.getState(false) instanceof Skull)){plugin.comparatorSources().remove(o.block);return;}
         ItemStack[] stacks=new ItemStack[9];for(int i=0;i<6;i++)stacks[i]=o.inventory.getItem(INPUT[i]);stacks[6]=fermenting?o.inventory.getItem(SECONDARY):o.meal;stacks[7]=o.inventory.getItem(CONTAINER);stacks[8]=o.inventory.getItem(OUTPUT);plugin.comparatorSources().put(o.block,ComparatorSources.fullness(stacks));
     }
     private void save(Oven o){

@@ -1,0 +1,1 @@
+{"snapshot_ns_per_1000_reads":[385376200,332820700,643888400,229366100,242442300],"live_ns_per_1000_reads":[998700,1082000,13081200,826000,754200],"fixture":"One full 27-slot cabinet with 64 named-data paper items per slot; read-only same-thread microbenchmark, not a server-wide speedup."}

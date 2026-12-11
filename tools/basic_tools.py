@@ -50,7 +50,7 @@ def basic_tools(addon, book):
                 'items':base['result']['id'],'components':{'minecraft:item_model':component['minecraft:item_model']},
                 'predicates':{'minecraft:custom_data':{'cnk':{'knife':True}}}}]}}},
             'rewards':{'function':f'{NS}:cookbook/grant/{target}'}})
-        addon.function(f'cookbook/grant/{target}', [f'function cnk:cookbook/database/set/main {{flag:"item.cnk.{target}"}}',
+        addon.function(f'cookbook/grant/{target}', [f'function farmstead_feast:cookbook/database/set {{flag:"item.cnk.{target}"}}',
             f'execute unless score $set_success cnk.dummy matches 1 run advancement revoke @s only {NS}:cookbook/{target}/item'])
         addon.changes.append({'path':f'assets/{NS}/textures/book/{target}.png','kind':'canonical_item_book_icon',
             'source':'Original CNK knife texture, name, recipe-page template and generated crafting-table illustration',

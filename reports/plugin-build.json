@@ -1,7 +1,8 @@
 {
   "status": "compiled",
   "target": "Paper 26.3 / Java 25",
-  "version": "0.50.0-dev",
-  "plugin_sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+  "version": "0.51.3-dev",
+  "plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
+  "compiler_paper_api": "paper-api-26.3.build.140-beta.jar",
   "runtime_validation": "Not implied by compilation. See paper-runtime-tests.json for the isolated full-server checks and rendered-client limitations."
 }

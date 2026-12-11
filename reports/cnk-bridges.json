@@ -1,12 +1,7 @@
 [
   {
-    "path": "data/cnk/function/cookbook/database/get/main.mcfunction",
-    "base_sha256": "03e376641c73a776a4e5afb1e83c6268f220e0f3ef41abd8dc2b2ec3991b5215",
-    "addition": ""
-  },
-  {
     "path": "data/cnk/function/cookbook/database/get/macro.mcfunction",
-    "base_sha256": "9a5115eb66563b2a46ffe29f1f858cb7d4b7eab1cdacac733d6b1aa6d1986c81",
+    "base_sha256": "a48cfb07d735610f04656863c1698c562fc795241e683ae19fe10ef89090fe53",
     "addition": ""
   },
   {
@@ -141,7 +136,7 @@
   },
   {
     "path": "data/cnk/function/cookbook/open.mcfunction",
-    "base_sha256": "6cef5a9516a96810083714c0aaebba95f24dbb98dcdbe5c5f815e6476db2f6c6",
+    "base_sha256": "41498ad876c05dffd16e8a57da65d6d4769212e6b39092725f70296ea00aaa44",
     "addition": ""
   },
   {
@@ -464,11 +459,6 @@
     "addition": "function farmstead_feast:crops/fennel_hooks/tick"
   },
   {
-    "path": "data/cnk/function/cookbook/pages/crop_seeds/register.mcfunction",
-    "base_sha256": "33208649da0a3c04b999aaf1e097783359d6edd437f6978b44841a127f4d7327",
-    "addition": "function farmstead_feast:cookbook/pages/seed_grid/register"
-  },
-  {
     "path": "data/minecraft/loot_table/chests/bastion_hoglin_stable.json",
     "base_sha256": "4296433659481f19ac182678159fe69791580e2fce2bb2302dfc3d7908daeba0",
     "replacement": "Preserve every native pool/modifier; append the full FD extra table with source weights, rolls, empty entries, quantities, damage and enchantments."
@@ -520,12 +510,12 @@
   },
   {
     "path": "data/cnk/function/cookbook/reset.mcfunction",
-    "base_sha256": "6fde503be56fad10ca53bc45ebd9536e2e671bd3cb7600a8afbcef8d13f26b45",
+    "base_sha256": "602dc295677a0fcfafd5b988e294cd2b5f796f6685c6a38364465049b3e82b8f",
     "addition": "advancement revoke @s from farmstead_feast:discovery/root\nadvancement revoke @s from farmstead_feast:discovery/toasts"
   },
   {
     "path": "data/cnk/function/cookbook/unlock.mcfunction",
-    "base_sha256": "38347d907a8d750e51a0f89be322525d5452cdae3c54dc740ec2e9d1c8ab0dc4",
+    "base_sha256": "e8fcbd253e4ac12ab68ec56cf5f98bf110081617709b4d4be968350b3a96f0f2",
     "replacement": "Unlock extension book flags alongside the original book without moving public advancements into CNK."
   },
   {

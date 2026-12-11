@@ -6685,7 +6685,7 @@
     "structure_loot_tables": 17,
     "visible_advancements": 22,
     "camp_oven_fd_recipes": 123,
-    "camp_oven_cnk_recipes": 116
+    "camp_oven_cnk_recipes": 117
   },
   "limitations": [
     "Several food definitions still depend on future survival acquisition or special consumer/feast systems; definitions alone do not mark those features complete.",
@@ -50751,6 +50751,19 @@
             },
             "minecraft:lore": [
               {
+                "translate": "potion.withDuration",
+                "with": [
+                  {
+                    "translate": "effect.minecraft.regeneration"
+                  },
+                  {
+                    "text": "0:03"
+                  }
+                ],
+                "color": "blue",
+                "italic": false
+              },
+              {
                 "translate": "farmstead_feast.tooltip",
                 "font": "cnk:tooltip",
                 "color": "white",
@@ -51487,6 +51500,40 @@
             },
             "minecraft:lore": [
               {
+                "translate": "farmstead_feast.barbeques.tooltip.chance",
+                "with": [
+                  {
+                    "translate": "potion.withDuration",
+                    "with": [
+                      {
+                        "translate": "effect.minecraft.poison"
+                      },
+                      {
+                        "text": "0:03"
+                      }
+                    ]
+                  },
+                  {
+                    "text": "1"
+                  }
+                ],
+                "color": "red",
+                "italic": false
+              },
+              {
+                "translate": "potion.withDuration",
+                "with": [
+                  {
+                    "translate": "effect.minecraft.water_breathing"
+                  },
+                  {
+                    "text": "0:03"
+                  }
+                ],
+                "color": "blue",
+                "italic": false
+              },
+              {
                 "translate": "farmstead_feast.tooltip",
                 "font": "cnk:tooltip",
                 "color": "white",
@@ -51570,6 +51617,19 @@
               ]
             },
             "minecraft:lore": [
+              {
+                "translate": "potion.withDuration",
+                "with": [
+                  {
+                    "translate": "effect.minecraft.jump_boost"
+                  },
+                  {
+                    "text": "0:15"
+                  }
+                ],
+                "color": "blue",
+                "italic": false
+              },
               {
                 "translate": "farmstead_feast.tooltip",
                 "font": "cnk:tooltip",
@@ -52057,7 +52117,7 @@
             "minecraft:item_model": "cnk:arancini",
             "minecraft:food": {
               "nutrition": 14,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -52225,7 +52285,7 @@
             "minecraft:item_model": "cnk:bento_box",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -52719,7 +52779,7 @@
             "minecraft:item_model": "cnk:burrito_box",
             "minecraft:food": {
               "nutrition": 15,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -53534,7 +53594,7 @@
             "minecraft:item_model": "cnk:chicken_sandwich",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -53718,7 +53778,7 @@
             "minecraft:item_model": "cnk:chili_cheese_dog",
             "minecraft:food": {
               "nutrition": 14,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -54041,7 +54101,7 @@
             "minecraft:item_model": "cnk:cinnamon_roll",
             "minecraft:food": {
               "nutrition": 8,
-              "saturation": 8
+              "saturation": 8.0
             },
             "minecraft:consumable": {},
             "minecraft:custom_data": {
@@ -54348,7 +54408,7 @@
             "minecraft:item_model": "cnk:combo_meal",
             "minecraft:food": {
               "nutrition": 14,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -54633,7 +54693,7 @@
             "minecraft:item_model": "cnk:festive_meal",
             "minecraft:food": {
               "nutrition": 16,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -54756,7 +54816,7 @@
             "minecraft:item_model": "cnk:fish_and_chips",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -56041,7 +56101,7 @@
             "minecraft:item_model": "cnk:italian_dinner",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -56905,7 +56965,7 @@
             "minecraft:item_model": "cnk:nachos",
             "minecraft:food": {
               "nutrition": 17,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -56976,7 +57036,7 @@
             "minecraft:item_model": "cnk:pad_thai",
             "minecraft:food": {
               "nutrition": 10,
-              "saturation": 15
+              "saturation": 15.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.0
@@ -57337,7 +57397,7 @@
             "minecraft:item_model": "cnk:poutine",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -57460,7 +57520,7 @@
             "minecraft:item_model": "cnk:pub_meal",
             "minecraft:food": {
               "nutrition": 14,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -57722,7 +57782,7 @@
             "minecraft:item_model": "cnk:rainy_day_lunch",
             "minecraft:food": {
               "nutrition": 13,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -57779,7 +57839,7 @@
             "minecraft:item_model": "cnk:raisins",
             "minecraft:food": {
               "nutrition": 4,
-              "saturation": 5
+              "saturation": 5.0
             },
             "minecraft:consumable": {},
             "minecraft:custom_data": {
@@ -58342,7 +58402,7 @@
             "minecraft:item_model": "cnk:sloppy_joe",
             "minecraft:food": {
               "nutrition": 10,
-              "saturation": 12
+              "saturation": 12.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.0
@@ -58489,6 +58549,93 @@
         "distinct_slots": false
       },
       {
+        "source_recipe": "cnk:specialty_cake",
+        "canonical_output": "cnk:specialty_cake",
+        "ingredient_groups": [
+          [
+            "minecraft:glow_berries"
+          ],
+          [
+            "minecraft:blue_egg",
+            "minecraft:brown_egg",
+            "minecraft:egg",
+            "minecraft:sniffer_egg",
+            "minecraft:turtle_egg"
+          ],
+          [
+            "cnk:milk_bottle",
+            "minecraft:milk_bucket"
+          ],
+          [
+            "minecraft:sugar"
+          ],
+          [
+            "minecraft:wheat"
+          ]
+        ],
+        "quantity": 1,
+        "cooking_ticks": 100,
+        "experience": 0,
+        "serving_container": null,
+        "stack": {
+          "id": "minecraft:player_head",
+          "count": 1,
+          "components": {
+            "minecraft:item_name": {
+              "translate": "item.cnk.specialty_cake",
+              "fallback": "Specialty Cake"
+            },
+            "minecraft:item_model": "cnk:specialty_cake",
+            "minecraft:custom_data": {
+              "cnk": {
+                "block": {
+                  "type": "specialty_cake",
+                  "waxed": false
+                }
+              },
+              "smithed": {
+                "ignore": {
+                  "functionality": true,
+                  "crafting": true
+                }
+              },
+              "$jade:stack": {
+                "id": "cnk:specialty_cake"
+              }
+            },
+            "minecraft:custom_model_data": {
+              "colors": [],
+              "floats": [
+                0
+              ],
+              "flags": [
+                false
+              ]
+            },
+            "minecraft:profile": {
+              "texture": "cnk:block/transparent_head"
+            },
+            "minecraft:tooltip_display": {
+              "hidden_components": [
+                "minecraft:profile"
+              ]
+            },
+            "minecraft:max_stack_size": 1,
+            "minecraft:rarity": "common",
+            "!minecraft:equippable": {},
+            "minecraft:lore": [
+              {
+                "translate": "cnk.tooltip",
+                "font": "cnk:tooltip",
+                "color": "white",
+                "italic": false
+              }
+            ]
+          }
+        },
+        "distinct_slots": false
+      },
+      {
         "source_recipe": "cnk:steak_and_ale_pie",
         "canonical_output": "cnk:steak_and_ale_pie",
         "ingredient_groups": [
@@ -58521,7 +58668,7 @@
             "minecraft:item_model": "cnk:steak_and_ale_pie",
             "minecraft:food": {
               "nutrition": 12,
-              "saturation": 18
+              "saturation": 18.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.0
@@ -58960,7 +59107,7 @@
             "minecraft:item_model": "cnk:stuffed_pumpkin",
             "minecraft:food": {
               "nutrition": 10,
-              "saturation": 13
+              "saturation": 13.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.0
@@ -59330,7 +59477,7 @@
             "minecraft:item_model": "cnk:thankful_meal",
             "minecraft:food": {
               "nutrition": 14,
-              "saturation": 20
+              "saturation": 20.0
             },
             "minecraft:consumable": {
               "consume_seconds": 2.4
@@ -66742,10 +66889,10 @@
       "chorus_fruit_popsicle": "desserts",
       "chorus_fruit_pie_slice": "desserts",
       "chorus_fruit_pie": "desserts",
-      "dragon_meat_stew_block": "feasts",
-      "grilled_shulker_block": "feasts",
       "dragon_leg_with_sauce_block": "feasts",
-      "steamed_dragon_egg_block": "feasts"
+      "steamed_dragon_egg_block": "feasts",
+      "dragon_meat_stew_block": "feasts",
+      "grilled_shulker_block": "feasts"
     },
     "items": [
       {
@@ -84585,7 +84732,7 @@
       "drinks/creeping_wine/give": "cnk:food/creeping_wine",
       "drinks/diving_wine/give": "cnk:food/diving_wine",
       "drinks/fine_wine/give": "cnk:food/fine_wine",
-      "drinks/ginger_beer/give": "cnk:food/ginger_beer",
+      "drinks/ginger_beer/main": "cnk:food/ginger_beer",
       "drinks/gleaming_wine/give": "cnk:food/gleaming_wine",
       "drinks/glow_berry_wine/give": "cnk:food/glow_berry_wine",
       "drinks/grape_wine/give": "cnk:food/grape_wine",
@@ -84599,7 +84746,7 @@
     "lore": "elapsed_age_after_spirit_backdating"
   },
   "seed_grid": {
-    "page": 3,
+    "page": 4,
     "seeds": [
       "farmstead_feast:onion",
       "farmstead_feast:cabbage_seeds",
@@ -85525,7 +85672,7 @@
     }
   ],
   "culinary_challenge": {
-    "criteria": 759,
+    "criteria": 763,
     "extension_results": [
       "cnk:apple_cider",
       "cnk:apple_pie",
@@ -85659,6 +85806,7 @@
       "cnk:sloppy_joe",
       "cnk:snickerdoodle",
       "cnk:spaghetti",
+      "cnk:specialty_cake",
       "cnk:spring_salad",
       "cnk:steak_and_ale_pie",
       "cnk:stew",
@@ -86224,6 +86372,7 @@
       "cnk:candy_bowl": "native/cnk/candy_bowl",
       "cnk:chef_apron": "native/cnk/chef_apron",
       "cnk:chef_hat": "native/cnk/chef_hat",
+      "cnk:confetti_cannon": "native/cnk/confetti_cannon",
       "cnk:cookbook": "native/cnk/cookbook",
       "cnk:cooking_pot": "native/cnk/cooking_pot",
       "cnk:copper_knife": "native/cnk/copper_knife",
@@ -86261,7 +86410,24 @@
       "cnk:mixing_bowl": "native/cnk/mixing_bowl",
       "cnk:pail": "native/cnk/pail",
       "cnk:pail_helmet": "native/cnk/pail_helmet",
+      "cnk:party_hat": "native/cnk/party_hat",
       "cnk:picnic_basket": "native/cnk/picnic_basket",
+      "cnk:piping_bag/black": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/blue": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/brown": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/cyan": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/gray": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/green": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/light_blue": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/light_gray": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/lime": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/magenta": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/orange": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/pink": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/purple": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/red": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/white": "native/cnk/piping_bag/black",
+      "cnk:piping_bag/yellow": "native/cnk/piping_bag/black",
       "cnk:plate": "native/cnk/plate",
       "cnk:ritual_dagger": "native/cnk/ritual_dagger",
       "cnk:scarecrow": "native/cnk/scarecrow",

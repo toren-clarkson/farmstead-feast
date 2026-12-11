@@ -1,0 +1,36 @@
+{
+  "profile": "Gv3dTQOXz0.sparkprofile",
+  "baseline": "oven-performance-baseline-0.51.2.json",
+  "patched": "oven-performance-0.51.3-265.json",
+  "baseline_native_acceptance": "oven-performance-baseline-0.51.2-runtime.json",
+  "change": "CampOvens.signal: getState(false) instead of getState() for the read-only Skull type check.",
+  "shared_users": [
+    "Camp Oven",
+    "Fermenting Jar"
+  ],
+  "schedule_and_persistence": "Unchanged; comparator validation still runs at every existing call site, and save() retains its write path.",
+  "measured_265": {
+    "before_ms_per_1000_comparator_updates": 7.9434,
+    "after_ms_per_1000_comparator_updates": 0.8675,
+    "path_speedup_ratio": 9.156657060518732,
+    "before_samples_ns": [
+      18892100,
+      8159400,
+      6426900,
+      7943400,
+      5473100
+    ],
+    "after_samples_ns": [
+      5670100,
+      3185700,
+      867500,
+      761600,
+      725800
+    ]
+  },
+  "limits": [
+    "Controlled same-thread idle-station microbenchmark with saved head state; not complete oven tick time.",
+    "No post-patch production capture or measured whole-server TPS gain.",
+    "Datapack and resource pack are byte-for-byte unchanged; prior headless/client evidence remains applicable."
+  ]
+}

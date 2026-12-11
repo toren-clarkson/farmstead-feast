@@ -1,7 +1,7 @@
 {
   "name": "Farmstead Feast",
   "namespace": "farmstead_feast",
-  "version": "0.50.0-dev",
+  "version": "0.51.3-dev",
   "status": "applicable_core_implemented_with_adaptations",
   "complete_applicable_core": true,
   "complete_farmer_delight_port": false,
@@ -48,7 +48,7 @@
     "structure_loot_tables": 17,
     "visible_advancements": 22,
     "camp_oven_fd_recipes": 123,
-    "camp_oven_cnk_recipes": 116
+    "camp_oven_cnk_recipes": 117
   },
   "recipe_coverage": {
     "implemented_recipe": 304,
@@ -129,21 +129,21 @@
   ],
   "automated_validation": {
     "headless_runtime": "passed",
-    "runtime_checks": 2683,
+    "runtime_checks": 2685,
     "manifest_component_codec": "passed",
-    "headless_manifest_stacks": 1097,
+    "headless_manifest_stacks": 1099,
     "paper_companion_build": "compiled",
     "paper_runtime": "passed",
-    "paper_runtime_checks": 29017,
+    "paper_runtime_checks": 29637,
     "runtime_matches_current_data": true,
     "source_asset_layout_tests": "passed",
-    "unit_checks": 186,
+    "unit_checks": 190,
     "unit_matches_current_data": true,
     "unit_matches_current_assets": true
   },
   "content_sha256": {
-    "data": "87e9ceb2928d62aa0887979f63b129cd8bddd8fde9a06af0dd9b197de6e5d5d6",
-    "resource": "69a5cb94bb0ca665e54dcb4c6dddb18918a3e374b31bb5b52d0a9e0101cd41bd"
+    "data": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
+    "resource": "995099568ee3096bb5e5647e4da9194eb5e4414da19ba55018c7129008c8aeb1"
   },
   "expansions": {
     "trails_tales": {

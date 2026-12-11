@@ -58,7 +58,7 @@ def station_recipes(addon,resolver,book):
             'criteria':{'item':{'trigger':'minecraft:inventory_changed','conditions':{'items':[{'items':result['id'],
                 'components':{'minecraft:item_model':c['minecraft:item_model']},'predicates':{'minecraft:custom_data':c['minecraft:custom_data']}}]}}},
             'rewards':{'function':f'{NS}:cookbook/grant/station_{name}'}})
-        addon.function(f'cookbook/grant/station_{name}',[f'function cnk:cookbook/database/set/main {{flag:"item.cnk.{name}"}}',
+        addon.function(f'cookbook/grant/station_{name}',[f'function farmstead_feast:cookbook/database/set {{flag:"item.cnk.{name}"}}',
             f'execute unless score $set_success cnk.dummy matches 1 run advancement revoke @s only {NS}:cookbook/station_{name}/item'])
         units=[groups[c] for row in source['pattern'] for c in row if c!=' ']
         book.register('stations/'+name,'cnk:'+name,units,'crafting_table','staple',result['count'],compress=True)

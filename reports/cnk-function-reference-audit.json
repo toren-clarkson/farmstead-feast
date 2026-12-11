@@ -1,0 +1,14 @@
+{
+  "target": "CNK 1.4 / Minecraft 26.3",
+  "missing_static_fsf_function_references": {},
+  "dynamic_prefixes_covered_by_runtime_tests": [
+    "cnk:cookbook/builder/",
+    "farmstead_feast:pan/place_",
+    "farmstead_feast:pan/read_"
+  ],
+  "limitations": [
+    "Dynamic macro references and other datapack resource types require runtime checks."
+  ],
+  "status": "passed",
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564"
+}

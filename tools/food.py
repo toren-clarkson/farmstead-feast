@@ -46,7 +46,7 @@ def onion_soup(addon):
     write_json(font_path, font)
     addon.json(f"data/{NS}/advancement/cookbook/onion_soup/item.json", {"parent": "cnk:cookbook/root", "criteria": {"requirement": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": "minecraft:poisonous_potato", "predicates": {"minecraft:custom_data": {NS: {"id": "onion_soup"}}}}]}}}, "rewards": {"function": f"{NS}:cookbook/grant/onion_soup"}})
     addon.function("cookbook/grant/onion_soup", [
-        f'function cnk:cookbook/database/set/main {{flag:"item.{NS}.onion_soup"}}',
+        f'function farmstead_feast:cookbook/database/set {{flag:"item.{NS}.onion_soup"}}',
         f"execute unless score $set_success cnk.dummy matches 1 run return run advancement revoke @s only {NS}:cookbook/onion_soup/item",
         f"advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only {NS}:cookbook/onion_soup/toast",
     ])
@@ -57,7 +57,7 @@ def onion_soup(addon):
     if not (CNK / "cnk/data/cnk/advancement/cookbook/bowl/item.json").exists():
         addon.json(f"data/{NS}/advancement/cookbook/bowl/item.json", {"parent": "cnk:cookbook/root", "criteria": {"requirement": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": "minecraft:bowl"}]}}}, "rewards": {"function": f"{NS}:cookbook/grant/bowl"}})
         addon.function("cookbook/grant/bowl", [
-            'function cnk:cookbook/database/set/main {flag:"item.minecraft.bowl"}',
+            'function farmstead_feast:cookbook/database/set {flag:"item.minecraft.bowl"}',
             f"execute unless score $set_success cnk.dummy matches 1 run return run advancement revoke @s only {NS}:cookbook/bowl/item",
             f"advancement grant @s[tag=!cnk.cookbook_unlock,tag=!cnk.no_toasts] only {NS}:cookbook/bowl/toast",
         ])

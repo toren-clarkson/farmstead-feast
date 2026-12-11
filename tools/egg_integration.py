@@ -41,7 +41,7 @@ def egg_book(addon,book):
         'criteria':{'egg':{'trigger':'minecraft:inventory_changed','conditions':{'items':[{'items':'minecraft:baked_potato',
             'predicates':{'minecraft:custom_data':{'cnk':{'ingredient':{'type':'fried_egg'}}}}}]}}},
         'rewards':{'function':f'{NS}:cookbook/grant/canonical_fried_egg'}})
-    addon.function('cookbook/grant/canonical_fried_egg',['function cnk:cookbook/database/set/main {flag:"item.cnk.fried_egg"}',
+    addon.function('cookbook/grant/canonical_fried_egg',['function farmstead_feast:cookbook/database/set {flag:"item.cnk.fried_egg"}',
         f'execute unless score $set_success cnk.dummy matches 1 run advancement revoke @s only {NS}:cookbook/canonical_fried_egg/item'])
     addon.changes.append({'path':f'assets/{NS}/textures/book/canonical_fried_egg.png','kind':'canonical_item_book_icon',
         'source':'Original CNK fried_egg.png, existing CNK item name and discovery templates',

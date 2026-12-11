@@ -1,0 +1,998 @@
+{
+  "status": "passed",
+  "date": "2026-12-05",
+  "component_root": "C:\\Users\\Hans\\Documents\\programming\\Minecraft\\farmstead-feast",
+  "action": "Retained existing organized layout; documentation and path audit only.",
+  "moved_paths": [],
+  "release_path_changes": [],
+  "changed_files": [
+    "README.md",
+    "TESTING.md",
+    "reports/directory-organization.json"
+  ],
+  "scope_enumerated_before_changes": {
+    "source": [
+      "plugin/src/main/java",
+      "plugin/src/main/resources",
+      "tools",
+      "config",
+      "artwork"
+    ],
+    "immutable_inputs": [
+      "full repos",
+      "upstream"
+    ],
+    "regressions": [
+      "tests"
+    ],
+    "evidence": [
+      "reports",
+      "dist/performance-private-2026-12-05/validation.json"
+    ],
+    "generated": [
+      "build",
+      ".cache",
+      ".venv",
+      "logs"
+    ],
+    "entry_points": [
+      "Start Test Server.cmd",
+      "Start Test Server.ps1",
+      "tools/build.py",
+      "tools/build_plugin.py",
+      "tools/verify_plugin.py",
+      "tools/install_test_server.py"
+    ],
+    "configuration": [
+      ".gitignore",
+      "project.json",
+      "source-lock.json"
+    ],
+    "exports": [
+      "dist/**/*.zip",
+      "dist/**/*.jar",
+      "historical root ZIPs"
+    ]
+  },
+  "preserved_release_hashes": {
+    "dist/Farmstead-Feast-0.12.1-dev-Data-Pack.zip": {
+      "sha256": "0a33a4c8e42805658f3bdce5803883e4d93c360786069a4bcd81ff1a342a35b0",
+      "bytes": 1373064
+    },
+    "dist/Farmstead-Feast-0.12.1-dev-Paper-26.3.jar": {
+      "sha256": "8cd570cf6811bd4e9070c02a4d0be1b5ae985ac8b2a7e4aaa734b7d8f5961eaa",
+      "bytes": 81347
+    },
+    "dist/Farmstead-Feast-0.12.1-dev-Resource-Pack.zip": {
+      "sha256": "a6c6a8f9a693d27f25e2d15776ad8d0711fc59526b9592f1e3dc5863f12d89e4",
+      "bytes": 902190
+    },
+    "dist/Farmstead-Feast-0.12.2-dev-Data-Pack.zip": {
+      "sha256": "05d95fe882dea9d3272f0cc9b429a7c4bbaf3bae4caa90f96b4969795ac6cec2",
+      "bytes": 1373103
+    },
+    "dist/Farmstead-Feast-0.12.2-dev-Paper-26.3.jar": {
+      "sha256": "b0c1894f13ed3db2a9db11dd2032a0e093331b7ab471cadcc8eab7ad5225bd67",
+      "bytes": 83499
+    },
+    "dist/Farmstead-Feast-0.12.2-dev-Release.zip": {
+      "sha256": "893847ae6f5a1fe802f587325e2ddf6d80cb4065bac0033c4bf99f758424e88e",
+      "bytes": 1485484
+    },
+    "dist/Farmstead-Feast-0.12.2-dev-Resource-Pack.zip": {
+      "sha256": "176802c0c626e31ffe38b60b2df59fa61548fd9b0176fb048381d4f3e38ba4f8",
+      "bytes": 918249
+    },
+    "dist/Farmstead-Feast-0.13.0-dev-Data-Pack.zip": {
+      "sha256": "056377068b03e14238d85b9ca0437cd41c2c1a2df4e00ca146bf3e0929f3cd5a",
+      "bytes": 1398698
+    },
+    "dist/Farmstead-Feast-0.13.0-dev-Paper-26.3.jar": {
+      "sha256": "fef7efadc28305c984e44f7cc2b54ae49235919c2b2882eca159473294cdf7cd",
+      "bytes": 91967
+    },
+    "dist/Farmstead-Feast-0.13.0-dev-Release.zip": {
+      "sha256": "9cc4bd62c5516533ce1d5034cea2b6da90c33ee5546e7b3d16b73feac13b0ac6",
+      "bytes": 1517604
+    },
+    "dist/Farmstead-Feast-0.13.0-dev-Resource-Pack.zip": {
+      "sha256": "069beadc07c269699e86e54d4c7ca56afe1f44b1c2fbe1047048f4e8e208683d",
+      "bytes": 926974
+    },
+    "dist/Farmstead-Feast-0.14.0-dev-Data-Pack.zip": {
+      "sha256": "d70c7ecc5bedf4cd59e8b8f966e21dae948d68d616bd7590616c9d7457cbb6d3",
+      "bytes": 1680286
+    },
+    "dist/Farmstead-Feast-0.14.0-dev-Paper-26.3.jar": {
+      "sha256": "9f08dd30858d6545c1e2ef2e4c6b8bc5713cd068bbc369709344718475ff3ea1",
+      "bytes": 108068
+    },
+    "dist/Farmstead-Feast-0.14.0-dev-Release.zip": {
+      "sha256": "6b9f1e4168cb2bf84456ed0e6ec6211dfae33db145b83fdb7148de7e3d56851c",
+      "bytes": 1685807
+    },
+    "dist/Farmstead-Feast-0.14.0-dev-Resource-Pack.zip": {
+      "sha256": "9aa977a78dd93afea1790da6e3dfca81b9712d83e9dd4dfd6865c63ffddb66f9",
+      "bytes": 1026646
+    },
+    "dist/Farmstead-Feast-0.14.1-dev-Data-Pack.zip": {
+      "sha256": "229dd8672df1e04dad919d308c3b08bb244ac46e002cc5129024cfdf3b21e1bf",
+      "bytes": 1637350
+    },
+    "dist/Farmstead-Feast-0.14.1-dev-Paper-26.3.jar": {
+      "sha256": "26ed121582e6fb86dba69fcacbb8026c1271daa82d1e54629dbb6f128eeaf012",
+      "bytes": 108967
+    },
+    "dist/Farmstead-Feast-0.14.1-dev-Release.zip": {
+      "sha256": "4e727210131c94e20ee72b97db1a9bcdf7e5be2d2691389b11dd61e6d4f6bffa",
+      "bytes": 1675799
+    },
+    "dist/Farmstead-Feast-0.14.1-dev-Resource-Pack.zip": {
+      "sha256": "db1ffe9e2893da85b952b382caadb79494bcf56c823e953245317bac5dc31de5",
+      "bytes": 1032559
+    },
+    "dist/Farmstead-Feast-0.14.2-dev-Data-Pack.zip": {
+      "sha256": "f807d18217ead03e87a3595a4fb50dc502f59ef81d6d44bd592deeead58027f0",
+      "bytes": 1637345
+    },
+    "dist/Farmstead-Feast-0.14.2-dev-Paper-26.3.jar": {
+      "sha256": "13c0a2309c78749cb30453e8b4cd40bb105312d0a9c6f4a67425bdc14828a150",
+      "bytes": 109077
+    },
+    "dist/Farmstead-Feast-0.14.2-dev-Release.zip": {
+      "sha256": "93528de3ca2607a874d31bd651c1f604de26a7af1cd6816fb8dff452646ceb1a",
+      "bytes": 1644720
+    },
+    "dist/Farmstead-Feast-0.14.2-dev-Resource-Pack.zip": {
+      "sha256": "5d93f8a46ad22a099347d49e38ac91d0ac2029046704eec3bf1759cc225604f1",
+      "bytes": 1033176
+    },
+    "dist/Farmstead-Feast-0.14.3-dev-Data-Pack.zip": {
+      "sha256": "7343bd29a56bda176b69644d60b217ac6050cd149c26797208cb5da8616d1e08",
+      "bytes": 1642390
+    },
+    "dist/Farmstead-Feast-0.14.3-dev-Paper-26.3.jar": {
+      "sha256": "e5eba822b14360c13c94d67eb191015312759c39ddbe498992af88e378cf2a58",
+      "bytes": 109812
+    },
+    "dist/Farmstead-Feast-0.14.3-dev-Release.zip": {
+      "sha256": "3f2c6a076f4a6615b9f2c0610f7a645481b8172562b926ff142bba2a768436d3",
+      "bytes": 1650593
+    },
+    "dist/Farmstead-Feast-0.14.3-dev-Resource-Pack.zip": {
+      "sha256": "5b778a82e2eb926743225b84644d73e6a43bf39ad59050d0d67c1a3a4e9812d2",
+      "bytes": 1035152
+    },
+    "dist/Farmstead-Feast-0.14.4-dev-Data-Pack.zip": {
+      "sha256": "5eb147b55cde00d130349c87368eeb5b912d42caffbbd2a7106d6e87d6b6c477",
+      "bytes": 1642431
+    },
+    "dist/Farmstead-Feast-0.14.4-dev-Paper-26.3.jar": {
+      "sha256": "5321c3cd49f05c87fc33e2534670dab91e820dd75ebcb9472fc121d123121205",
+      "bytes": 110790
+    },
+    "dist/Farmstead-Feast-0.14.4-dev-Release.zip": {
+      "sha256": "103bd0dcbd40f5562820b8f3fd0f5f0537fbf867a7d93f2225e3852eb2f14c1c",
+      "bytes": 1656898
+    },
+    "dist/Farmstead-Feast-0.14.4-dev-Resource-Pack.zip": {
+      "sha256": "efa390d42b4c5bb34be87d401f62a53f51d0668606ce3fa2dfa62628110384b5",
+      "bytes": 1035152
+    },
+    "dist/Farmstead-Feast-0.14.5-dev-Data-Pack.zip": {
+      "sha256": "4c07d3e950fbcdd66f6df8cf8ddbb356229153131474976828bf6eec2d4462aa",
+      "bytes": 1578816
+    },
+    "dist/Farmstead-Feast-0.14.5-dev-Paper-26.3.jar": {
+      "sha256": "b74d30678fa83f6adeac62bda2c9b92ce3875b1089d16206ad6aa2b7b828e4c8",
+      "bytes": 111026
+    },
+    "dist/Farmstead-Feast-0.14.5-dev-Release.zip": {
+      "sha256": "8c980052e617c5f6b3425a61b6e8d8796237ce2529829c98578b2b5613edf256",
+      "bytes": 1632266
+    },
+    "dist/Farmstead-Feast-0.14.5-dev-Resource-Pack.zip": {
+      "sha256": "b81ad995cdac2f4b9bd0a719c5fca05fb445f7218f84137d828bf0d85d906b33",
+      "bytes": 1035152
+    },
+    "dist/Farmstead-Feast-0.15.0-dev-Data-Pack.zip": {
+      "sha256": "38fc2f89ae2149d30a3cdd3ad8b8c2218f4d84fe7917084a30df8f04e26b1122",
+      "bytes": 1601042
+    },
+    "dist/Farmstead-Feast-0.15.0-dev-Paper-26.3.jar": {
+      "sha256": "bbd041a1209f9372b7c01ed6ef8bac683700ea4bdefe7877f37e908797aadb88",
+      "bytes": 119965
+    },
+    "dist/Farmstead-Feast-0.15.0-dev-Release.zip": {
+      "sha256": "9bc63a0acdfc72a698f69801dc9c4ad69d3b377b431828e9fc9f9e0813cd608c",
+      "bytes": 1680398
+    },
+    "dist/Farmstead-Feast-0.15.0-dev-Resource-Pack.zip": {
+      "sha256": "24d934046d3cb0f9b14417b91e3d957e5d1e89104b63b34df1bea5f67fe92771",
+      "bytes": 1080497
+    },
+    "dist/Farmstead-Feast-0.15.1-dev-Data-Pack.zip": {
+      "sha256": "3d320265b8c62d4fa285140d1c5a3b823a6595072a91ba27dc8e9bfd1e9ff8e8",
+      "bytes": 1601046
+    },
+    "dist/Farmstead-Feast-0.15.1-dev-Paper-26.3.jar": {
+      "sha256": "7f9fa41ae9af256695628ee010c02270b8aace906f37e1a1c5eb1369efd3a25c",
+      "bytes": 127670
+    },
+    "dist/Farmstead-Feast-0.15.1-dev-Release.zip": {
+      "sha256": "0251cec51a9a820014fbb93e7315b352e43a6c06112c7e17e9aae6296b713615",
+      "bytes": 1688660
+    },
+    "dist/Farmstead-Feast-0.15.1-dev-Resource-Pack.zip": {
+      "sha256": "85e1306d62beee6e60c9d2a19eb3fb1ae9b64282adf4b96a56634edd2934ad14",
+      "bytes": 1080497
+    },
+    "dist/Farmstead-Feast-0.15.2-dev-Data-Pack.zip": {
+      "sha256": "99b93cb08189d0b303d82ffb8c76e532ff5d6a7581072fcb3a00c94e66aceb12",
+      "bytes": 1608723
+    },
+    "dist/Farmstead-Feast-0.15.2-dev-Paper-26.3.jar": {
+      "sha256": "db28bfbc2b4dacd28a6e70a651f0876f4bf476430fc7fcee015f6e5b591683db",
+      "bytes": 127670
+    },
+    "dist/Farmstead-Feast-0.15.2-dev-Release.zip": {
+      "sha256": "d9d6a8278d1afbef2be26e34ee544d738760d92368dbc9f7b80c747cdcd88a34",
+      "bytes": 1695988
+    },
+    "dist/Farmstead-Feast-0.15.2-dev-Resource-Pack.zip": {
+      "sha256": "5ffffa6e9c7d8f561dff6ad2e58e81550908df6c7dc38b0bbb5a5343a8a552b7",
+      "bytes": 1080497
+    },
+    "dist/Farmstead-Feast-0.15.3-dev-Data-Pack.zip": {
+      "sha256": "ba49b1751c4229a1b056132f2d4a68ed08678456d1a6cd2cdce40b9150e8be1c",
+      "bytes": 1611606
+    },
+    "dist/Farmstead-Feast-0.15.3-dev-Paper-26.3.jar": {
+      "sha256": "489ea8ff4b7c6b44482a6850aecbc271dda0fe734a9960e077aa409c6b27311e",
+      "bytes": 127670
+    },
+    "dist/Farmstead-Feast-0.15.3-dev-Release.zip": {
+      "sha256": "d5c4bc39bc1f53394fbf52c76dfd6f0f968b2944561ccaa72cd47a7fc653425a",
+      "bytes": 1701079
+    },
+    "dist/Farmstead-Feast-0.15.3-dev-Resource-Pack.zip": {
+      "sha256": "44e5b3770cad794600a7e09874be986e92806305db16a9353721c3951c4732f9",
+      "bytes": 1082147
+    },
+    "dist/Farmstead-Feast-0.16.0-dev-Data-Pack.zip": {
+      "sha256": "95c56a84d5e7699470fd14ff047302f64fcb5e578bc3df37f2063a43e3452b06",
+      "bytes": 1620064
+    },
+    "dist/Farmstead-Feast-0.16.0-dev-Paper-26.3.jar": {
+      "sha256": "d631d5070d1a57bb69cb393190f695a0c826850a1d97c1f1b15cba1e5bcefcec",
+      "bytes": 134419
+    },
+    "dist/Farmstead-Feast-0.16.0-dev-Release.zip": {
+      "sha256": "07c74445195ab7bbce05c6448c64c96d9f96eb47be41345244db489229677a4f",
+      "bytes": 1723758
+    },
+    "dist/Farmstead-Feast-0.16.0-dev-Resource-Pack.zip": {
+      "sha256": "6ddef46dba9e675d6e7e2510ad072c040cd3322e5dfb64076cd6154c80a673ea",
+      "bytes": 1098202
+    },
+    "dist/Farmstead-Feast-0.16.1-dev-Data-Pack.zip": {
+      "sha256": "5fb4c2297ca26c71b944f2221bb9c2f5445ad0d58eae36cdf51d3dde10cd14ef",
+      "bytes": 1622521
+    },
+    "dist/Farmstead-Feast-0.16.1-dev-Paper-26.3.jar": {
+      "sha256": "b712157538575b66a94735455c610739d4123fb69c9ac97e530b580a6fc7c42d",
+      "bytes": 134489
+    },
+    "dist/Farmstead-Feast-0.16.1-dev-Release.zip": {
+      "sha256": "66ac3668d44beae8e2f64f53f5ec8eb7943503f9134993110a126acf9e5d2faf",
+      "bytes": 1724720
+    },
+    "dist/Farmstead-Feast-0.16.1-dev-Resource-Pack.zip": {
+      "sha256": "39a6d41b0cae892e6e6e1c7f26018fd67a1d9f125c25514767d80a0e4e3a299f",
+      "bytes": 1098202
+    },
+    "dist/Farmstead-Feast-0.17.0-dev-Data-Pack.zip": {
+      "sha256": "d2d373166c5217ac86c097d3e0df88a73e768d613b9546efa015b4bc284d9b1f",
+      "bytes": 1625412
+    },
+    "dist/Farmstead-Feast-0.17.0-dev-Paper-26.3.jar": {
+      "sha256": "75ea523bbb694e948c1258c24d2567f8f26cca182fd6c1e5148b8dd9295c2ec8",
+      "bytes": 137876
+    },
+    "dist/Farmstead-Feast-0.17.0-dev-Release.zip": {
+      "sha256": "4f90d81d42ab9cebff4544b8ac61eb328aa3ec185d750b6b70df0fcbcf546e9b",
+      "bytes": 1734463
+    },
+    "dist/Farmstead-Feast-0.17.0-dev-Resource-Pack.zip": {
+      "sha256": "59dc8bb0c4b1b71dab3050e12249522338250df42c2990adc7d7082b9c19a2e1",
+      "bytes": 1104870
+    },
+    "dist/Farmstead-Feast-0.18.0-dev-Data-Pack.zip": {
+      "sha256": "5d7fda36fbe045a44b7878f98e23b348fbbd74bafa4eeee1a2ba853d3992017f",
+      "bytes": 1630719
+    },
+    "dist/Farmstead-Feast-0.18.0-dev-Paper-26.3.jar": {
+      "sha256": "1f7e72a1a24aafb34c457b45ebfd89d3c49b8b20dd5df927e074de80dfbec3b0",
+      "bytes": 138511
+    },
+    "dist/Farmstead-Feast-0.18.0-dev-Release.zip": {
+      "sha256": "7a29e6751f0c0b6127560f2102c1c24dcba140748986567a599819eebabd4e24",
+      "bytes": 1740506
+    },
+    "dist/Farmstead-Feast-0.18.0-dev-Resource-Pack.zip": {
+      "sha256": "42b711b6aaceefd1b67443d812457c63aee1653bf0e097b2eaccf53062d432ee",
+      "bytes": 1104870
+    },
+    "dist/Farmstead-Feast-0.19.0-dev-Data-Pack.zip": {
+      "sha256": "d8190534aefddcc9b1fd1d5ffb8d9027bf6cfc6b4e0b7af0ae17caa98d85e83b",
+      "bytes": 1630724
+    },
+    "dist/Farmstead-Feast-0.19.0-dev-Paper-26.3.jar": {
+      "sha256": "78624477c4e707f6c87091a79cde36b595766d773b53b3e691c2ab3683d5f799",
+      "bytes": 140381
+    },
+    "dist/Farmstead-Feast-0.19.0-dev-Release.zip": {
+      "sha256": "9f9d3cc884fe7126c4307b975fa9a4eeeab4a230959f27ac3b10007ee8260867",
+      "bytes": 1742826
+    },
+    "dist/Farmstead-Feast-0.19.0-dev-Resource-Pack.zip": {
+      "sha256": "cb962364a3ca670ce8b1810ecadb96bc1888e4d17835b13902d469a4ca8bce54",
+      "bytes": 1104870
+    },
+    "dist/Farmstead-Feast-0.20.0-dev-Data-Pack.zip": {
+      "sha256": "9ff6b53938475a973c3f4f15a16b049676a90118b2cdc01672641627cad05441",
+      "bytes": 1631688
+    },
+    "dist/Farmstead-Feast-0.20.0-dev-Paper-26.3.jar": {
+      "sha256": "d825093f5b651c2759396a61329e49fdaacfdb2c14185c78513f137b00e90380",
+      "bytes": 142016
+    },
+    "dist/Farmstead-Feast-0.20.0-dev-Release.zip": {
+      "sha256": "e3271b954c824f5118412a6762a9581070f23ffa1be9cdf5140075cb934a53a5",
+      "bytes": 1748333
+    },
+    "dist/Farmstead-Feast-0.20.0-dev-Resource-Pack.zip": {
+      "sha256": "2af4594c5cb0e475bbc00473e844d5f3ba21d95626035c2c9300b8c4e8ff89d1",
+      "bytes": 1109450
+    },
+    "dist/Farmstead-Feast-0.21.0-dev-Data-Pack.zip": {
+      "sha256": "abc4d8ebf9025963cb70ae3e5d8f1e1c487a322e6d0b8deb2dc4030dd03402c0",
+      "bytes": 1636635
+    },
+    "dist/Farmstead-Feast-0.21.0-dev-Paper-26.3.jar": {
+      "sha256": "81f7e7bb5af7b8cd3cf60dc4a3a9e14bdebb5897ed096a41929e524a2ac61b82",
+      "bytes": 144138
+    },
+    "dist/Farmstead-Feast-0.21.0-dev-Release.zip": {
+      "sha256": "82b63875369617719899a0443b3d2a16c7166b16d0ec24f91295da17a373f880",
+      "bytes": 1754843
+    },
+    "dist/Farmstead-Feast-0.21.0-dev-Resource-Pack.zip": {
+      "sha256": "838baabb40fbad3526f2bf60f8dd58d377243a3b0758c413ca85b651590be951",
+      "bytes": 1109450
+    },
+    "dist/Farmstead-Feast-0.22.0-dev-Data-Pack.zip": {
+      "sha256": "a8346e440febe939fff7278cdafe395955f1fa8cbe898dd01a96455fbaa5fb8c",
+      "bytes": 1636639
+    },
+    "dist/Farmstead-Feast-0.22.0-dev-Paper-26.3.jar": {
+      "sha256": "548c47269aabc38242684193b0f3ccdd62e1d6ab15d743784a878a7e115f97e2",
+      "bytes": 149796
+    },
+    "dist/Farmstead-Feast-0.22.0-dev-Release.zip": {
+      "sha256": "d83f3e1754cb9b24f89203aa3288197329b306d2547faea8b6e294a7d996a393",
+      "bytes": 1761435
+    },
+    "dist/Farmstead-Feast-0.22.0-dev-Resource-Pack.zip": {
+      "sha256": "81209a883920181093322e1e91d84a3c70a187c43921c0e0cd247055adea32ff",
+      "bytes": 1109450
+    },
+    "dist/Farmstead-Feast-0.23.0-dev-Data-Pack.zip": {
+      "sha256": "4c912089cd7d5d0b14dcdc70d3236cb1c8fc81fbccb26387d2c77ff404a96e46",
+      "bytes": 1641692
+    },
+    "dist/Farmstead-Feast-0.23.0-dev-Paper-26.3.jar": {
+      "sha256": "8bb6154c5259231b431750527190ab2e37c784d5f883b769d5bc472019d0eff2",
+      "bytes": 151504
+    },
+    "dist/Farmstead-Feast-0.23.0-dev-Release.zip": {
+      "sha256": "d167794ac915acad1214902d6100a96c3152e8caee67532cfd1a4414e6e61421",
+      "bytes": 1766939
+    },
+    "dist/Farmstead-Feast-0.23.0-dev-Resource-Pack.zip": {
+      "sha256": "f2a603606e3d51aac6c7d76adf7d611c1c75868798719d25152d5e430db60fe9",
+      "bytes": 1109450
+    },
+    "dist/Farmstead-Feast-0.24.0-dev-Data-Pack.zip": {
+      "sha256": "cb00fd3cc4cbc273b5c72ab5207d35026f889c0442c994e0df0472b02c6c774e",
+      "bytes": 1641735
+    },
+    "dist/Farmstead-Feast-0.24.0-dev-Paper-26.3.jar": {
+      "sha256": "2a3b574022bae61512a07d46d1b5a4fe01cfee4abf5f5338704c9d6467008b6d",
+      "bytes": 155770
+    },
+    "dist/Farmstead-Feast-0.24.0-dev-Release.zip": {
+      "sha256": "8e6707a5d8dd3cf2058770a9c86cc36eaf9df02eb7a7a6b102b1d4c2588cac62",
+      "bytes": 1771733
+    },
+    "dist/Farmstead-Feast-0.24.0-dev-Resource-Pack.zip": {
+      "sha256": "2c78c46de5be0e87d7d508ab59ba635771ac43b4f4b5b336cf892f269e9e808c",
+      "bytes": 1109450
+    },
+    "dist/Farmstead-Feast-0.25.0-dev-Data-Pack.zip": {
+      "sha256": "8405e2fcc1ef97f394b5dca23dc85259e80e3ea0d646a8ddf5c9e550636d273c",
+      "bytes": 1648055
+    },
+    "dist/Farmstead-Feast-0.25.0-dev-Paper-26.3.jar": {
+      "sha256": "f6c28a20b0adbbabbc2e187964980f9e116b6a65f6298158b642d13ebb6b14ba",
+      "bytes": 156330
+    },
+    "dist/Farmstead-Feast-0.25.0-dev-Resource-Pack.zip": {
+      "sha256": "87a181d1e8eb7969815a91b264a8d2b79ff7e91772fe0ae621d5a33c27752827",
+      "bytes": 1114749
+    },
+    "dist/Farmstead-Feast-0.26.0-dev-Data-Pack.zip": {
+      "sha256": "d95dccd0b46a51f30351278056d84f0ab3b489e7fa8da88617b8b3371fa28059",
+      "bytes": 1656730
+    },
+    "dist/Farmstead-Feast-0.26.0-dev-Paper-26.3.jar": {
+      "sha256": "20c329933d055eb69a8b8532194d56a253812bcebb2d9ba0b0dba548aa568e0b",
+      "bytes": 179954
+    },
+    "dist/Farmstead-Feast-0.26.0-dev-Resource-Pack.zip": {
+      "sha256": "aaed85f34d5f5af376f80042d1680335d63313e0f5d30b455f0aae4c5f907010",
+      "bytes": 1142124
+    },
+    "dist/Farmstead-Feast-0.27.0-dev-Data-Pack.zip": {
+      "sha256": "b3d6a05ca813569f3c795dde7c57f7520c849de70320e03b3f446c098bf7c2d5",
+      "bytes": 1704236
+    },
+    "dist/Farmstead-Feast-0.27.0-dev-Paper-26.3.jar": {
+      "sha256": "08449e4e606931e788af97bf09f78e7f2fdab00454aa34ab814848694b66930c",
+      "bytes": 201884
+    },
+    "dist/Farmstead-Feast-0.27.0-dev-Resource-Pack.zip": {
+      "sha256": "5f9192cdd5c9544118ce70c830cfe1d9d07843a77a8be8026c032179eb06ff9c",
+      "bytes": 1164960
+    },
+    "dist/Farmstead-Feast-0.28.0-dev-Data-Pack.zip": {
+      "sha256": "bc88680bc3532bafe769622ccb42e8f9c9df6aa1a358e8d37b65947fa4d04633",
+      "bytes": 1713583
+    },
+    "dist/Farmstead-Feast-0.28.0-dev-Paper-26.3.jar": {
+      "sha256": "01e458e0d91bb96d967fe12255f450272939039d80aacf6ce26e8d7d24f129d1",
+      "bytes": 202331
+    },
+    "dist/Farmstead-Feast-0.28.0-dev-Resource-Pack.zip": {
+      "sha256": "873221ca1b26f32abbe7fc535c3f2e5b4e0c7b8b50e5076acf1eb97120600a95",
+      "bytes": 1165250
+    },
+    "dist/Farmstead-Feast-0.29.0-dev-Data-Pack.zip": {
+      "sha256": "8a1cdd806d03080d4a2fe8a76559c22b608d76dbee3de59eac3e7ff505fa21bb",
+      "bytes": 1726434
+    },
+    "dist/Farmstead-Feast-0.29.0-dev-Paper-26.3.jar": {
+      "sha256": "1a1f183643b2e859adea3f85eaeff3e190178adc289db6b65ccde2baae2f20de",
+      "bytes": 210417
+    },
+    "dist/Farmstead-Feast-0.29.0-dev-Resource-Pack.zip": {
+      "sha256": "dc95320d697c978e83b5db37554b6665472393be364cb8a54f195edb9e804866",
+      "bytes": 1165194
+    },
+    "dist/Farmstead-Feast-0.30.0-dev-Data-Pack.zip": {
+      "sha256": "b4d8e3dc487cba3f1a6d51a67e800947488ff41882a9244ec21630dc89226c6c",
+      "bytes": 1730835
+    },
+    "dist/Farmstead-Feast-0.30.0-dev-Paper-26.3.jar": {
+      "sha256": "c19729dd5f4fc9f0855da90c96b725f33b631fa2fa09f6c76aeec13aa8412d15",
+      "bytes": 217297
+    },
+    "dist/Farmstead-Feast-0.30.0-dev-Resource-Pack.zip": {
+      "sha256": "3e7e4d6324d6affe760c9bc55288d6a58008b89d5e4238536f93dadb83a2afea",
+      "bytes": 1173900
+    },
+    "dist/Farmstead-Feast-0.31.0-dev-Data-Pack.zip": {
+      "sha256": "401156b8598f211ec12e2a602c574de455691286c54398419b2ea19ab9c02aa4",
+      "bytes": 1734290
+    },
+    "dist/Farmstead-Feast-0.31.0-dev-Paper-26.3.jar": {
+      "sha256": "a5e016d90f02ffe87ab5767d47ead4c9ed66da6212ed89fee2afb0849e909edf",
+      "bytes": 227233
+    },
+    "dist/Farmstead-Feast-0.31.0-dev-Resource-Pack.zip": {
+      "sha256": "b6c3e92fb88dee36c09b4873f2963f6ca7ba5f57f40b5d5c6b9c8b8d692fabd3",
+      "bytes": 1183535
+    },
+    "dist/Farmstead-Feast-0.32.0-dev-Data-Pack.zip": {
+      "sha256": "278ef88e8c763947e34f2b2f584b516ec94c88c0d65e3043667c8e4c0c7f41e9",
+      "bytes": 1773616
+    },
+    "dist/Farmstead-Feast-0.32.0-dev-Paper-26.3.jar": {
+      "sha256": "038d45faafa0b695ab0245f5657365808fdaefafdca5a8f6d88aed0da4b6d523",
+      "bytes": 241805
+    },
+    "dist/Farmstead-Feast-0.32.0-dev-Resource-Pack.zip": {
+      "sha256": "b447582a0f73ca4cc541f7603d5b5410ef932ec1327710667f58bbd6fce7034d",
+      "bytes": 1354791
+    },
+    "dist/Farmstead-Feast-0.33.0-dev-Data-Pack.zip": {
+      "sha256": "c25bf72ba471f90cb5d2347d3136f2d2634534b66258b040a043f1b4b299c0a0",
+      "bytes": 1774260
+    },
+    "dist/Farmstead-Feast-0.33.0-dev-Paper-26.3.jar": {
+      "sha256": "a226cc7635dca5a0d5fcf253f32791703f4ed35616c5c40067dad4ee6eedf230",
+      "bytes": 247463
+    },
+    "dist/Farmstead-Feast-0.33.0-dev-Resource-Pack.zip": {
+      "sha256": "fa49ee327987ced56ad567b1fd4679ef8d41817e9de839de8a85241855803c52",
+      "bytes": 1355907
+    },
+    "dist/Farmstead-Feast-0.34.0-dev-Data-Pack.zip": {
+      "sha256": "8fe5aa2beaa1334ae161977802fe56de545583df5d77a8382d0ce6452b3af783",
+      "bytes": 1778644
+    },
+    "dist/Farmstead-Feast-0.34.0-dev-Paper-26.3.jar": {
+      "sha256": "b27a07c7cc26b1a917ba8a05f2e6062798d7b7fc2c4bc60882bd3c0bd7e44d21",
+      "bytes": 266008
+    },
+    "dist/Farmstead-Feast-0.34.0-dev-Resource-Pack.zip": {
+      "sha256": "1358cfdd031f0cdd962de95245fd60b05c621ec97ae9ca33565769977e7bc2d4",
+      "bytes": 1373210
+    },
+    "dist/Farmstead-Feast-0.35.0-dev-Data-Pack.zip": {
+      "sha256": "5446522f01fea7b93b9e4127660b8acdd88b8d6d39b90198172aeff8e3175391",
+      "bytes": 1785725
+    },
+    "dist/Farmstead-Feast-0.35.0-dev-Paper-26.3.jar": {
+      "sha256": "d909ef206215f520270748f992d33d85a1ab45243fdce1d0ec0ae44695723dba",
+      "bytes": 277600
+    },
+    "dist/Farmstead-Feast-0.35.0-dev-Resource-Pack.zip": {
+      "sha256": "8c6929c9612e0a121db13853feb4fa8c60053eada3198632d25cea87dd0268b2",
+      "bytes": 1396082
+    },
+    "dist/Farmstead-Feast-0.36.0-dev-Data-Pack.zip": {
+      "sha256": "1dab89f017888fd2e9262c4c070e71ff26af0a1b258c8f774dc530070fca7d66",
+      "bytes": 1789498
+    },
+    "dist/Farmstead-Feast-0.36.0-dev-Paper-26.3.jar": {
+      "sha256": "5d5e5e0d5e03807ce70d8d5823a419e20e34d2712c1d41acdaea9b770443c59d",
+      "bytes": 289113
+    },
+    "dist/Farmstead-Feast-0.36.0-dev-Resource-Pack.zip": {
+      "sha256": "e78a2400958b19547848a0c01241f741a7bcc6df3cc4636695b05c7a8b164113",
+      "bytes": 1395539
+    },
+    "dist/Farmstead-Feast-0.37.0-dev-Data-Pack.zip": {
+      "sha256": "92933c9b6b5628b9a84970fe0def4aa4559c6ea28ae4932026e5ef3213c6a58d",
+      "bytes": 1789529
+    },
+    "dist/Farmstead-Feast-0.37.0-dev-Paper-26.3.jar": {
+      "sha256": "a02b6c703c7205150cffacc96d5804621e9161fdef3a82bcb24f382ea6a63ff6",
+      "bytes": 290906
+    },
+    "dist/Farmstead-Feast-0.37.0-dev-Resource-Pack.zip": {
+      "sha256": "87086cbc6cd75baca36ecee5136fda685a71284f9fff7e672abc9215c66827c0",
+      "bytes": 1395832
+    },
+    "dist/Farmstead-Feast-0.38.0-dev-Data-Pack.zip": {
+      "sha256": "06a18ad0b6c94d58f77c64b21d737077fdee182629dadf1fa67d61e8135ad9b3",
+      "bytes": 1789538
+    },
+    "dist/Farmstead-Feast-0.38.0-dev-Paper-26.3.jar": {
+      "sha256": "ee6ba6503f16f9fb9dcae5d0edbd6b03e341081746bb55986635f4069d2f4509",
+      "bytes": 297377
+    },
+    "dist/Farmstead-Feast-0.38.0-dev-Resource-Pack.zip": {
+      "sha256": "6318eb96f2031c51e7d872f48add92548af4c1da8f450437728b544ef9e71cc1",
+      "bytes": 1395879
+    },
+    "dist/Farmstead-Feast-0.39.0-dev-Data-Pack.zip": {
+      "sha256": "3ec5d502f780537d7a030f02dd8cade14eae0d11fc0174801306332520109912",
+      "bytes": 1789740
+    },
+    "dist/Farmstead-Feast-0.39.0-dev-Paper-26.3.jar": {
+      "sha256": "4c0478d9b7b8cddff0893b6110f45bb73e35a13d7aff03ab9a3e63cea8aa987d",
+      "bytes": 321679
+    },
+    "dist/Farmstead-Feast-0.39.0-dev-Resource-Pack.zip": {
+      "sha256": "ee1431f5d4611f00d8c168fd75fd09d2e17cc661b02e5784aa8a20df66b2ccd6",
+      "bytes": 1395975
+    },
+    "dist/Farmstead-Feast-0.40.0-dev-Data-Pack.zip": {
+      "sha256": "c3854031955ad5116a823be53eeef69928f721974e64c302a81a799577d8116e",
+      "bytes": 1789749
+    },
+    "dist/Farmstead-Feast-0.40.0-dev-Paper-26.3.jar": {
+      "sha256": "7166ebca7ed976f5db93916d6bf33923c91f1a35f555f60ce03c5ae66028c5ef",
+      "bytes": 325052
+    },
+    "dist/Farmstead-Feast-0.40.0-dev-Resource-Pack.zip": {
+      "sha256": "885765f87724ce6b50e82d960067b1382e6b0bd9cbfe3236408e732bcd86d06c",
+      "bytes": 1395960
+    },
+    "dist/Farmstead-Feast-0.41.0-dev-Bundle.zip": {
+      "sha256": "39c318dd95d777bdbbc5946090855a7845395f360335eed7b2ea75ff5db035c4",
+      "bytes": 2263192
+    },
+    "dist/Farmstead-Feast-0.41.0-dev-Data-Pack.zip": {
+      "sha256": "d92f103bc5069397c6644115eefc53357cf6656f9542fbef5c029471e3e39c38",
+      "bytes": 1789745
+    },
+    "dist/Farmstead-Feast-0.41.0-dev-Paper-26.3.jar": {
+      "sha256": "3b0aacd06193c5d5eaa26ea8b5095238df714b092efb1e708e6c5538e590dcad",
+      "bytes": 331660
+    },
+    "dist/Farmstead-Feast-0.41.0-dev-Resource-Pack.zip": {
+      "sha256": "6a537bde5f7898880421950a284e52745dbc19a8092bc51b8a416bbc91bb6b5a",
+      "bytes": 1408156
+    },
+    "dist/Farmstead-Feast-0.42.0-dev-Bundle.zip": {
+      "sha256": "781bf43ec4672d5f357860c79ddf65e5e16159107694c41988edcee7087463c6",
+      "bytes": 2291338
+    },
+    "dist/Farmstead-Feast-0.42.0-dev-Data-Pack.zip": {
+      "sha256": "a5262ecbc35bb134a0c413d367ef953fc3831b74bd54b0578785391003723a0d",
+      "bytes": 1804696
+    },
+    "dist/Farmstead-Feast-0.42.0-dev-Paper-26.3.jar": {
+      "sha256": "2a62623fa7fc16018ee334c6b517c28f9261feab8fb60c261ee378ada262c0b2",
+      "bytes": 339859
+    },
+    "dist/Farmstead-Feast-0.42.0-dev-Resource-Pack.zip": {
+      "sha256": "a478c079951c1c9d61e4b5b9f022bffedfb9bde229ee390339c7224906f0724d",
+      "bytes": 1412052
+    },
+    "dist/Farmstead-Feast-0.42.1-dev-Bundle.zip": {
+      "sha256": "e989501c1227f0a94a9e39dd4458dd0d609db28544e27373f2268e2ebe758566",
+      "bytes": 2292533
+    },
+    "dist/Farmstead-Feast-0.42.1-dev-Data-Pack.zip": {
+      "sha256": "a5262ecbc35bb134a0c413d367ef953fc3831b74bd54b0578785391003723a0d",
+      "bytes": 1804696
+    },
+    "dist/Farmstead-Feast-0.42.1-dev-Paper-26.3.jar": {
+      "sha256": "f03794c0d6c370d3518d602bd7a80a2cbd59ac8eecec47b47f47d194a7b2d362",
+      "bytes": 340129
+    },
+    "dist/Farmstead-Feast-0.42.1-dev-Resource-Pack.zip": {
+      "sha256": "a478c079951c1c9d61e4b5b9f022bffedfb9bde229ee390339c7224906f0724d",
+      "bytes": 1412052
+    },
+    "dist/Farmstead-Feast-0.42.2-dev-Bundle.zip": {
+      "sha256": "9605b7f07a7d998563108f38e6e0c28a93fcf7f0e400928f6cf72242ebde25dc",
+      "bytes": 2293218
+    },
+    "dist/Farmstead-Feast-0.42.2-dev-Data-Pack.zip": {
+      "sha256": "a5262ecbc35bb134a0c413d367ef953fc3831b74bd54b0578785391003723a0d",
+      "bytes": 1804696
+    },
+    "dist/Farmstead-Feast-0.42.2-dev-Paper-26.3.jar": {
+      "sha256": "c43a1d301a504e929a88a59f907c8a992d26670da98a5ad5a81650ad81888238",
+      "bytes": 341781
+    },
+    "dist/Farmstead-Feast-0.42.2-dev-Resource-Pack.zip": {
+      "sha256": "a478c079951c1c9d61e4b5b9f022bffedfb9bde229ee390339c7224906f0724d",
+      "bytes": 1412052
+    },
+    "dist/Farmstead-Feast-0.42.3-dev-Bundle.zip": {
+      "sha256": "176b1856e57968259f26843c9ea37958bd53375fc0c8622433cee866b8453542",
+      "bytes": 2295097
+    },
+    "dist/Farmstead-Feast-0.42.3-dev-Data-Pack.zip": {
+      "sha256": "401712b0248d4f10c7fe87270f5ea987d5c231eef9875377c1a29985f5d6fab8",
+      "bytes": 1805620
+    },
+    "dist/Farmstead-Feast-0.42.3-dev-Paper-26.3.jar": {
+      "sha256": "c42c65443605afebb5ac1a38949776c2dc7d5d821be407bed2cd8ac3566de116",
+      "bytes": 342575
+    },
+    "dist/Farmstead-Feast-0.42.3-dev-Resource-Pack.zip": {
+      "sha256": "1d9c9715494fb0bf2b6050eb10d7c018953f1fc472f1f891c633b8469243527b",
+      "bytes": 1412394
+    },
+    "dist/Farmstead-Feast-0.43.0-dev-Bundle.zip": {
+      "sha256": "1463333a3041c6affbdb879b328b84250bbfe08a30e52324dc3cbefdc4875ae8",
+      "bytes": 2520834
+    },
+    "dist/Farmstead-Feast-0.43.0-dev-Data-Pack.zip": {
+      "sha256": "46c7f664ebbd9bcade9637931628dfb090b707bbb76ec5ecc7878c244497f73c",
+      "bytes": 2023510
+    },
+    "dist/Farmstead-Feast-0.43.0-dev-Paper-26.3.jar": {
+      "sha256": "07ff0e12e87165a8c9866881331032d048e4fae030e26fe44d7a9cdbcaa160fa",
+      "bytes": 347447
+    },
+    "dist/Farmstead-Feast-0.43.0-dev-Resource-Pack.zip": {
+      "sha256": "96f07230e8d122cd7fa9d742a276056e589b23ea363d8ea53aa689562431f92c",
+      "bytes": 1502470
+    },
+    "dist/Farmstead-Feast-0.44.0-dev-Bundle.zip": {
+      "sha256": "838c71d0a9eefa54d5caf39a995bcf983bdf21affcc5adafd4c87a125835b8c3",
+      "bytes": 2680411
+    },
+    "dist/Farmstead-Feast-0.44.0-dev-Data-Pack.zip": {
+      "sha256": "a87d3179bf94b237b580599de585f06acc8e0e69354bb2d7bd7b5f1a97d9b8e9",
+      "bytes": 2161141
+    },
+    "dist/Farmstead-Feast-0.44.0-dev-Paper-26.3.jar": {
+      "sha256": "1d0065413df87ba6771af57b4506bcdf09e45d445d1f24aefa52c4593d04a7b5",
+      "bytes": 353906
+    },
+    "dist/Farmstead-Feast-0.44.0-dev-Resource-Pack.zip": {
+      "sha256": "4548a8dc274c8451361e18cafd4b85cdc2768cb16a48007600899be00f9bf297",
+      "bytes": 1605581
+    },
+    "dist/Farmstead-Feast-0.45.0-dev-Bundle.zip": {
+      "sha256": "af98915224a07731f791e3e30cfce93518ba0f8e49498b42dcf4065d79771c6b",
+      "bytes": 2936731
+    },
+    "dist/Farmstead-Feast-0.45.0-dev-Data-Pack.zip": {
+      "sha256": "ae68a12332aaf2594485cb02dd038679f76606b178f367d946611e86703e1949",
+      "bytes": 2648820
+    },
+    "dist/Farmstead-Feast-0.45.0-dev-Paper-26.3.jar": {
+      "sha256": "286d8195cc5be062dc81943c710549b74665d64fbe6e886c3c085e89bc5d0dfd",
+      "bytes": 359020
+    },
+    "dist/Farmstead-Feast-0.45.0-dev-Resource-Pack.zip": {
+      "sha256": "11fef58328a661c2c7539a4d1114432fd916025d3be26011e00dde809bd7f2f3",
+      "bytes": 1673322
+    },
+    "dist/Farmstead-Feast-0.46.0-dev-Bundle.zip": {
+      "sha256": "d5cf31f00fbe19980a429e9ed0c59523fcefa6443f649e2cdfc4b0f67a7bddf3",
+      "bytes": 3384869
+    },
+    "dist/Farmstead-Feast-0.46.0-dev-Data-Pack.zip": {
+      "sha256": "edb849bb69e9ca85ffa16d91451a01a7ad5042a35d1425b019d80ecceac283a4",
+      "bytes": 3514082
+    },
+    "dist/Farmstead-Feast-0.46.0-dev-Paper-26.3.jar": {
+      "sha256": "080fd29f5ca26ab0f4eb8e1480e564112ddb530b43b42e421944182d944b34e9",
+      "bytes": 372926
+    },
+    "dist/Farmstead-Feast-0.46.0-dev-Resource-Pack.zip": {
+      "sha256": "606ede1441b6dd4140895881ed4dcafd71a9711ddfec27e0ef57e863c39206d4",
+      "bytes": 1856203
+    },
+    "dist/Farmstead-Feast-0.47.0-dev-Bundle.zip": {
+      "sha256": "17e3a54162d1969f8d211c66b9ab35675a66551b8ac2625e426324098b9f4d06",
+      "bytes": 3618996
+    },
+    "dist/Farmstead-Feast-0.47.0-dev-Data-Pack.zip": {
+      "sha256": "4c92d12e5d34a507d468b3867f46320ae4d3a665ed7743fdd0213ac7c978e746",
+      "bytes": 3882899
+    },
+    "dist/Farmstead-Feast-0.47.0-dev-Paper-26.3.jar": {
+      "sha256": "3a80d9622f65ff1d8761a62e61e1f336be8d296d8c9d119ebc0bba2cc67209a5",
+      "bytes": 379059
+    },
+    "dist/Farmstead-Feast-0.47.0-dev-Resource-Pack.zip": {
+      "sha256": "1d02b1cfd7cad916f0542e034637e1cefb9285b7f12f35982034508fad08de8f",
+      "bytes": 1909489
+    },
+    "dist/Farmstead-Feast-0.48.0-dev-Bundle.zip": {
+      "sha256": "7a952c2e5f999d579e0b22160d89c98486fe977fc98e92152bd7604628e831a0",
+      "bytes": 4192935
+    },
+    "dist/Farmstead-Feast-0.48.0-dev-Data-Pack.zip": {
+      "sha256": "a6b9876aa711e1d9d3495a1e51481656f5e4c8ced5c51ac8a71aa115c715261b",
+      "bytes": 4890703
+    },
+    "dist/Farmstead-Feast-0.48.0-dev-Paper-26.3.jar": {
+      "sha256": "299c2240dd1e507add45a97019c4f755d0d25b527161c578d67720d76212ac77",
+      "bytes": 396636
+    },
+    "dist/Farmstead-Feast-0.48.0-dev-Resource-Pack.zip": {
+      "sha256": "da52f8246fdcda704cc6fd521ce1833f881ef1b19ac1bd8de32cd6fdd4b94d1f",
+      "bytes": 2103643
+    },
+    "dist/Farmstead-Feast-0.49.0-dev-Bundle.zip": {
+      "sha256": "5a24345e32fa7b12bdf8225235fc82c4b02e7557be934897031bf75b04ce9060",
+      "bytes": 5264537
+    },
+    "dist/Farmstead-Feast-0.49.0-dev-Data-Pack.zip": {
+      "sha256": "4e6b671bb51de7022a93faa0747fbfbaa7508871250adf8b73d4aa9c023a8a70",
+      "bytes": 6173910
+    },
+    "dist/Farmstead-Feast-0.49.0-dev-Paper-26.3.jar": {
+      "sha256": "de01ecf4df2395a468a68f5b8c641732dcca6afd0b5c2caae4209237c5b9ab92",
+      "bytes": 412431
+    },
+    "dist/Farmstead-Feast-0.49.0-dev-Resource-Pack.zip": {
+      "sha256": "97ded5b2220494ff7aa4705967ef24e0b4e74a4f00f15ce43d801f81c29fe1fc",
+      "bytes": 2378458
+    },
+    "dist/Farmstead-Feast-0.49.1-dev-Data-Pack.zip": {
+      "sha256": "6e317654296b5726a689c07d5e1b550c218ad809286138f47af665dec3cc0da5",
+      "bytes": 6173952
+    },
+    "dist/Farmstead-Feast-0.49.1-dev-Paper-26.3.jar": {
+      "sha256": "950f1e5bac0bddd5a7dedac7e45b8f60f4310f94a496f579757c026759864282",
+      "bytes": 413304
+    },
+    "dist/Farmstead-Feast-0.49.1-dev-Resource-Pack.zip": {
+      "sha256": "108aea12e815666a2b3007fd8bcca108f123d5e9e352a42c6b9a6fa78be5d9c7",
+      "bytes": 2377651
+    },
+    "dist/Farmstead-Feast-0.50.0-dev-Bundle.zip": {
+      "sha256": "413f2a8fe36fba52d54434073ce2bb39b0f15b5b5fcddd9bb62d6e664f1db251",
+      "bytes": 5753727
+    },
+    "dist/Farmstead-Feast-0.50.0-dev-Data-Pack.zip": {
+      "sha256": "86bb10a8be8116c3108c594abe741a614dff8f09938fdacc82435eaf9540f362",
+      "bytes": 6680211
+    },
+    "dist/Farmstead-Feast-0.50.0-dev-Paper-26.3.jar": {
+      "sha256": "365f4e02e312e4e7906ee8e78f72599e014981a54e4059d1ad97560408e2ba5e",
+      "bytes": 419762
+    },
+    "dist/Farmstead-Feast-0.50.0-dev-Resource-Pack.zip": {
+      "sha256": "26a7919925a48fb5b8731235026878a933bc7c36d98e5c485da21b7846aeffdc",
+      "bytes": 2557955
+    },
+    "dist/Farmstead-Feast-0.50.1-perf-private-Bundle.zip": {
+      "sha256": "d023b74059ca529d44c260ef2ca6c63e20a47a843b9d4aaacb520be1b6c81562",
+      "bytes": 440222
+    },
+    "dist/Farmstead-Feast-0.50.1-perf-private-Data-Pack.zip": {
+      "sha256": "86bb10a8be8116c3108c594abe741a614dff8f09938fdacc82435eaf9540f362",
+      "bytes": 6680211
+    },
+    "dist/Farmstead-Feast-0.50.1-perf-private-Paper-26.3.jar": {
+      "sha256": "56bffe36b0bd80bf9ffda9f9efc1a760dcd4bb8bbe29680d83e5d14a4756820b",
+      "bytes": 419835
+    },
+    "dist/Farmstead-Feast-0.50.1-perf-private-Resource-Pack.zip": {
+      "sha256": "26a7919925a48fb5b8731235026878a933bc7c36d98e5c485da21b7846aeffdc",
+      "bytes": 2557955
+    },
+    "dist/performance-private-2026-12-05/Farmstead-Feast-0.50.1-perf-private-Paper-26.3.jar": {
+      "sha256": "56bffe36b0bd80bf9ffda9f9efc1a760dcd4bb8bbe29680d83e5d14a4756820b",
+      "bytes": 419835
+    },
+    "dist/previous/0.1.0-dev/Farmstead-Feast-0.1.0-dev-Data-Pack.zip": {
+      "sha256": "d1f5f194b186b7f2cf089c5ee3abbeef839e0b65631efd834fb61d7d2adae8a9",
+      "bytes": 461043
+    },
+    "dist/previous/0.1.0-dev/Farmstead-Feast-0.1.0-dev-Resource-Pack.zip": {
+      "sha256": "28b1ffdba88d669d53637e3e831822405ae963aa3963b51812dba589fc297bab",
+      "bytes": 719736
+    },
+    "dist/previous/0.10.0-dev/Farmstead-Feast-0.10.0-dev-Data-Pack.zip": {
+      "sha256": "7e0417d2a6c19956327c33ae2046e36f966e527ad84c4a23547f56b98d4da08d",
+      "bytes": 1217946
+    },
+    "dist/previous/0.10.0-dev/Farmstead-Feast-0.10.0-dev-Resource-Pack.zip": {
+      "sha256": "14793e7538d0b552f902e1e1fa9762bf334dcb40aefeb35e374c498039be4802",
+      "bytes": 834611
+    },
+    "dist/previous/0.11.0-dev/Farmstead-Feast-0.11.0-dev-Data-Pack.zip": {
+      "sha256": "ac3e1b169b537fc42d0773000e54f34eb0e3b7ca16b977fe7e6a279e89e15ac3",
+      "bytes": 1375550
+    },
+    "dist/previous/0.11.0-dev/Farmstead-Feast-0.11.0-dev-Resource-Pack.zip": {
+      "sha256": "9ce00ad0aa82a7fbe2c16bbea6fcdb8d4b735226be1aa0b8687f180fe93d7f9b",
+      "bytes": 837525
+    },
+    "dist/previous/0.12.0-dev/Farmstead-Feast-0.12.0-dev-Data-Pack.zip": {
+      "sha256": "0c9cc2bf11766a8b2c1ce9033398b169cdaf2c83d5df7452d27272993011fc71",
+      "bytes": 1371482
+    },
+    "dist/previous/0.12.0-dev/Farmstead-Feast-0.12.0-dev-Paper-26.3.jar": {
+      "sha256": "66716513da1987ee1cb8b45554a81885e943c203818ddd1f56d832236e8e7cf9",
+      "bytes": 71359
+    },
+    "dist/previous/0.12.0-dev/Farmstead-Feast-0.12.0-dev-Resource-Pack.zip": {
+      "sha256": "fb227f0c8392899954419482214d3f557ff528e725cb5535a356d29354c65c33",
+      "bytes": 848853
+    },
+    "dist/previous/0.2.0-dev/Farmstead-Feast-0.2.0-dev-Data-Pack.zip": {
+      "sha256": "879275a883912f1c451b730e5814c2ce113be1c20569188e34216cb783afe29d",
+      "bytes": 713266
+    },
+    "dist/previous/0.2.0-dev/Farmstead-Feast-0.2.0-dev-Resource-Pack.zip": {
+      "sha256": "2253c8cc628217f576a7b6368798e49dec4ad5f1b0e60c36beeaab8b7e918fb2",
+      "bytes": 720140
+    },
+    "dist/previous/0.3.0-dev/Farmstead-Feast-0.3.0-dev-Data-Pack.zip": {
+      "sha256": "750096c1cb802b687d4d83a9a7e2b52a5c95d4a69a757ad80616b12772eec019",
+      "bytes": 858037
+    },
+    "dist/previous/0.3.0-dev/Farmstead-Feast-0.3.0-dev-Resource-Pack.zip": {
+      "sha256": "becf26526e3e0c8a0449dfe7553e530cbfd9fb5da068125f21eaf991c5afdc38",
+      "bytes": 782110
+    },
+    "dist/previous/0.4.0-dev/Farmstead-Feast-0.4.0-dev-Data-Pack.zip": {
+      "sha256": "9fd4bcc87b614bd16597395dd507645e9f492564278cf51034e6ca434197822d",
+      "bytes": 1003682
+    },
+    "dist/previous/0.4.0-dev/Farmstead-Feast-0.4.0-dev-Resource-Pack.zip": {
+      "sha256": "137651ddca7fbe229c5fc900abc9939d24406dc6a6bebb12db4cc545fc4fcd53",
+      "bytes": 811715
+    },
+    "dist/previous/0.5.0-dev/Farmstead-Feast-0.5.0-dev-Data-Pack.zip": {
+      "sha256": "df10e92db980b57b8e18da7af0a0cd8f9c4196767a17d2e541d567d2af2516f4",
+      "bytes": 1095657
+    },
+    "dist/previous/0.5.0-dev/Farmstead-Feast-0.5.0-dev-Resource-Pack.zip": {
+      "sha256": "8ba35cbedeb31be0aa6ca1db4539f80f1ddc33bdef28c70faee9cfc69b601db7",
+      "bytes": 830329
+    },
+    "dist/previous/0.6.0-dev/Farmstead-Feast-0.6.0-dev-Data-Pack.zip": {
+      "sha256": "a2206b16bd5d6529f935e8a07d77808a9492a9c7cdb2477cd9dfe888410b8a3e",
+      "bytes": 1104800
+    },
+    "dist/previous/0.6.0-dev/Farmstead-Feast-0.6.0-dev-Resource-Pack.zip": {
+      "sha256": "c93edb524d69455fd5465d4abe2a3e3a2ce55bdbe57b862c91a65325a0c9175e",
+      "bytes": 832171
+    },
+    "dist/previous/0.7.0-dev/Farmstead-Feast-0.7.0-dev-Data-Pack.zip": {
+      "sha256": "67f155725eda5f79c64ff491951b6e8cf6bf2ce43f425d414648156ed5404e4d",
+      "bytes": 1107381
+    },
+    "dist/previous/0.7.0-dev/Farmstead-Feast-0.7.0-dev-Resource-Pack.zip": {
+      "sha256": "0d0b27a325aee264346405aaabc551ab065abc3ddacd05ef7b430ed8c1ced868",
+      "bytes": 832171
+    },
+    "dist/previous/0.8.0-dev/Farmstead-Feast-0.8.0-dev-Data-Pack.zip": {
+      "sha256": "5f90fcd309f4c9dda3e0cee2dc95f4e512e573f16dfa5dfb7076da6d2fbebc10",
+      "bytes": 1111862
+    },
+    "dist/previous/0.8.0-dev/Farmstead-Feast-0.8.0-dev-Resource-Pack.zip": {
+      "sha256": "522c0ee52095f5e9d1db9805ff4439142015685b79a3ad83ebe53193b890a959",
+      "bytes": 832171
+    },
+    "dist/previous/0.9.0-dev/Farmstead-Feast-0.9.0-dev-Data-Pack.zip": {
+      "sha256": "9cdddc8e6de522804e333e706648b93056d6fe6af9862b21bd983eddba00c356",
+      "bytes": 1122873
+    },
+    "dist/previous/0.9.0-dev/Farmstead-Feast-0.9.0-dev-Resource-Pack.zip": {
+      "sha256": "5b977b73a80e4b5deedbb32ab10d526132c8566822e4a12a3832e69c6f20f83d",
+      "bytes": 832171
+    },
+    "Farmstead-Feast-Development.zip": {
+      "sha256": "9afd1a593c87e0462b5dc38cbe06349de7ff524cf21573af0a16f55159dce59f",
+      "bytes": 27981277
+    },
+    "Initial-Integration-Audit.zip": {
+      "sha256": "dd4e65755d0d4b53f402c441b3e64800a77710287990de1c4ca315087ccbd24e",
+      "bytes": 52500
+    }
+  },
+  "checks": {
+    "release_paths_and_sha256_preserved": 226,
+    "python_sources_ast_parsed": 150,
+    "readme_and_testing_local_links_checked": 30,
+    "expected_directories_exist": true,
+    "ignore_rules_cover_generated_and_upstream_inputs": true,
+    "launcher_script_targets_unchanged": true,
+    "private_performance_jar_matches_prior_validation": true
+  },
+  "commands_actually_run": [
+    "Get-ChildItem -Force and rg path/caller inspection of tools/catalog.py, build.py, build_plugin.py, verify_plugin.py, install_test_server.py and both root launchers",
+    "Python pre-edit SHA256/size inventory of existing dist ZIP/JAR and root ZIP files",
+    "Python README directory-map and TESTING documentation edit; no move operation",
+    "Python post-edit SHA256/size and release-path-set equality checks",
+    "Python AST parse of all tools/**/*.py and tests/**/*.py",
+    "Python local Markdown link, directory, ignore-rule, launcher-reference and prior private-JAR validation checks"
+  ],
+  "legitimate_differences": [
+    "Pack source is generated by editable Python tools/config/artwork; build/ holds generated pack trees, so a redundant pack-source directory was not created.",
+    "Java retains standard plugin/src/main/java and plugin/src/main/resources paths; the generated recipes.json remains in the established resource/build pipeline.",
+    "Historical root ZIPs retain their original referenced paths.",
+    "Self-contained private release receipts remain alongside immutable artifacts in dist/.",
+    "Local launchers/build scripts retain their existing prepared external Paper-cache fallback; TESTING.md documents environment overrides."
+  ],
+  "preserved_pending_work": {
+    "private_performance_candidate": "dist/performance-private-2026-12-05",
+    "bundle": "dist/Farmstead-Feast-0.50.1-perf-private-Bundle.zip",
+    "deployment": "Not deployed or promoted by this organization pass."
+  },
+  "limits": [
+    "No gameplay logic, build scripts, launchers or ignore rules changed.",
+    "Full gameplay suites and artifact rebuilds were not repeated for this documentation-only audit.",
+    "No upstream inputs, historical archives, saved worlds, player data, sibling projects or shared server-diagnostic files were moved or modified.",
+    "No public publishing or live deployment."
+  ]
+}

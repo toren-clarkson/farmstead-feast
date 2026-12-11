@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "release_status": "validated_private_build",
+  "completed_utc": "2026-12-11T21:40:14.286380+00:00",
+  "version": "0.51.3-dev",
+  "minecraft": "26.3",
+  "cnk": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "bundle": "dist/Farmstead-Feast-0.51.3-dev-CNK-1.4-26.3",
+  "artifacts": {
+    "Farmstead-Feast-0.51.3-dev-Paper-26.3.jar": {
+      "sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
+      "bytes": 425741
+    },
+    "Farmstead-Feast-0.51.3-dev-Data-Pack.zip": {
+      "sha256": "1379a44dac12528eec0eda68dc6c631a3daca44447dd9a4202600abaf3ade02e",
+      "bytes": 6680019
+    },
+    "Farmstead-Feast-0.51.3-dev-Resource-Pack.zip": {
+      "sha256": "4435e51ea35cf6a5d821710499eef36e32852af41fc089b34b2b8658a97b5d84",
+      "bytes": 2557413
+    },
+    "CropAndKettle-v1.4-Data-Pack.zip": {
+      "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328",
+      "bytes": 1457111
+    },
+    "CropAndKettle-v1.4-Resource-Pack.zip": {
+      "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0",
+      "bytes": 10451108
+    }
+  },
+  "content_hashes": {
+    "data_pack": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
+    "resource_pack": "995099568ee3096bb5e5647e4da9194eb5e4414da19ba55018c7129008c8aeb1",
+    "plugin": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
+    "cnk_data_pack": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739"
+  },
+  "checks": {
+    "paper_140": 29639,
+    "paper_265": 29630,
+    "paper_273": 29637,
+    "reload-runtime-tests": 44,
+    "unit-tests": 190,
+    "crop-runtime-tests": 2685
+  },
+  "evidence": {
+    "paper-runtime-tests-0.51.3-140.json": "c4b4560ed9b3075d9c28624f8cfdad1cbb683dfeb66c0bc8069fd2cfd8f10641",
+    "oven-performance-0.51.3-140.json": "b10f750e86c609a121f81390992963dc729a77506a1bcdc3ea8a0e319338f774",
+    "paper-runtime-tests-0.51.3-265.json": "8267e696afb9f84d1365a1efdf89c586351c35014f4223742a71f76007b03876",
+    "oven-performance-0.51.3-265.json": "d14b18535f5a372027425305b11e427b875ad1c1129a6b9ec19a5ed304002f4e",
+    "paper-runtime-tests-0.51.3-273.json": "fdd55344665bd7c819414d002c8fea322f555bb386c39df8216eb1a6ef88d3a5",
+    "oven-performance-0.51.3-273.json": "8bde5865b6eccb099bd3958b96a199e411f94d9d6e58a413951b060bd26f3ede",
+    "reload-runtime-tests.json": "0c79ed3a657a926ab85a7ce37189e79308382d75a9226c0cb9ad76c3b4e1f397",
+    "unit-tests.json": "12bc392222204b49492a5a6401eac3ea2b05054147c5b842179b143436c5ea5c",
+    "crop-runtime-tests.json": "bbffe7ba47345949a2a84d26661d5b30eb668952e19588985af75486dd2d1f5e",
+    "plugin-build.json": "d17fe836d6265ba8af7d04645eed95321e1b79c3927db80c2bd04a6c40e8b14f",
+    "oven-performance-0.51.3.json": "b438001c03e3f8884f53f6ce3767d57014ddf7010a472d234a92126cb5597ee5",
+    "oven-performance-baseline-0.51.2.json": "9c79f6b0bd5b77bac38b74ff01e5d774218436e0d806865ca4fe0a055452ab10",
+    "oven-performance-baseline-0.51.2-runtime.json": "076ea10956a8ab6bff4f1568fc19b14639193c39ca04505118203045a0bc8b2e",
+    "oven-patch-binary-diff-0.51.3.json": "e47662fb12500975a270e991a283ee856cc4c8f50011561f9d610a4803432775",
+    "cookbook-layout-0.51.2.json": "69fa41f2afa9105f6fc484506d89e809794d160fa70371f46e6d7a72acf1bba7"
+  },
+  "source_sha256": {
+    "plugin/src/main/java/io/farmsteadfeast/BoardContainer.java": "5ed22ef4b0910e33f583887b1e8b45883c1893386a341f9df766a2b29a2f1073",
+    "plugin/src/main/java/io/farmsteadfeast/Cabinets.java": "017187298bc0a4063895b4ddc6edd9b6bbd6d512a225b8094f64c7b98c53678b",
+    "plugin/src/main/java/io/farmsteadfeast/CampOvens.java": "e5fe109c618b2f343fa78bafabf802949dd7119aa052610d67fbda0216ce9bec",
+    "plugin/src/main/resources/plugin.yml": "d82a5c0ea7b1a5052f91b38805ddf9e9e9c879f7c250cae8ce9583c9b88ce29e",
+    "plugin/src/main/resources/recipes.json": "0bd9fe94894dcbf4cfcc78678506c5051f5ee6109307607e794ec8d15f60f7eb",
+    "project.json": "e93e3f0b40bff4b7fa6238edd276703d6739694128e1e2579e0b554f16ad20a5",
+    "tests/paper/RecipeChecks.java": "a0f386002c795375a239711f7cbc958f293f44e2a29a13cb31ba358392c0df6a",
+    "tests/paper/ReloadChecks.java": "1240b07a4ec84203d167710528153a794dbe094061eb94e8444f19e97c053787",
+    "tests/test_combined_resources.py": "1c39f9f31c0a1c321af39d9df6655e553ab573f47bd37d64c734963f7e40e0c8",
+    "tests/test_seed_grid.py": "e313e28cfd41a1f03408788324157aa66d8e12221778af518e1e185e1c789558",
+    "tools/book_layout.py": "d8fca64b291f93e89262398e7eb2b55fd700e1256a6e564c8ea8b296d18bbeab",
+    "tools/camp_oven.py": "4ce2b73098a4dd01bf64d77f4c3f04815257a7a13f9102ea345dbde1bdbf43e8",
+    "tools/install_test_server.py": "18e5db050cba9c8fcf46582d26ec234158baa2c4ab3d2b9909ff2d8d641f3edf",
+    "tools/seed_grid.py": "10c58d402ee883f74b424d53cc16a5a0818669da42630e533e14d70081a799d2",
+    "tools/verify_plugin.py": "6ac08fe484132d7b35788ecb28e05eab0549a92a596ad11af29dc0d7618ea06f"
+  },
+  "local_install": {
+    "status": "installed_for_next_launch",
+    "path": "C:\\Users\\Hans\\Documents\\Main\\Programming\\Minecraft\\Farmstead Feast\\.cache\\client-validation",
+    "server_restarted": false,
+    "port": 25591
+  },
+  "preserved_previous_release_hashes": {
+    "Farmstead-Feast-0.51.2-dev-Data-Pack.zip": "1379a44dac12528eec0eda68dc6c631a3daca44447dd9a4202600abaf3ade02e",
+    "Farmstead-Feast-0.51.2-dev-Paper-26.3.jar": "8fa1eb0850b96d6be87fd15b786f0ade57d50038ec506e4f618d6f7c459ed5a8",
+    "Farmstead-Feast-0.51.2-dev-Resource-Pack.zip": "4435e51ea35cf6a5d821710499eef36e32852af41fc089b34b2b8658a97b5d84"
+  },
+  "changes": [
+    "Read live Skull state instead of a full block-entity snapshot in the shared Camp Oven/Fermenting Jar comparator refresh."
+  ],
+  "validation_notes": [
+    "Full Paper 140/265/273 and online-player reload checks match the exact new JAR.",
+    "Saved oven state remains byte-for-byte unchanged after repeated comparator refreshes.",
+    "Only CampOvens.class and version metadata differ in the JAR.",
+    "Datapack and resource ZIPs are byte-for-byte unchanged; headless and rendered-client acceptance is reused by exact content hash."
+  ],
+  "limits": [
+    "The measured speedup applies to comparator refreshes in an isolated idle-oven fixture, not total oven or whole-server performance.",
+    "No production deployment, fresh production profile, new client rendering test or multiplayer soak.",
+    "Existing shutdown-diagnostic warnings and dense-test watchdog notices remain in private logs; no event/task/enable acceptance errors."
+  ]
+}

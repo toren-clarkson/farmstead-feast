@@ -1,0 +1,38 @@
+{
+  "profile_summary": "profile-2FNUicTmNU-summary.json",
+  "confirmed_changes": [
+    {
+      "source": "plugin/src/main/java/io/farmsteadfeast/Cabinets.java",
+      "change": "Use Paper live block-state reads instead of two full block-entity snapshots per scheduled update.",
+      "cadence_ticks": 5
+    },
+    {
+      "source": "plugin/src/main/java/io/farmsteadfeast/BoardContainer.java",
+      "change": "Read the same native passenger list directly; retain first tagged item display selection.",
+      "cadence_ticks": 1
+    }
+  ],
+  "cabinet_read_microbenchmarks": {
+    "140": {
+      "snapshot_median_ms_per_1000_reads": 332.8207,
+      "live_median_ms_per_1000_reads": 0.9987,
+      "evidence": "cabinet-performance-0.51.2-140.json"
+    },
+    "265": {
+      "snapshot_median_ms_per_1000_reads": 246.4868,
+      "live_median_ms_per_1000_reads": 0.9318,
+      "evidence": "cabinet-performance-0.51.2-265.json"
+    },
+    "273": {
+      "snapshot_median_ms_per_1000_reads": 242.8329,
+      "live_median_ms_per_1000_reads": 0.9898,
+      "evidence": "cabinet-performance-0.51.2-273.json"
+    }
+  },
+  "limits": [
+    "Populated 27-slot metadata fixture; times measure a read path, not complete cabinet ticks or server-wide throughput.",
+    "The uploaded execution profile includes waiting; sampled weights are not direct CPU utilization.",
+    "No production post-fix profile or server-wide speedup measurement.",
+    "A corrupt prior test shutdown JFR was preserved; existing diagnostic warnings are distinct from event/task failures."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "explanation": "Only these proven self-revoking technical criteria are excluded from durable-progress comparisons during a whole datapack reload. Every other serialized criterion is compared.",
+  "source_revoke_commands": {
+    "cnk:cooldown": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:gift_box": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:pail": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:parcel": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:scythe": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:seed": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:sprite_use": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:sweet_berry_scythe": {
+      "ancestor": "cnk:cooldown",
+      "path": "data/cnk/function/cooldown.mcfunction",
+      "command": "execute if score @s cnk.use_cooldown matches 0 run advancement revoke @s from cnk:cooldown"
+    },
+    "cnk:wine/get_time": {
+      "ancestor": "cnk:wine/get_time",
+      "path": "data/cnk/function/drinks/get_time/cooldown.mcfunction",
+      "command": "execute as @a if score @s cnk.wine_time_cooldown = #reset cnk.wine_time_cooldown run advancement revoke @s only cnk:wine/get_time"
+    },
+    "farmstead_feast:branding/refresh": {
+      "ancestor": "farmstead_feast:branding/refresh",
+      "path": "data/farmstead_feast/function/branding/refresh.mcfunction",
+      "command": "advancement revoke @s only farmstead_feast:branding/refresh"
+    },
+    "farmstead_feast:composting/refresh": {
+      "ancestor": "farmstead_feast:composting/refresh",
+      "path": "data/farmstead_feast/function/composting/refresh.mcfunction",
+      "command": "advancement revoke @s only farmstead_feast:composting/refresh"
+    },
+    "farmstead_feast:migrate/legacy_egg": {
+      "ancestor": "farmstead_feast:migrate/legacy_egg",
+      "path": "data/farmstead_feast/function/migrate/legacy_egg.mcfunction",
+      "command": "advancement revoke @s only farmstead_feast:migrate/legacy_egg"
+    }
+  }
+}

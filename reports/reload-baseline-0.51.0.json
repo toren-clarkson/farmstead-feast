@@ -1,0 +1,41 @@
+{
+  "status": "failed",
+  "checks": 5,
+  "reload_observations": {
+    "advancement_records": 5369,
+    "progress_file_bytes": 807993,
+    "first_registration_advancement_reloads": 4,
+    "first_registration_nanoseconds": 2470498000
+  },
+  "validated_source_recipes": [],
+  "validated_features": [],
+  "exit_code": 0,
+  "test_harness_sha256": "b1eba301ee3278e9910287fd11aee4c50d2a157164ab4ea3f5e68c9fdbe674e8",
+  "plugin_sha256": "1686922f56da5da118d47b13713b8e752548cbfcc5d6c063f351b66628dbbbda",
+  "data_pack_content_sha256": "0dead7c02bf1bf884e857abc67bc01bc72a929add921f37531045951860f5564",
+  "limitations": [
+    "Native player probes capture real dialog/inventory/feedback packets; no rendered client. Real mouse/keyboard, shift-drag, multiplayer, reconnect and resource-pack rendering acceptance remain pending."
+  ],
+  "runtime_plugin_errors": [
+    "\u001b[31;1m[00:15:36 ERROR]: Could not pass event ServerLoadEvent to FarmsteadFeast v0.51.0-dev"
+  ],
+  "cnk_data_pack_content_sha256": "da8db14898def000e3997a2fdc6c5f87029d94eb012e2134ce3deae4d1381739",
+  "cnk_release": {
+    "version": "1.4.0",
+    "source": "upstream/crop-and-kettle-latest",
+    "commit": "d8eb433fa1e3fffb796530e64d90e1ce1d522aeb",
+    "minecraft": "26.3",
+    "packs": {
+      "data": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Data-Pack.zip",
+        "sha256": "3eb4ef209463f79ebecab29ac937f153d219adc3a7865c132a78f6ffc5c96328"
+      },
+      "resource": {
+        "path": ".cache/cnk-1.4.0/CropAndKettle-v1.4-Resource-Pack.zip",
+        "sha256": "4b42d59e4729169d2810340564565a1f381d4bf53bc6d60135e5707cfaccc0b0"
+      }
+    }
+  },
+  "paper_version": "[00:15:18 INFO]: This server is running Paper version 26.3-265-main@26549c0 (2026-11-28T20:44:19Z) (Implementing API version 26.3.build.265-stable)",
+  "paper_launcher_sha256": "2c64cbdd19625acd8a9d3a726801b47e01269dbcbf70b4d1c63367a3987004dc"
+}

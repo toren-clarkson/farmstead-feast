@@ -29,4 +29,7 @@ rcon*.json
 Thumbs.db
 # Local acceptance screenshots and runtime logs
 /reports/client-*.png
+/reports/cookbook-*.png
 /reports/*.log
+
+/reports/*-preview.png

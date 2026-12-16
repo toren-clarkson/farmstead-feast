@@ -1,7 +1,7 @@
 {
   "name": "Farmstead Feast",
   "namespace": "farmstead_feast",
-  "version": "0.51.3-dev",
+  "version": "0.51.4-dev",
   "status": "applicable_core_implemented_with_adaptations",
   "complete_applicable_core": true,
   "complete_farmer_delight_port": false,
@@ -134,16 +134,16 @@
     "headless_manifest_stacks": 1099,
     "paper_companion_build": "compiled",
     "paper_runtime": "passed",
-    "paper_runtime_checks": 29637,
+    "paper_runtime_checks": 29689,
     "runtime_matches_current_data": true,
     "source_asset_layout_tests": "passed",
-    "unit_checks": 190,
+    "unit_checks": 193,
     "unit_matches_current_data": true,
     "unit_matches_current_assets": true
   },
   "content_sha256": {
-    "data": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
-    "resource": "995099568ee3096bb5e5647e4da9194eb5e4414da19ba55018c7129008c8aeb1"
+    "data": "f7104729764c42d31b96884db1530c3dddd833c2cf8dac0bf3566d5dbdb132ac",
+    "resource": "981e45d8a633e372a53502bc3258f62481dcf1cf32023681543165758264a080"
   },
   "expansions": {
     "trails_tales": {

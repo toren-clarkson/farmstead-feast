@@ -2,7 +2,9 @@
 
 Current compatibility checkpoint: **0.51.3-dev with Crop & Kettle 1.4.0 on Minecraft/Paper 26.3**. The exact upstream release commit and archive hashes are pinned in `config/cnk-source.json`. Older checkpoints below retain their original target versions. Current validation and limits are recorded in [CNK-COMPATIBILITY.md](CNK-COMPATIBILITY.md).
 
-Farmstead Feast integrates Farmer's Delight and cooking-focused Delight expansions into the supplied Crop & Kettle gameplay systems on **Minecraft Java/Paper 26.3**, using the required FarmsteadFeast companion plugin. The current checkpoint is **0.51.3-dev**.
+Farmstead Feast integrates Farmer's Delight and cooking-focused Delight expansions into the supplied Crop & Kettle gameplay systems on **Minecraft Java/Paper 26.3**, using the required FarmsteadFeast companion plugin. The current checkpoint is **0.51.4-dev**.
+
+0.51.4 fixes cookbook ingredient hyperlinks for later slots and discovered ingredient alternatives, preserving return navigation. Exact checks: [0.51.4 validation](reports/regressions-0.51.4.json).
 
 0.51.3 removes full skull snapshots from Camp Oven and Fermenting Jar comparator refreshes, preserving their existing update frequency and all saved state. Its datapack and resource pack are unchanged from 0.51.2. Exact checks: [0.51.3 validation](reports/regressions-0.51.3.json).
 
@@ -72,7 +74,7 @@ This is not yet a one-command clean checkout build: the local Paper cache, Minec
 
 ## Local testing
 
-Double-click **Start Test Server.cmd** in this folder and connect to **127.0.0.1:25591**. Type `stop` in its server console to save and close it. The launcher installs the current matching, tested plugin/datapack/resource pack automatically. Updates made while it runs are staged until the next launch. Existing worlds and player inventories are preserved. Full commands and checks are in [TESTING.md](TESTING.md).
+Use the [shared test-server launcher](../Test%20Server/Start%20Test%20Server.cmd), then connect to **127.0.0.1:25591** with Java 26.3. Install this project's validated build with `python tools/install_test_server.py`; the shared launcher does not install project builds. See [shared testing instructions](../testing.md) and [project checks](TESTING.md).
 
 ## Installing elsewhere
 

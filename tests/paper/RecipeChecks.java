@@ -250,6 +250,31 @@ public final class RecipeChecks extends JavaPlugin implements org.bukkit.event.L
         check(!eggState.getCompoundOrEmpty("database").getCompoundOrEmpty("player_data").contains("item.minecraft.egg"),"Normal Egg representative never grants another ingredient discovery");
         eggCommand.accept("data modify storage cnk:temp database.player_data set from storage farmstead_feast:temp egg_test");
         discoveryNavigationChecks(player,source,packets);
+        // Use a real registered page and real trigger dispatch, including slots added by FSF.
+        String linkKey=lookup.keySet().stream().filter(k->k.startsWith("item.") && lookup.getIntOr(k,0)>=5).sorted().findFirst().orElseThrow();
+        int linkPage=lookup.getIntOr(linkKey,-1);
+        String seedPath="pages."+seedPage;
+        eggCommand.accept("data modify storage farmstead_feast:temp reference_page_backup set from storage cnk:cookbook "+seedPath);
+        eggCommand.accept("function cnk:cookbook/database/set/main {flag:\""+linkKey+"\"}");
+        var linkIngredients=new ArrayList<String>();
+        for(int slot=0;slot<19;slot++)linkIngredients.add(slot==0?"{key:\"item.minecraft.stone\",font:\"cnk.book:icons\",alternatives:[{key:\""+linkKey+"\",font:\"cnk.book:icons\"}]}":"{key:\""+linkKey+"\",font:\"cnk.book:icons\"}");
+        eggCommand.accept("data modify storage cnk:cookbook "+seedPath+".ingredients set value ["+String.join(",",linkIngredients)+"]");
+        for(int slot=1;slot<=19;slot++){
+            eggCommand.accept("scoreboard players set @s cnk.cookbook_current_page "+seedPage);
+            eggCommand.accept("scoreboard players reset @s cnk.cookbook_previous_page");
+            eggCommand.accept("function cnk:cookbook/open");
+            check(server.getCommandStorage().get(net.minecraft.resources.Identifier.parse("cnk:temp")).getCompoundOrEmpty("cookbook").getCompoundOrEmpty("current_page").getListOrEmpty("ingredients").getCompoundOrEmpty(slot-1).getStringOr("key","").equals(linkKey),"Rendered ingredient resolves linked key in slot "+slot);
+            eggCommand.accept("data remove storage cnk:temp cookbook");
+            eggCommand.accept("data modify storage cnk:temp database.player_data set value {}");
+            eggCommand.accept("trigger cnk.cookbook_buttons set 991"+slot);
+            eggCommand.accept("function cnk:cookbook/buttons/switch");
+            check(Bukkit.getScoreboardManager().getMainScoreboard().getObjective("cnk.cookbook_current_page").getScore(player.getScoreboardName()).getScore()==linkPage,"Ingredient reference navigates to rendered recipe in slot "+slot);
+            eggCommand.accept("trigger cnk.cookbook_buttons set 9931");
+            eggCommand.accept("function cnk:cookbook/buttons/switch");
+            check(Bukkit.getScoreboardManager().getMainScoreboard().getObjective("cnk.cookbook_current_page").getScore(player.getScoreboardName()).getScore()==seedPage,"Ingredient return restores original recipe in slot "+slot);
+        }
+        eggCommand.accept("data modify storage cnk:cookbook "+seedPath+" set from storage farmstead_feast:temp reference_page_backup");
+        eggCommand.accept("data remove storage farmstead_feast:temp reference_page_backup");
         server.getCommands().performPrefixedCommand(source,"data remove storage cnk:cookbook database");
         packets.clear();server.getCommands().performPrefixedCommand(source,"function cnk:cookbook/check");
         check(packets.stream().anyMatch(p->p.getClass().getSimpleName().equals("ClientboundShowDialogPacket")),"Cookbook recovers a missing per-player database");

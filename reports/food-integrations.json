@@ -66889,10 +66889,10 @@
       "chorus_fruit_popsicle": "desserts",
       "chorus_fruit_pie_slice": "desserts",
       "chorus_fruit_pie": "desserts",
-      "dragon_leg_with_sauce_block": "feasts",
-      "steamed_dragon_egg_block": "feasts",
       "dragon_meat_stew_block": "feasts",
-      "grilled_shulker_block": "feasts"
+      "grilled_shulker_block": "feasts",
+      "steamed_dragon_egg_block": "feasts",
+      "dragon_leg_with_sauce_block": "feasts"
     },
     "items": [
       {

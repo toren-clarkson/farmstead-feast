@@ -73,7 +73,7 @@ def repair_test_player(work):
 def main():
     version=json.loads((ROOT/'project.json').read_text(encoding='utf-8'))['version']
     require_tested_bundle(ROOT,version)
-    work=ROOT/'.cache/client-validation'
+    work=ROOT.parent/'Test Server/server'
     if not (work/'server.properties').exists():raise RuntimeError('Local test server has not been initialized')
     with socket.socket() as probe:
         probe.settimeout(1)
@@ -90,15 +90,14 @@ def main():
         src=ROOT/'dist'/source;dst=destination/target
         dst.parent.mkdir(parents=True,exist_ok=True)
         if not dst.exists() or src.read_bytes()!=dst.read_bytes():shutil.copy2(src,dst)
-    pack=destination/'Resource-Pack.zip' if running else ROOT/'.cache/client-assets/validation.zip'
-    combined_resources(pack,[ROOT/cnk['packs']['resource']['path'],ROOT/f'dist/Farmstead-Feast-{version}-Resource-Pack.zip'])
+    for source,name in [(ROOT/cnk['packs']['resource']['path'],'10-crop-and-kettle.zip'),(ROOT/f'dist/Farmstead-Feast-{version}-Resource-Pack.zip','20-farmstead-feast.zip')]:
+        target=destination/'plugins/ResourcePackManager/mixer'/name
+        target.parent.mkdir(parents=True,exist_ok=True)
+        if not target.exists() or source.read_bytes()!=target.read_bytes():shutil.copy2(source,target)
     if running:
-        print('Staged '+version+' in '+str(destination)+'. Stop the server, launch Start Test Server.cmd and reconnect to apply it.')
+        print('Staged '+version+' in '+str(destination)+'. Stop the server, launch ../Test Server/Start Test Server.cmd and reconnect to apply it.')
         return
     repair_test_player(work)
-    properties=work/'server.properties';text=properties.read_text(encoding='utf-8')
-    text=re.sub(r'^resource-pack-sha1=.*$', 'resource-pack-sha1='+hashlib.sha1(pack.read_bytes()).hexdigest(),text,flags=re.M)
-    properties.write_text(text,encoding='utf-8')
     print('Installed '+version+' in local test server. Restart the server and reconnect Minecraft after updates.')
 
 if __name__=='__main__':main()

@@ -166,7 +166,7 @@ These instructions record the user's requirements and corrections. Apply them to
 
 
 
-- After every completed plugin/datapack/resource-pack update, run tools/install_test_server.py to install the matching checkpoint into .cache/client-validation and refresh its combined served resource pack/hash. Preserve visual-world and player data. Do not restart a running test server without coordinating with the user; explain that a restart/reconnect applies updates. The user launches Start Test Server.cmd.
+- After every completed plugin/datapack/resource-pack update, run tools/install_test_server.py to install the matching checkpoint into ../Test Server/server and update its separate ResourcePackManager mixer ZIPs. Preserve visual-world and player data. Do not restart a running test server without coordinating with the user; explain that a restart/reconnect applies updates. The user launches ../Test Server/Start Test Server.cmd. Follow ../testing.md; preserve other projects and RSPM priority entries.
 
 
 
@@ -200,3 +200,5 @@ These instructions record the user's requirements and corrections. Apply them to
 
 - Keep native recipe registration and disable cleanup in the existing RecipeRegistration main-thread scope, including custom remainders and portable serving. Never restore per-recipe full resource/advancement refreshes or move Bukkit mutations off-thread. Preserve failed-action rollback and feature-flag restoration.
 - Run the dedicated online-player reload probe alongside normal gameplay acceptance for companion changes. The installer requires matching passed reload evidence as well as full Paper, headless and asset evidence. Durable advancements, cookbook flags/page lookups and known recipes must survive real reloads; existing explicitly self-revoking technical cooldowns retain their semantics.
+
+- Cookbook ingredient links must dispatch every supported slot and resolve the same per-player alternative/representative key as the renderer. Recompute from the clicking player and canonical page, because cnk:temp is shared across players. Preserve the original return-page behavior.

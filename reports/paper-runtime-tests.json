@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "checks": 29637,
+  "checks": 29689,
   "validated_source_recipes": [
     "barbequesdelight:bibimbap",
     "barbequesdelight:grilled_beef_skewer",
@@ -518,9 +518,9 @@
     "farmstead_feast:village_structures_and_crops"
   ],
   "exit_code": 0,
-  "test_harness_sha256": "d211f8464c5add1691685f46375afe4b7eb47d29f7425428da8d51163c10ffca",
-  "plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
-  "data_pack_content_sha256": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
+  "test_harness_sha256": "ed5e5c8aac63cfc882cf13aeb1a00895d9e3417ec2674608fe7e3ec8e40a4973",
+  "plugin_sha256": "d4b87e79abef60fac7c3f87f98c917f468b1d57ed62defc51f54af2a57d6b89a",
+  "data_pack_content_sha256": "f7104729764c42d31b96884db1530c3dddd833c2cf8dac0bf3566d5dbdb132ac",
   "limitations": [
     "Native player probes capture real dialog/inventory/feedback packets; no rendered client. Real mouse/keyboard, shift-drag, multiplayer, reconnect and resource-pack rendering acceptance remain pending."
   ],
@@ -542,6 +542,6 @@
       }
     }
   },
-  "paper_version": "[16:37:18 INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)",
-  "paper_launcher_sha256": "2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364"
+  "paper_version": "[03:12:04 INFO]: This server is running Paper version 26.3-265-main@26549c0 (2026-11-28T20:44:19Z) (Implementing API version 26.3.build.265-stable)",
+  "paper_launcher_sha256": "2c64cbdd19625acd8a9d3a726801b47e01269dbcbf70b4d1c63367a3987004dc"
 }

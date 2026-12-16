@@ -1,6 +1,6 @@
 name: FarmsteadFeast
 main: io.farmsteadfeast.FarmsteadFeast
-version: 0.51.3-dev
+version: 0.51.4-dev
 api-version: '26.3'
 description: Farmstead Feast
 load: STARTUP

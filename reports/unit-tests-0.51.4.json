@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "checks": 193,
+  "failures": 0,
+  "errors": 0,
+  "data_pack_content_sha256": "f7104729764c42d31b96884db1530c3dddd833c2cf8dac0bf3566d5dbdb132ac",
+  "resource_pack_content_sha256": "981e45d8a633e372a53502bc3258f62481dcf1cf32023681543165758264a080"
+}

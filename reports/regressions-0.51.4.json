@@ -1,0 +1,106 @@
+{
+  "version": "0.51.4-dev",
+  "minecraft": "26.3",
+  "status": "passed",
+  "root_causes": [
+    "Renderer emits references for positions beyond five; original CNK dispatcher only handles one through five.",
+    "Renderer resolves discovered group alternatives, while original click handlers look up raw registered keys."
+  ],
+  "fix": "Dispatch all nineteen slots and rebuild ingredient choices for the clicking player before recipe lookup; preserve CNK return behavior.",
+  "native_reference_regressions": {
+    "slots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "assertions": 57,
+    "covers": [
+      "rendered alternative key",
+      "actual trigger destination",
+      "return to source page",
+      "shared temporary data cleared between render and click"
+    ]
+  },
+  "known_validation_incident": {
+    "first_run_report": "book-references-first-run.json",
+    "first_run_log": "book-references-first-run.log",
+    "result": "All new book checks passed; later existing doughChecks hit ConcurrentModificationException in Paper RecipeManager.getRecipeFor. Final exact-artifact full rerun passed."
+  },
+  "limits": [
+    "No rendered-client mouse acceptance or live multiplayer soak.",
+    "No production deployment or automatic shared-server restart."
+  ],
+  "resource_pack_semantically_unchanged": true,
+  "artifacts": {
+    "Farmstead-Feast-0.51.4-dev-Data-Pack.zip": {
+      "path": "dist\\Farmstead-Feast-0.51.4-dev-Data-Pack.zip",
+      "sha256": "b9b8fe1b29fc456be126d5a9c419f1f042b575ae69a976c42337eea5aaa7cab3"
+    },
+    "Farmstead-Feast-0.51.4-dev-Paper-26.3.jar": {
+      "path": "dist\\Farmstead-Feast-0.51.4-dev-Paper-26.3.jar",
+      "sha256": "d4b87e79abef60fac7c3f87f98c917f468b1d57ed62defc51f54af2a57d6b89a"
+    },
+    "Farmstead-Feast-0.51.4-dev-Resource-Pack.zip": {
+      "path": "dist\\Farmstead-Feast-0.51.4-dev-Resource-Pack.zip",
+      "sha256": "be09994e03b9763adbe3b24e91278c292b9ff87af233a4b654de10d423d91f53"
+    }
+  },
+  "source_sha256": {
+    "tools/book_navigation.py": "09a434f4a79faf608935a815e491e6e3c117c8a5cee2b90b64168705a3cde5e8",
+    "tests/test_book_references.py": "a4ec6f698e4b9e7ef25b422552fa83eb8089453cde18cb5b15152f27ff17fbfe",
+    "tests/paper/RecipeChecks.java": "53f68817a57be9ac549e45739ffd40b1538e1ebf1db5b02d4e134a10c92bec06",
+    "plugin/src/main/resources/plugin.yml": "cb59a31e7a29e0b1a435a6b77599136c38bd4adc25e90039e3b9b50a83958d83",
+    "project.json": "bb2bab98aa0b736558a47951fa985e6e0dd33ec4efdea89d28acafc8cf8f4988"
+  },
+  "release_status": "validated_private_build_staged",
+  "completed_utc": "2026-12-12T08:15:08.108540+00:00",
+  "installed_to": "../Test Server/server/pending-update",
+  "shared_server_restarted": false,
+  "validation": {
+    "paper-runtime-tests": {
+      "status": "passed",
+      "checks": 29689,
+      "report": "reports\\paper-runtime-tests-0.51.4.json",
+      "sha256": "00c313c7d6f4f4a3d14a0524832cc27567d35ebd2238a2e6bacd12a77c2bc0cf"
+    },
+    "reload-runtime-tests": {
+      "status": "passed",
+      "checks": 44,
+      "report": "reports\\reload-runtime-tests-0.51.4.json",
+      "sha256": "41805f34e1ce587ac719e521c13a547620a08077d3e51adf04c8cb9513cc7046"
+    },
+    "crop-runtime-tests": {
+      "status": "passed",
+      "checks": 2685,
+      "report": "reports\\crop-runtime-tests-0.51.4.json",
+      "sha256": "ab92ddab90b6290d46ff9f23462381f2f059b8fcc94cdc0ca9f2cd195fef043b"
+    },
+    "unit-tests": {
+      "status": "passed",
+      "checks": 193,
+      "report": "reports\\unit-tests-0.51.4.json",
+      "sha256": "8d188aafdbb841d7285352b260ef0e96ca43beb576380c033a032736da824494"
+    }
+  },
+  "staged_artifacts_match": true,
+  "regenerated_nonbook_recipe_functions": {
+    "count": 38,
+    "difference": "Only the order of independent alternative-score assignments; identical command-line multisets verified."
+  }
+}

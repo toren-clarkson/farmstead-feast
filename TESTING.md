@@ -1,8 +1,8 @@
 # Local server and client testing
 
-Double-click **Start Test Server.cmd**, then connect with Minecraft Java 26.3 to **127.0.0.1:25591**. Type `stop` in the server console to save and close it.
+The persistent manual server and launcher now live in `../Test Server/`. See [shared server instructions](../testing.md). Connect with Minecraft Java 26.3 to **127.0.0.1:25591**; type `stop` in its console to save and close.
 
-The persistent server lives in `.cache/client-validation`; its existing `visual-world` and player inventories are retained. The launcher installs the current matching plugin and datapack and serves the combined CNK/FSF resource pack automatically. The updater checks that passed full Paper, focused reload, headless and asset reports match the exact artifacts. It refuses stale or failed evidence. Updates to a running server are staged; the next launch installs the latest tested bundle. Stop/restart and reconnect after an update. The combined resource ZIP is built directly from the two validated release archives, cached by input/output hashes, and replaced atomically after CRC validation; unchanged launches reuse it.
+Run `python tools/install_test_server.py` after validating a build. It retains exact-artifact validation gates and copies only CNK/Farmstead plugin, datapack and separate mixer resource ZIPs into the shared server. While running, these files go into `server/pending-update/` and are applied by the shared launcher after shutdown. Other projects' files are retained. ResourcePackManager owns merging, hosting and client delivery; no project-specific HTTP helper is needed.
 
 ## Build and verification
 
@@ -67,7 +67,7 @@ Paper 140: 29017; Paper 265: 29017; headless: 2683; source/assets: 186. Full-dur
 
 Run scripts from the project root. Java source stays in `plugin/src/main/java/`, with descriptor/resources in `plugin/src/main/resources/`. `tools/build.py` generates `build/data-pack/`, `build/resource-pack/` and the plugin recipe manifest; `tools/build_plugin.py` compiles into `.cache/plugin-classes/` and writes the JAR into `dist/`. This project uses its existing Python/javac scripts rather than a Maven/Gradle build.
 
-Original inputs stay in `full repos/` and `upstream/`. Native test worlds and the persistent client-validation world stay under `.cache/`; do not move or delete them as directory cleanup. Root historical ZIPs and all existing `dist/` paths are retained.
+Original inputs stay in `full repos/` and `upstream/`. Automated native test worlds stay under `.cache/`. The persistent manual world was moved intact to `../Test Server/server/visual-world`; do not delete either as directory cleanup. Root historical ZIPs and all existing `dist/` paths are retained.
 
 The private performance candidate's independent receipt is `dist/performance-private-2026-12-05/validation.json`; its install instructions are alongside it. It is not deployed by this documentation/organization pass. `reports/directory-organization.json` records the layout audit, affected references, commands and preserved release hashes. Documentation-only layout checks do not imply a new gameplay test run.
 
@@ -96,3 +96,9 @@ A one-line companion change uses live Skull state for the read-only comparator e
 Paper 140: 29,639 checks; 265: 29,630; 273: 29,637; focused online-player reload: 44; source/assets: 190. The unchanged datapack retains its matching 2,685 headless checks and prior rendered-client evidence. Repeated comparator updates preserve the exact saved oven state. The same isolated Paper 265 comparator fixture measured median 7.94 ms per 1,000 calls before and 0.87 ms after; this is not a whole-oven or server-wide measurement.
 
 Exact hashes and installation state: reports/regressions-0.51.3.json. Timings: reports/oven-performance-0.51.3.json. The user-controlled local server was not restarted; no production deployment or new production profile was performed.
+
+## 0.51.4 ingredient recipe hyperlinks
+
+The renderer can emit references for slots beyond CNK's original five. Every supported slot now has a trigger route. Click handlers rebuild the page's ingredient choices using the clicking player's discovery data before looking up a recipe, matching the rendered alternative/normal-egg representative rather than the raw registration key. CNK's existing return-page behavior is retained.
+
+`tests/test_book_references.py` checks emitted routes and resolution wiring. The native Paper harness clicks slots 1 through 19 through the actual trigger dispatcher, checks each destination and return, and clears shared temporary state between rendering and clicking to simulate another player's use. Exact evidence and limits: `reports/regressions-0.51.4.json`.

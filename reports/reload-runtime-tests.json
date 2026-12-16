@@ -8,21 +8,21 @@
     "cookbook_lookup_entries": 501,
     "known_recipes": 198,
     "first_registration_advancement_reloads": 1,
-    "first_registration_nanoseconds": 694350900,
+    "first_registration_nanoseconds": 1072923600,
     "missing_progress": {},
     "repeat_registration_advancement_reloads": 1,
-    "repeat_registration_nanoseconds": 605848900,
+    "repeat_registration_nanoseconds": 997117100,
     "datapack_reload_advancement_reloads": 2,
-    "datapack_reload_nanoseconds": 4223727200,
+    "datapack_reload_nanoseconds": 9942182800,
     "bukkit_reload_advancement_reloads": 3,
-    "bukkit_reload_nanoseconds": 10134062000
+    "bukkit_reload_nanoseconds": 10636572300
   },
   "validated_source_recipes": [],
   "validated_features": [],
   "exit_code": 0,
-  "test_harness_sha256": "1e845151e0a41e2f0568e0927deb3c05fc90c9bbe2db4f1750720918dbb7971d",
-  "plugin_sha256": "cc414960c756a0cd9b9bb7d143b1fa831f0f59e1d28e2590074a38b8298ae4ec",
-  "data_pack_content_sha256": "4e874772b4a936850cf35e6e520f3e52e5a251d6bec4cee940d290627479420f",
+  "test_harness_sha256": "eb244c2dc3ded81c1d869b7f962a584721546a2d9b08dc2b8235469a10dbdf8c",
+  "plugin_sha256": "d4b87e79abef60fac7c3f87f98c917f468b1d57ed62defc51f54af2a57d6b89a",
+  "data_pack_content_sha256": "f7104729764c42d31b96884db1530c3dddd833c2cf8dac0bf3566d5dbdb132ac",
   "limitations": [
     "Native player probes capture real dialog/inventory/feedback packets; no rendered client. Real mouse/keyboard, shift-drag, multiplayer, reconnect and resource-pack rendering acceptance remain pending."
   ],
@@ -44,6 +44,6 @@
       }
     }
   },
-  "paper_version": "[16:39:13 INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)",
-  "paper_launcher_sha256": "2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364"
+  "paper_version": "[03:13:53 INFO]: This server is running Paper version 26.3-265-main@26549c0 (2026-11-28T20:44:19Z) (Implementing API version 26.3.build.265-stable)",
+  "paper_launcher_sha256": "2c64cbdd19625acd8a9d3a726801b47e01269dbcbf70b4d1c63367a3987004dc"
 }

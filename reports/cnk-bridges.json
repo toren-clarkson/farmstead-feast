@@ -527,5 +527,35 @@
     "path": "data/cnk/function/seeds/tomato/place.mcfunction",
     "base_sha256": "5ec7492930428ebc06e891ae9a787be9ca73e60e1262d6c09ecbcf5dff9193f5",
     "addition": "execute if entity @s[type=minecraft:player] run advancement grant @s only farmstead_feast:main/plant_all_crops tomato"
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/switch.mcfunction",
+    "base_sha256": "a88bf7ceee5595cbcbf843f5338cfa31fda847094b08b706e28dd3c1d60cc284",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/reference_1.mcfunction",
+    "base_sha256": "192abaf40d4821f93645f45763dcb20dc7c4339ec89c6e663506c4fbb1413703",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/reference_2.mcfunction",
+    "base_sha256": "6c4cdb5d415a56df6c34a14e66eaa593d946781fabd2bf27cbead3ed46897960",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/reference_3.mcfunction",
+    "base_sha256": "1cd0d7c6671fbc8856cc9943f81e8006bac7e08df244e25ec60c1484000c74de",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/reference_4.mcfunction",
+    "base_sha256": "9f26bf7adc5b2021910d31bf898af3a9b4990ceac9c9bc6f6c143192ecc1756f",
+    "addition": ""
+  },
+  {
+    "path": "data/cnk/function/cookbook/buttons/reference_5.mcfunction",
+    "base_sha256": "f5592d4f9aa09cc7076d95616cd9351c8ec680eda5186f83215fa8cc063f3920",
+    "addition": ""
   }
 ]
